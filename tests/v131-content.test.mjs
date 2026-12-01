@@ -1,0 +1,109 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { join } from "node:path";
+
+const root = fileURLToPath(new URL("../", import.meta.url));
+const read = (path) => readFileSync(join(root, path), "utf8");
+
+const pages = [
+  "index.html", "cerita-utama.html", "change-log.html", "daftar-barang.html",
+  "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
+  "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
+  "kalender.html", "karakter-kasbon.html", "leaderboard.html",
+  "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
+  "tips-trik.html"
+];
+
+function includesAll(text, needles, label) {
+  for (const needle of needles) {
+    assert.ok(text.includes(needle), `${label} kehilangan: ${needle}`);
+  }
+}
+
+test("guide.md mendokumentasikan rilis v1.3.1", () => {
+  const guide = read("data/guide.md");
+  includesAll(guide, [
+    "# Warung Life Simulator Wiki - Fanmade (v1.3.1)",
+    "### v1.3.1 (build 53, Desember 2026)",
+    "### v1.3 (build 52, November 2026)"
+  ], "guide.md");
+  const changelog = guide.slice(guide.indexOf("## 14. Change Log"));
+  const versions = [...changelog.matchAll(/^### v\d[^\r\n]*/gm)].map((m) => m[0]);
+  assert.equal(versions[0], "### v1.3.1 (build 53, Desember 2026)");
+  assert.equal(versions[1], "### v1.3 (build 52, November 2026)");
+});
+
+test("panduan pembayaran v1.3.1 menjelaskan metode berisiko dan cek ulang", () => {
+  const guide = read("data/guide.md");
+  includesAll(guide, [
+    "QRIS",
+    "Transfer bank (VA)",
+    "Indomaret / Alfamart",
+    "DANA, GoPay, OVO, ShopeePay, pulsa, kartu",
+    "Unduh atau screenshot kode QR",
+    "Sudah bayar, cek lagi",
+    "6 detik",
+    "form Bantuan",
+    "Google membatalkan"
+  ], "panduan pembayaran");
+});
+
+test("guide.md mencatat tip ojek v1.3.1 dengan batas yang benar", () => {
+  const guide = read("data/guide.md");
+  includesAll(guide, [
+    "tip maksimal **Rp5.000**",
+    "skor nyetir minimal **60%**",
+    "dibulatkan per **Rp500**"
+  ], "aturan tip ojek");
+});
+
+test("changelog v1.3.1 mencatat UI, pembelian, dan penyesuaian teks", () => {
+  const guide = read("data/guide.md");
+  const start = guide.indexOf("### v1.3.1 (build 53, Desember 2026)");
+  const block = guide.slice(
+    start,
+    guide.indexOf("### Ringkasan Fitur & Perubahan v1.3", start + 1)
+  );
+  includesAll(block, [
+    "Aturan Main",
+    "Baca Aturan Main",
+    "ulasan Play Store",
+    "**3 detik**",
+    "energi baru mulai berkurang 07.00"
+  ], "blok v1.3.1");
+});
+
+test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
+  for (const page of pages) {
+    const html = read(page);
+    includesAll(html, [
+      "Guide v1.3.1",
+      "VERSION 1.3.1",
+      "Update v1.3.1",
+      "assets/js/app.js?v=70",
+      "assets/css/style.css?v=48",
+      "favicon.png?v=41",
+      "warung-life-logo.png?v=41",
+      "warung-life-hero.png?v=41",
+      "og-preview.png?v=132"
+    ], page);
+    assert.ok(!html.includes("v1.3.1.1"), `${page} masih punya versi dobel`);
+  }
+});
+
+test("app.js memetakan judul soft navigation ke v1.3.1", () => {
+  const app = read("assets/js/app.js");
+  for (const title of [
+    "Warung Life Simulator Wiki: Panduan v1.3.1",
+    "Warung Life Simulator Wiki: Quest Warga v1.3.1",
+    "Warung Life Simulator Wiki: Change Log v1.3.1"
+  ]) assert.ok(app.includes(title), `judul belum ada: ${title}`);
+  assert.ok(app.includes("if (first) { details.open = true; first = false; }"), "blok changelog pertama tidak dibuka");
+});
+
+test("cache PWA dan README memakai versi v1.3.1", () => {
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.3.1-20261201a"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v1.3.1-20261201a"], "README.md");
+});

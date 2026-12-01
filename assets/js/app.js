@@ -60,21 +60,21 @@
     "change-log": "change-log.html"
   };
   const PAGE_TITLES = {
-    "beranda": "Warung Life Simulator Wiki: Panduan v1.3",
-    "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v1.3",
-    "quest-level": "Warung Life Simulator Wiki: Quest Level v1.3",
-    "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v1.3",
-    "epilog": "Warung Life Simulator Wiki: Epilog v1.3",
-    "quest-warga": "Warung Life Simulator Wiki: Quest Warga v1.3",
-    "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v1.3",
-    "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v1.3",
-    "daftar-harga": "Warung Life Simulator Wiki: Daftar Harga v1.3",
-    "daftar-upgrade": "Warung Life Simulator Wiki: Daftar Upgrade v1.3",
-    "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v1.3",
-    "kalender": "Warung Life Simulator Wiki: Kalender v1.3",
-    "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.3",
+    "beranda": "Warung Life Simulator Wiki: Panduan v1.3.1",
+    "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v1.3.1",
+    "quest-level": "Warung Life Simulator Wiki: Quest Level v1.3.1",
+    "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v1.3.1",
+    "epilog": "Warung Life Simulator Wiki: Epilog v1.3.1",
+    "quest-warga": "Warung Life Simulator Wiki: Quest Warga v1.3.1",
+    "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v1.3.1",
+    "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v1.3.1",
+    "daftar-harga": "Warung Life Simulator Wiki: Daftar Harga v1.3.1",
+    "daftar-upgrade": "Warung Life Simulator Wiki: Daftar Upgrade v1.3.1",
+    "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v1.3.1",
+    "kalender": "Warung Life Simulator Wiki: Kalender v1.3.1",
+    "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.3.1",
     "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat",
-    "change-log": "Warung Life Simulator Wiki: Change Log v1.3"
+    "change-log": "Warung Life Simulator Wiki: Change Log v1.3.1"
   };
   const PAGE_MATCH = {
     "beranda": (h) => /^Isi$/i.test(plain(h)),

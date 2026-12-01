@@ -1,4 +1,4 @@
-# Warung Life Simulator Wiki - Fanmade (v1.3)
+# Warung Life Simulator Wiki - Fanmade (v1.3.1)
 > Sebuah Wiki Fanmade untuk Warung Life Simulator.
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 
@@ -3330,6 +3330,7 @@ Mini-game mengantar penumpang atau barang naik motor, tersedia setelah warung tu
 - Tarif di kartu order adalah **uang yang kamu terima** (bukan lagi sebelum potongan).
 - Tiap order memakan **30 menit** waktu game dan **10 poin energi**.
 - Ongkos per jarak: **Rp5.000-10.000**, **Rp12.000-20.000**, atau **Rp22.000-30.000**. Order "buru-buru" tambah Rp5.000; hujan ×1,25. Tip maksimal Rp5.000, plafon Rp35.000 per order.
+- Sejak v1.3.1, tip maksimal **Rp5.000** hanya muncul kalau tarif lebih dari 0 dan skor nyetir minimal **60%**. Nilainya dibulatkan per **Rp500**.
 - Skor nyetir = 40% progres perjalanan + 60% kenyamanan. Ongkos ikut skor, minimum 50% dari nilai order.
 - Jam buka: mulai 07.00 saat hari libur (Jumat), atau jam tutup warung (17.00; 19.00 saat Ramadan). Tutup pukul 22.00, kecuali Kamis pukul 21.30. Mulai v1.2, sesudah kios dibeli ojek bisa narik lagi **17.00-23.30**, dan khusus **Jumat bisa dari pagi sampai malam**.
 
@@ -3698,9 +3699,13 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - Simpanan cadangan otomatis, tidak hilang walau tertutup paksa.
 - Pulihkan simpanan lama dari Load Save jika simpanan rusak.
 
-### Tips Pembayaran
-- Pembayaran yang belum lunas diingatkan.
-- Bayar pakai pulsa, e-wallet, atau kartu supaya langsung aktif.
+### Tips Pembayaran (v1.3.1)
+- Pembayaran yang belum lunas kini membuka panduan bayar di game. Pilih **QRIS**, **Transfer bank (VA)**, atau **Indomaret / Alfamart** untuk melihat langkahnya.
+- Paling aman dan langsung aktif: **DANA, GoPay, OVO, ShopeePay, pulsa, kartu**.
+- QRIS, VA, dan minimarket harus dilunasi sebelum batas waktu. Kalau telat atau ada gangguan, **Google membatalkan** pembelian dan uang dikembalikan otomatis oleh bank atau e-wallet.
+- Kalau memilih QRIS, **Unduh atau screenshot kode QR** dulu sebelum menutup halaman Google Play.
+- Tekan **Sudah bayar, cek lagi**. Game memeriksa ulang ke Google Play dan memberi status setelah **6 detik**.
+- Hadiah atau Tanpa Iklan tetap belum masuk? Isi **form Bantuan**.
 - "Tanpa Iklan" diperiksa ke toko dan ikut Pindah HP.
 
 ### Tips Supporter
@@ -3910,6 +3915,40 @@ Papan di server diperbarui tiap 30 menit, dan angka jempol di atas 1.000 ditulis
 *Cara wiki tahu: server menyimpan dua daftar kode warung: satu untuk pendukung (emas), satu untuk Warga Peduli (platinum). Kode tiap warung di papan dicocokkan dengan daftar itu, jadi warnanya bukan tebakan.*
 
 ## 14. Change Log
+
+### Ringkasan Fitur & Perubahan v1.3.1
+
+**Panduan bayar lebih jelas**
+- Panduan bayar baru untuk QRIS, transfer bank (VA), dan Indomaret / Alfamart, lengkap dengan tombol cek ulang.
+- Menu Pengaturan dapat tombol **Aturan Main**. Peringatan sita uang dan pencabutan Tanpa Iklan punya tombol **Baca Aturan Main**.
+
+**Perubahan kecil**
+- Setelah pembayaran lunas, game sekali mengajak ulasan Play Store di Android.
+- OjekKampung memberi tip saat skor nyetir minimal 60% dan tarif lebih dari 0.
+- Tombol pembelian diberi jeda **3 detik** supaya ketukan ganda tidak membuka dua pembayaran.
+
+**Perbaikan**
+- Kartu Tanpa Iklan dan Dukung Kami lebih lebar, daftar belanja tidak tersendat saat data berubah.
+- Penanganan shader GPU diperketat, paksaan iklan anti-cheat tidak aktif di iOS.
+- Catatan v1.3 di game memangkas kalimat "energi baru mulai berkurang 07.00". Mekanik energi 07.00 tetap ada di kode dan tetap dicatat di wiki.
+
+### v1.3.1 (build 53, Desember 2026)
+
+Diverifikasi dari APK `com.neopawstudio.warunglife` versionName **1.3.1**, versionCode **53**, terpasang 1 Desember 2026. Data gameplay JSON identik dengan v1.3 selain `terjemahan_en.json`, jadi harga, jam, quest, dan cerita tidak berubah. iOS tetap memakai kode build **51**.
+
+**Fitur UI**
+- **Panduan bayar** muncul otomatis saat pembayaran Google Play masih tertunda. Pilih **QRIS**, **Transfer bank (VA)**, atau **Indomaret / Alfamart** untuk melihat langkahnya. Ada tombol **Sudah bayar, cek lagi** dan pengecekan ulang selama **6 detik**.
+- **Aturan Main** ada di menu Pengaturan, berdampingan dengan Kebijakan Privasi. Kartu hadiah dan peringatan anti-cheat menyediakan tombol **Baca Aturan Main**.
+- Ajakan **ulasan Play Store** muncul sekali setelah pembelian lunas di Android, dengan pilihan "Nanti saja" atau "Beri ulasan".
+
+**Perubahan kecil**
+- Tip OjekKampung muncul kalau tarif lebih dari 0 dan skor nyetir minimal **60%**. Tip maksimal **Rp5.000**, dibulatkan per **Rp500**.
+- Teks `CATATAN["1.3"]` tidak lagi memuat kalimat "energi baru mulai berkurang 07.00". Ini hanya penyuntingan catatan, bukan perubahan mekanik.
+
+**Perbaikan**
+- Ketukan ganda pada tombol beli dijeda **3 detik** supaya Google Play tidak menerima dua permintaan.
+- Pembaruan HUD, HP, dan panel belanja dijadwalkan supaya tidak tersendat saat banyak data berubah.
+- Rentang GPU yang memakai workaround shader dipersempit, dan paksaan iklan anti-cheat tidak aktif di iOS.
 
 ### Ringkasan Fitur & Perubahan v1.3
 

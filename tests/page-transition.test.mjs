@@ -31,10 +31,10 @@ test("tautan anchor memakai listener delegasi", () => {
 test("judul halaman dipetakan untuk kunci utama", () => {
   const src = readFileSync(jsPath, "utf8");
   for (const title of [
-    "Warung Life Simulator Wiki: Panduan v1.3",
-    "Warung Life Simulator Wiki: Quest Warga v1.3",
+    "Warung Life Simulator Wiki: Panduan v1.3.1",
+    "Warung Life Simulator Wiki: Quest Warga v1.3.1",
     "Warung Life Simulator Wiki: Papan Peringkat",
-    "Warung Life Simulator Wiki: Change Log v1.3"
+    "Warung Life Simulator Wiki: Change Log v1.3.1"
   ]) assert.ok(src.includes(title), `judul belum ada: ${title}`);
 });
 
