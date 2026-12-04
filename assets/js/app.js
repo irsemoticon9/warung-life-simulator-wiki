@@ -57,6 +57,7 @@
     "kalender": "kalender.html",
     "tips-trik": "tips-trik.html",
     "papan-peringkat": "leaderboard.html",
+    "pengaturan": "pengaturan.html",
     "change-log": "change-log.html"
   };
   const PAGE_TITLES = {
@@ -74,6 +75,7 @@
     "kalender": "Warung Life Simulator Wiki: Kalender v1.3.1",
     "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.3.1",
     "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat",
+    "pengaturan": "Warung Life Simulator Wiki: Pengaturan v1.3.1",
     "change-log": "Warung Life Simulator Wiki: Change Log v1.3.1"
   };
   const PAGE_MATCH = {
@@ -91,6 +93,7 @@
     "kalender": (h) => /^11\.\s*Kalender/i.test(plain(h)),
     "tips-trik": (h) => /^12\.\s*Tips/i.test(plain(h)),
     "papan-peringkat": (h) => /^13\.\s*Papan Peringkat/i.test(plain(h)),
+    "pengaturan": (h) => /^15\.\s*Pengaturan/i.test(plain(h)),
     "change-log": (h) => /^14\.\s*Change Log/i.test(plain(h))
   };
   const SLUG_TO_PAGE = {
@@ -128,7 +131,8 @@
     "12-papan-peringkat": "leaderboard.html",
     "12-papan-peringkat--supporter-badge": "leaderboard.html",
     "12-change-log": "change-log.html",
-    "13-change-log": "change-log.html"
+    "13-change-log": "change-log.html",
+    "15-pengaturan": "pengaturan.html"
   };
   const currentPageKey = () => {
     if (window.GUIDE_PAGE) return window.GUIDE_PAGE;
@@ -685,6 +689,7 @@
       { key: "kalender", icon: "📅", label: "Kalender" },
       { key: "tips-trik", icon: "💡", label: "Tips & Trik" },
       { key: "papan-peringkat", icon: "🏅", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
+      { key: "pengaturan", icon: "⚙️", label: "Pengaturan", sep: "PENGATURAN" },
       { key: "change-log", icon: "🗒️", label: "Change Log", sep: "LOG VERSI" }
     ];
     const cur = currentPageKey();

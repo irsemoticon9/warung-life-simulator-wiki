@@ -8,12 +8,11 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (path) => readFileSync(join(root, path), "utf8");
 
 const pages = [
-  "index.html", "cerita-utama.html", "change-log.html", "daftar-barang.html",
-  "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
-  "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
-  "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-  "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
-  "tips-trik.html"
+  "index.html", "cerita-utama.html", "change-log.html", "daftar-harga.html",
+  "daftar-kejadian-acak.html", "daftar-npc-pelanggan.html", "daftar-upgrade.html",
+  "epilog.html", "kalender.html", "karakter-kasbon.html", "leaderboard.html",
+  "panduan-mini-game.html", "pengaturan.html", "quest-level.html",
+  "quest-warga.html", "tips-trik.html"
 ];
 
 function includesAll(text, needles, label) {
@@ -82,12 +81,12 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
       "Guide v1.3.1",
       "VERSION 1.3.1",
       "Update v1.3.1",
-      "assets/js/app.js?v=70",
-      "assets/css/style.css?v=48",
-      "favicon.png?v=41",
-      "warung-life-logo.png?v=41",
-      "warung-life-hero.png?v=41",
-      "og-preview.png?v=132"
+      "assets/js/app.js?v=71",
+      "assets/css/style.css?v=49",
+      "favicon.png?v=42",
+      "warung-life-logo.png?v=42",
+      "warung-life-hero.png?v=42",
+      "og-preview.png?v=133"
     ], page);
     assert.ok(!html.includes("v1.3.1.1"), `${page} masih punya versi dobel`);
   }
@@ -104,6 +103,6 @@ test("app.js memetakan judul soft navigation ke v1.3.1", () => {
 });
 
 test("cache PWA dan README memakai versi v1.3.1", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.3.1-20261201a"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v1.3.1-20261201a"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.3.1-20261204b"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v1.3.1-20261204b"], "README.md");
 });

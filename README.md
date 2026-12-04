@@ -52,7 +52,7 @@ Wiki ini sekarang adalah PWA (progressive web app): bisa dipasang dari layar uta
 
 ### Aturan penting saat mengubah konten
 
-Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **naikkan nilai `WIKI_CACHE_VERSION` di `sw.js`**. Tanpa itu, pengunjung yang sudah pernah membuka wiki akan terus melihat versi lama dari cache. Format yang dipakai saat ini: `warung-wiki-v1.3.1-20261201a` (naikkan nomor versi atau tanggalnya setiap ada perubahan).
+Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **naikkan nilai `WIKI_CACHE_VERSION` di `sw.js`**. Tanpa itu, pengunjung yang sudah pernah membuka wiki akan terus melihat versi lama dari cache. Format yang dipakai saat ini: `warung-wiki-v1.3.1-20261204b` (naikkan nomor versi atau tanggalnya setiap ada perubahan).
 
 ## Catatan
 - Tidak membutuhkan backend, database, build tools, atau server berbayar.
@@ -60,5 +60,6 @@ Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **n
 - Renderer Markdown, sanitasi HTML, dan font disimpan lokal di dalam repo, sehingga tidak bergantung pada CDN.
 - Logo dan gambar warung memakai `assets/img/warung-life-logo.png` (logo, favicon) dan `assets/img/warung-life-hero.png` (hero).
 - Tema gelap/terang otomatis mengikuti sistem; tombol tema di bilah atas untuk ganti manual (pilihan disimpan di browser).
-- Navigasi menggunakan halaman terpisah per bagian: `quest-level.html`, `cerita-utama.html`, `quest-warga.html`, `daftar-barang.html`, `daftar-upgrade.html`. Beranda di `index.html`.
+- Navigasi menggunakan halaman terpisah per bagian: `quest-level.html`, `cerita-utama.html`, `quest-warga.html`, `daftar-harga.html`, `daftar-upgrade.html`, `pengaturan.html`. Beranda di `index.html`.
+- Ikon barang, ikan, buah, dan potret NPC diambil dari aset game di `assets/img/game/` (WebP 96 px, 67 berkas) dan ditampilkan langsung di tabel panduan.
 - Isi panduan dipertahankan dari dokumen sumber yang diunggah; website tidak mengubah isi game guide.

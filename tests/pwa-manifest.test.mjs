@@ -6,12 +6,11 @@ import { join } from "node:path";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const pages = [
-  "index.html", "cerita-utama.html", "change-log.html", "daftar-barang.html",
-  "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
-  "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
-  "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-  "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
-  "tips-trik.html"
+  "index.html", "cerita-utama.html", "change-log.html", "daftar-harga.html",
+  "daftar-kejadian-acak.html", "daftar-npc-pelanggan.html", "daftar-upgrade.html",
+  "epilog.html", "kalender.html", "karakter-kasbon.html", "leaderboard.html",
+  "panduan-mini-game.html", "pengaturan.html", "quest-level.html",
+  "quest-warga.html", "tips-trik.html"
 ];
 const iconSpecs = [
   { path: "assets/img/icons/icon-192.png", size: 192, purpose: "any" },
