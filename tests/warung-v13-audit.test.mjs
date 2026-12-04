@@ -180,6 +180,9 @@ test("gambar in-game muncul di halaman yang tepat", () => {
 
 test("angka di beranda cocok dengan data", () => {
   const index = read("index.html");
-  assert.ok(index.includes("39 quest warga"), "jumlah quest di beranda belum 39");
-  assert.equal(index.includes("34 quest warga"), false, "beranda masih menulis 34 quest");
+  // CERITA_BERCABANG_AKTIF = false di v1.3.1: 5 cerita tambahan dimatikan kode.
+  assert.ok(index.includes("34 aktif + 5 terkunci"), "beranda belum menyebut 34 aktif + 5 terkunci");
+  const guide = read("data/guide.md");
+  assert.ok(guide.includes("**Jumlah cerita warga yang bisa dimainkan di v1.3.1: 34**"), "guide belum menyebut 34 cerita aktif");
+  assert.equal(/<b>39<\/b><small>Quest Warga<\/small>/.test(index), false, "stat-card masih menulis 39");
 });

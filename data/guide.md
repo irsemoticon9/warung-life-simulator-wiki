@@ -533,6 +533,8 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
 
 ## 5. Quest Warga
 
+Ada **34 cerita warga yang aktif di v1.3.1**. Lima cerita tambahan (5.35-5.39) sudah ada di data game tetapi masih dimatikan kode, jadi belum bisa ditemui; lihat peringatan sebelum 5.35.
+
 Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjalan-jalan. Pemain mendekat lalu menekan "Sapa" untuk memulai cerita. Setiap cerita punya beberapa tahap yang bisa pindah area atau tokoh. Setiap pilihan berujung pada satu dari lima hasil: membantu, menolak, lanjut ke tahap berikut, mengulang karena jawaban salah, atau menunda sampai nanti. Hasil cerita bisa menambah reputasi, membuka barang baru, atau mengubah frekuensi pelanggan datang. Reputasi adalah skor warung yang menambah keramaian pelanggan; nilainya tidak menentukan level berikutnya.
 
 **Nama di depan dialog** adalah tokoh yang sedang bicara. Narasi ditulis miring tanpa nama.
@@ -2289,7 +2291,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 5.28 Agus Pulang
 
-- **Syarat muncul:** Hari ≥ 85 · Hari ≤ 85
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 85 · Hari ≤ 85
 #### Tahap 1 - Warung · Agus (pukul 07.00-22.00)
 
   *Hari Raya Idulfitri. Takbir masih terdengar dari masjid. Seorang pemuda dengan ransel besar berjalan pelan ke depan warung.*
@@ -2872,9 +2874,13 @@ Sesudah semua ditemui:
 ---
 
 
+> **⚠️ Belum aktif di v1.3.1.** Lima cerita di bawah (5.35-5.39) ada di `event.json` tetapi dimatikan kode: `game_state.gd` menyetel `CERITA_BERCABANG_AKTIF = false`, dan game menghapus kelimanya dari daftar event saat dimuat. Cerita ini **tidak bisa ditemui** di v1.3 maupun v1.3.1. Isinya tetap didokumentasikan di sini sebagai data yang sudah disiapkan pengembang, lengkap dengan dialog aslinya.
+
+**Jumlah cerita warga yang bisa dimainkan di v1.3.1: 34**, bukan 39.
+
 ### 5.35 Dompet Kang Asep
 
-- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · bercabang
+- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · bercabang · **⚠️ belum aktif di v1.3.1**
 
 #### Tahap 1 - Rumah Warga · Nenek Sumi (pukul 08.00-16.00)
 
@@ -2953,7 +2959,7 @@ Sesudah semua ditemui:
 
 ### 5.36 Ucup dan Sebatang Cokelat
 
-- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · bercabang
+- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · bercabang · **⚠️ belum aktif di v1.3.1**
 
 #### Tahap 1 - Warung · Ucup (pukul 16.00-19.00)
 
@@ -3016,7 +3022,7 @@ Sesudah semua ditemui:
 
 ### 5.37 Agus Ingin Pulang
 
-- **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · bercabang · bukan warga akrab
+- **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · bercabang · bukan warga akrab · **⚠️ belum aktif di v1.3.1**
 
 #### Tahap 1 - Warung · Agus (pukul 06.00-09.00)
 
@@ -3073,7 +3079,7 @@ Sesudah semua ditemui:
 
 ### 5.38 Minimarket di Ujung Jalan
 
-- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · bercabang · bukan warga akrab
+- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · bercabang · bukan warga akrab · **⚠️ belum aktif di v1.3.1**
 
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-17.00)
 
@@ -3128,7 +3134,7 @@ Sesudah semua ditemui:
 
 ### 5.39 Siapa Pegang Kas Kampung?
 
-- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · **setelah "Dompet Kang Asep" selesai** · bercabang · bukan warga akrab
+- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · **setelah "Dompet Kang Asep" selesai** · bercabang · bukan warga akrab · **⚠️ belum aktif di v1.3.1**
 
 #### Tahap 1 - Masjid · Pak RT (pukul 16.00-21.00)
 
@@ -3416,15 +3422,15 @@ Ikan hasil mini-game memancing di area sawah. Disimpan di Tas dan dijual di Pasa
 
 | Ikan | Harga jual (Rp) | Kemungkinan muncul | Jendela ketuk (detik) | Keterangan |
 |---|---|---|---|---|
-| ![](assets/img/game/ikan/wader.webp) Ikan wader | 500 | 55 | 0,8 | Biasa |
+| ![](assets/img/game/ikan/wader.webp) Ikan wader | 500 | 51 | 0,8 | Biasa |
 | ![](assets/img/game/ikan/mujair.webp) Ikan mujair | 1500 | 27 | 0,75 | Biasa |
-| ![](assets/img/game/ikan/nila.webp) Ikan nila | 2000 | 12,5 | 0,7 | Biasa |
-| ![](assets/img/game/ikan/lele.webp) Ikan lele | 3000 | 4 | 0,6 | Biasa |
-| ![](assets/img/game/ikan/gabus.webp) Ikan gabus | 5000 | 1,2 | 0,5 | Langka |
-| ![](assets/img/game/ikan/baung.webp) Ikan baung | 10000 | 0,3 | 0,42 | Langka |
+| ![](assets/img/game/ikan/nila.webp) Ikan nila | 2000 | 13,5 | 0,7 | Biasa |
+| ![](assets/img/game/ikan/lele.webp) Ikan lele | 3000 | 5,5 | 0,6 | Biasa |
+| ![](assets/img/game/ikan/gabus.webp) Ikan gabus | 5000 | 2,2 | 0,5 | Langka |
+| ![](assets/img/game/ikan/baung.webp) Ikan baung | 10000 | 0,8 | 0,42 | Langka |
 | ![](assets/img/game/ikan/dewa.webp) Ikan dewa | 100000 | 0,6% (legendaris) | 0,3 | Legendaris |
 
-Catatan: makin kecil angka = makin langka. Mulai v1.2 **ikan mahal jauh lebih langka** (mis. lele dari 12% jadi 4%, gabus dari 6% jadi 1,2%, baung dari 2% jadi 0,3%). Ikan dewa adalah legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2. Jendela = detik untuk mengetuk saat pelampung tenggelam (ikan langka lebih gesit).
+Catatan: makin kecil angka = makin langka. Sejak v1.2 **ikan mahal jauh lebih langka**, dan angka itu kembali disetel di v1.3: lele **5,5**, gabus **2,2**, baung **0,8**. Total peluang semua ikan biasa = 100, jadi angka di kolom ini bisa dibaca langsung sebagai persen per ikan yang menyambar. Ikan dewa adalah legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2. Jendela = detik untuk mengetuk saat pelampung tenggelam (ikan langka lebih gesit).
 
 
 
@@ -3562,7 +3568,7 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 | Genset | 8 | Rp2.075.000 | Rp1.500 |
 | TV warung | 9 | Rp3.190.000 | Rp2.000 |
 | WiFi gratis | 10 | Rp1.105.000 | Rp3.000 |
-| Motor (Wishlist) | - | Cicilan | Rp5.000/hari |
+| Motor (Wishlist) | - | Cicilan | - |
 
 
 **Detail tiap upgrade:**
@@ -3590,7 +3596,7 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 | Motor | Level 3 | Rp12.000.000 | Tunai atau cicilan |
 | Rumah baru | Level 6 | Rp18.000.000 | Tunai |
 
-- Motor dicicil: uang muka Rp2.000.000, sisanya Rp10.000.000 dibagi 10 angsuran Rp1.000.000, jatuh tempo tiap 30 hari.
+- Motor dicicil: uang muka Rp2.000.000, sisanya Rp10.000.000 dibagi 10 angsuran Rp1.000.000, jatuh tempo tiap 30 hari. Tidak ada biaya harian motor.
 - Telat bayar angsuran: matel datang, motor ditarik, dan uang cicilan yang sudah dibayar hangus. Motor harus dibeli atau dicicil ulang.
 - Punya motor membuat kurir mengantar barang 40% lebih cepat (waktu kirim ×0,6), selain membuka OjekKampung.
 - Rumah baru membuat semua pengurasan energi berkurang 15%.
@@ -3769,7 +3775,7 @@ Mulai v1.0 lebih mudah dibaca: HP pembeli **diperbesar 1,45×** saat mengambil k
 - **Gajian (tanggal muda)**: tanggal 25 s.d. 3 (hari gajian pabrik). Warung lebih ramai.
 - **Warung baru masih sepi**: keramaian hari pertama cuma **40%**, naik **6% per hari**, penuh di **hari ke-11**.
 - **Jam ramai**: 09.00-10.00 dan 15.30-17.00. **Jam sepi**: 13.00-15.30.
-- **Kecepatan waktu** di Pengaturan: **Lambat 1,04 / Normal 1,52 / Cepat 2,4** menit game per detik nyata. Jam buka 09.00-17.00 = 480 menit game, jadi sekitar **7,7 / 5,3 / 3,3 menit nyata**. Waktu (dan semua orang) berhenti saat HP atau jendela lain terbuka.
+- **Kecepatan waktu** tetap **1,52 menit game per detik nyata** (tidak bisa diubah). Jam buka 09.00-17.00 = 480 menit game, jadi sekitar **5,3 menit nyata**. Kode masih menyimpan pilihan Lambat 1,04 / Cepat 2,4, tetapi tombolnya **disembunyikan** di layar Pengaturan dan game selalu memakai Normal. Di dalam game kecepatan dipercepat lewat tombol **x1 / x5 / x20**. Waktu (dan semua orang) berhenti saat HP atau jendela lain terbuka.
 
 ### Motor ke Pasar (v1.3)
 
@@ -4306,6 +4312,13 @@ Diverifikasi dari APK `com.neopawstudio.warunglife` versionName **1.3.1**, versi
 - Pembaruan HUD, HP, dan panel belanja dijadwalkan supaya tidak tersendat saat banyak data berubah.
 - Rentang GPU yang memakai workaround shader dipersempit, dan paksaan iklan anti-cheat tidak aktif di iOS.
 
+**Koreksi wiki (audit 4 Desember 2026)**
+- Angka peluang ikan di bagian 8.2 disamakan dengan `hasil_alam.json` v1.3.1: wader 51, mujair 27, nila 13,5, lele 5,5, gabus 2,2, baung 0,8; ikan dewa legendaris 0,6%.
+- Lima cerita warga bertanda `bercabang` (5.35-5.39) ditandai **belum aktif**, karena `CERITA_BERCABANG_AKTIF = false` di v1.3.1. Jumlah cerita yang bisa dimainkan tetap **34**.
+- Pilihan **Kecepatan waktu** dihapus dari daftar Pengaturan; tombolnya disembunyikan di v1.3.1 dan game selalu memakai Normal 1,52.
+- Baris biaya **Rp5.000/hari** pada Motor dihapus; motor hanya uang muka Rp2.000.000 + 10 angsuran Rp1.000.000, tanpa biaya harian.
+- Syarat **Level ≥ 1** ditambahkan pada cerita 5.28 Agus Pulang.
+
 ### Ringkasan Fitur & Perubahan v1.3
 
 **Fitur baru**
@@ -4537,6 +4550,5 @@ Empat kelompok menu: **Suara**, **Tampilan**, **Permainan**, **Lainnya**. Bebera
 | **Kirim masukan** | Membuka formulir masukan di browser. |
 | **Kebijakan privasi** | Membuka halaman kebijakan privasi NeoPaw Studio di browser. |
 | **Aturan Main** | Membuka halaman aturan main di browser. |
-| **Kecepatan waktu** | Hanya di menu utama, bukan di dalam game. **Lambat 1,04 / Normal 1,52 / Cepat 2,4** menit game per detik nyata. Jam buka 09.00-17.00 = 480 menit game. Di dalam game kecepatan waktu diganti tombol **x1 / x5 / x20** di layar. |
 
-**Catatan:** pengaturan disimpan otomatis saat layar Pengaturan ditutup.
+**Catatan:** pengaturan disimpan otomatis saat layar Pengaturan ditutup. Pilihan **Kecepatan waktu** sudah disembunyikan dari layar ini sejak v1.3; kecepatan selalu Normal (1,52), dan di dalam game dipercepat lewat tombol x1/x5/x20.
