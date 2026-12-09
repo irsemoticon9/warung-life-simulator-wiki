@@ -203,6 +203,7 @@
 
 /* Gambar aset game di dalam panduan */
 .guide-content img { max-width: 100%; height: auto; border-radius: 8px; vertical-align: middle; }
-.guide-content td img { display: block; margin: 0 auto; }
-.guide-content table:has(img) td { text-align: center; vertical-align: top; }
-.guide-content table:has(img) th { text-align: center; }
+.guide-content .galeri { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.guide-content .galeri figure { margin: 0; width: 104px; text-align: center; }
+.guide-content .galeri img { width: 100%; height: auto; border-radius: 8px; background: var(--wash); }
+.guide-content .galeri figcaption { margin-top: 6px; font-size: 10px; line-height: 1.35; color: var(--muted); }
