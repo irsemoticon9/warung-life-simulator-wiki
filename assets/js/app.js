@@ -694,10 +694,10 @@
       { key: "daftar-upgrade", icon: "⚙️", label: "Daftar Upgrade" },
       { key: "panduan-mini-game", icon: "🎮", label: "Panduan Mini-Game" },
       { key: "kalender", icon: "📅", label: "Kalender" },
+      { key: "lemari-baju", icon: "👕", label: "Lemari Baju & Kostum" },
       { key: "tips-trik", icon: "💡", label: "Tips & Trik" },
       { key: "papan-peringkat", icon: "🏅", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
       { key: "fitur-1-4", icon: "*", label: "Fitur Baru v1.4.1", sep: "VERSI 1.4" },
-      { key: "lemari-baju", icon: "👕", label: "Lemari Baju & Kostum" },
       { key: "change-log", icon: "🗒️", label: "Change Log", sep: "LOG VERSI" }
     ];
     const cur = currentPageKey();
