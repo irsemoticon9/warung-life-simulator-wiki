@@ -4122,7 +4122,7 @@ Untuk pemain baru mulai di v1.0, dari hari pertama sampai kebiasaan harian.
 
 - Level 1-3 fokus jualan dulu. Kipas dan lampu baru terbuka di level 2, spanduk dan bangku di level 3. CCTV, genset, dan QRIS baru penting setelah kejadian acak mulai sering (mulai hari ke-2, 45% per hari).
 - Jangan membayar Rp1.000.000 ke Fariz (Program Bantuan Warung). Itu jebakan, uangnya tidak kembali.
-- Jangan mancing tiap hari: tiap lempar memakan 3% energi (bar di atas layar) dan 3 menit waktu game. Petik buah tidak memotong energi, jadi selang-selingkan keduanya.
+- Jangan mancing tiap hari: tiap lempar memakan **5%** energi (bar di atas layar) dan 3 menit waktu game. Petik buah tidak memotong energi, jadi selang-selingkan keduanya.
 
 **Sering dilupakan**
 
@@ -4155,7 +4155,7 @@ Tips dari komunitas, dikumpulkan dari [posting Threads](https://www.threads.com/
 - **Reputasi**: bantu warga untuk meningkatkan reputasi dan mendapat ulasan bintang 5.
 - **Iklan**: aktifkan iklan untuk mendapat bonus (x2 ikan, dll). Mode pengembang bisa dimatikan dengan kode khusus.
 - **Pindah HP**: progress bisa dipindah ke HP baru lewat kode transfer. Pembelian "Tanpa Iklan" ikut pindah (diverifikasi ke toko). Kalau belum ikut, buka game sekali di HP lama (versi terbaru, dengan internet) lalu buat kode lagi, atau tekan "Pulihkan Pembelian" kalau memakai akun Google yang sama.
-- **Hemat energi**: jangan mancing tiap hari (tiap lempar −3%, **diganti di v1.4.1 menjadi −5%**); petik buah tidak memakai energi, jadi aman diulang. Ngopi (+30%) dan makan mi rebus (+30%) bisa dipakai di hari yang sama.
+- **Hemat energi**: jangan mancing tiap hari (tiap lempar **−5%** sejak v1.4.1); petik buah tidak memakai energi, jadi aman diulang. Ngopi (+30%) dan makan mi rebus (+30%) bisa dipakai di hari yang sama.
 
 ### Iklan Harian
 
@@ -4188,13 +4188,53 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - **Program Bantuan Warung (Fariz)**: JANGAN bayar Rp1.000.000! Ini jebakan (tipu_fariz).
 - **Janji**: hanya hari libur warung. Event khusus hanya muncul di hari libur.
 
-### Tips Mini-Game (v1.0)
-- **OjekKampung**: ambil order sore-malam setelah warung tutup. Butuh motor (beli di Wishlist). Hujan: ongkos +25% tapi jalan licin. Hindari lubang dan polisi tidur; kendaraan lawan bisa pindah lajur. Plafon malam kini acak Rp50.000-100.000 per hari, jadi jangan kaget kalau order tiba-tiba "sepi".
+### Tips Mini-Game (v1.0–v1.4.1)
+- **OjekKampung**: ambil order sore-malam setelah warung tutup. Butuh motor (beli di Wishlist). Hujan: ongkos +25% tapi jalan licin. Hindari lubang dan polisi tidur; kendaraan lawan bisa pindah lajur. Plafon malam **Rp120.000-Rp160.000** (Jumat ×2), maksimal **8 order**. Kalau plafon tercapai muncul "Order malam ini sudah sepi".
 - **Bungkus Rapi**: barang bisa diseret lagi (bug fix). Misi yang ditunda selalu muncul.
-- **Tas**: kini muat 10 barang sejenis per kotak (ikan, buah, barang grosir). **Diganti v1.4.1: 15 barang sejenis per kotak.**
-- **Mancing**: bisa sampai pukul 20.00 dengan suasana senja; energi per lempar turun jadi 3%.
+- **Tas**: muat **15 barang sejenis per kotak** (ikan, buah, barang grosir) sejak v1.4.1, naik dari 10.
+- **Mancing**: bisa sampai pukul 20.00 dengan suasana senja; energi per lempar **5%**. Ikan Mustika Naga hanya muncul 18.00-20.00, maksimal 1 ekor/hari.
 - **Cek QRIS**: cukup 4 pembayaran, HP pembeli diperbesar saat mengambil keputusan. Baca nominal, nama warung, dan notifikasi sebelum TERIMA.
 - **Panen padi**: padi hijau akan menguning sendiri; tunggu sebentar, selalu ada minimal 8 rumpun kuning.
+
+### Tips Adu Laris (v1.3–v1.4.1)
+
+- Duel resmi **10 kali sehari**, butuh energi minimal **15**, dan berhenti pukul **23.30**.
+- Satu duel **60 detik** berisi **40 pembeli** dengan pola borongan kecil, kecil, sedang, sedang, besar. Tiap barang bernilai **Rp6.500**.
+- Layani cepat: tip **Rp100 per detik** sisa kesabaran. Kesabaran mulai 13 detik dan menyusut sampai 8 detik di akhir duel.
+- Beruntun **3×** menaikkan nilai pesanan **×1,1**, beruntun **6×** jadi **×1,2**. Pesanan gagal mereset beruntun.
+- Menang **+3 trofi**, seri **+1**, kalah **0**. Omzet di atas **Rp1.250.000** dianggap tidak wajar dan tidak masuk papan.
+- Lawan mengikuti level warungmu (±1 level) plus beruntunmu, jadi beruntun panjang membuat lawan lebih kuat.
+- **Mode Latihan** bisa kapan saja dan tidak memakai jatah 10×; pakai untuk pemanasan.
+
+### Tips Preman (v1.4)
+
+- Sejak v1.4 preman bisa **dilawan** saat minta uang keamanan: duel **3 ronde** ketuk.
+- Butuh energi minimal **40**. Menang = tidak bayar, reputasi aman, preman **kapok 14 hari**, tapi energi terkuras **separuh**.
+- Kalah = tetap setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit**.
+- Peluang preman datang naik di v1.4 (bobot 1,5 → 2,6): kira-kira **10%** per hari buka biasa, **7,5%** tanggal muda, **12%** sebelum arisan, **3,5%** kalau punya CCTV.
+- CCTV tetap cara termurah menekan frekuensi; duel hanya untuk yang siap kehilangan energi.
+
+### Tips Kerja Brand (v1.4)
+
+- Empat kerja baru: **Wipol** (pel masjid, Kang Hasan), **Rinso** (kucek baju, Nenek Sumi), **Sunlight** (cuci piring, Haji Doni), **Molto** (laundry, Mba Giska).
+- Upah **Rp5.000 lebih besar** dari kerja sampingan biasa. Jadwal pagi, 75 menit, terbuka setelah menyelesaikan cerita pembukanya.
+- Takaran pas di **60-84%** untuk Wipol, Sunlight, dan Molto. Salah takaran tidak menggagalkan, cuma melemahkan alat **20%**; salah mesin atau salah wangi Molto mengurangi skor 1.
+- Rinso: tuang sekali, lalu seret jari mengikuti jejak noda tanpa keluar jalur (target 7, ada 20 rintangan).
+- Molto: pilah putih ke mesin PUTIH dan warna ke mesin BERWARNA, lalu pilih wangi sesuai permintaan pelanggan.
+
+### Tips Mancing v1.4
+
+- Energi per lempar naik dari 3% jadi **5%**, waktu tetap 3 menit. Petik buah tetap gratis, jadi selang-seling.
+- **Mustika Naga** (Rp250.000) hanya muncul **18.00-20.00**, maksimal **1 ekor/hari**, diundi terpisah seperti ikan dewa.
+- **Ikan dewa** peluang **0,6%** per ikan yang menyambar dan **tidak ikut iklan ×2**.
+- Kumpulkan **10 ikan** dalam satu sesi untuk bonus **Rp3.000** sekali per hari; dewa dan Mustika Naga tidak ikut dihitung ganda.
+- Harga lele, gabus, baung turun **30%** di v1.4, jadi jangan andalkan ketiganya sebagai sumber utama.
+
+### Tips Piala & Lemari (v1.4)
+
+- Piala mingguan dihitung **Senin-Minggu**: top **100** = emas, top **10.000** = perak, top **100.000** = perunggu.
+- Piala tampil di **lemari piala** di kamar dan di papan peringkat.
+- Lemari baju berisi **6 kostum**: bawaan, kaos & sarung, batik Mega Mendung, Kemeja Discord, Juragan Emas, koko putih. Cara buka tiap kostum ada di bab 15.
 
 ### Tips Save & Akun
 - Tautkan akun Google untuk simpanan aman di cloud (bonus Rp100.000). Di iPhone bisa juga Masuk dengan Apple.
@@ -4219,7 +4259,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 
 - **Mancing**: lemparkan jauh untuk peluang ikan langka lebih tinggi. Iklan x2 menggandakan jumlah.
 - **Petik buah**: pilih pohon yang matang. Kelapa dari pohon kelapa, bukan dari mini-game.
-- **Energi**: mancing -3% per lempar, petik buah gratis. Selang-seling agar tidak kehabisan energi.
+- **Energi**: mancing **−5%** per lempar, petik buah gratis. Selang-seling agar tidak kehabisan energi.
 
 ### Belanja Grosir (Haji Maman)
 
@@ -4311,7 +4351,7 @@ Aplikasi baru di HP: **Kalkulator**. Berguna untuk menghitung kembalian, total b
 
 ### Kemudahan Lain v1.2
 
-- **Lemari baju** di kamar: dekati lemari, lalu ketuk **Lemari baju**. Isinya terbagi **Baju bawaan**, **Hadiah tester**, dan **Segera hadir**. Pilih baju lalu ketuk **Pakai**; yang sedang dipakai bertanda **Dipakai**. Saat ini **Kaos & sarung** sudah bisa dipakai, baju lain menyusul.
+- **Lemari baju** di kamar: dekati lemari, lalu ketuk **Lemari baju**. Isinya terbagi **Baju bawaan**, **Hadiah tester**, dan **Segera hadir**. Pilih baju lalu ketuk **Pakai**; yang sedang dipakai bertanda **Dipakai**. Enam kostum bisa dipakai (baju bawaan, kaos & sarung, batik Mega Mendung, Kemeja Discord, baju Juragan Emas, koko putih) dan piala mingguan tampil di lemari yang sama. Cara buka tiap kostum ada di bab 15 (Lemari Baju).
 - **Pak Misran nyangkut** saat jalan-jalan? Menu jeda > Pengaturan > **"Pak Misran nyangkut? Pindahkan"**.
 - **Semua tombol yang mengeluarkan uang** bertanya dulu (**Batal / Ya, bayar**), jadi uang tidak hilang karena kepencet.
 - **Pengaturan suara terpisah**: Musik, Efek Suara, dan Suara Sekitar.
