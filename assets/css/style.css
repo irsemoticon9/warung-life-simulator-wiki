@@ -200,6 +200,3 @@
 @keyframes page-in{from{opacity:0;transform:translateY(4px)}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media (prefers-reduced-motion: reduce){.guide-content{transition:opacity var(--page-fade) linear}.guide-content.is-switching{transform:none}.install-button,.install-dialog,.nav-card{transition:none}}
-.guide-content table img{width:22px;height:22px;object-fit:contain;vertical-align:-6px;margin-right:6px;border-radius:4px;background:var(--wash)}
-.guide-content p>img,.guide-content li>img{width:34px;height:34px;object-fit:contain;vertical-align:-11px;margin-right:8px;border-radius:6px;background:var(--wash)}
-@media(max-width:640px){.guide-content table img{width:18px;height:18px;vertical-align:-5px}}

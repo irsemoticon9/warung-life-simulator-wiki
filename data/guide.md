@@ -1,31 +1,31 @@
-# Warung Life Simulator Wiki - Fanmade (v1.3.1)
+# Warung Life Simulator Wiki - Fanmade (v1.4.1)
 > Sebuah Wiki Fanmade untuk Warung Life Simulator.
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
+>
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4/v1.4.1 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.1](#14-fitur-baru-v141).
 
 ## 1. Daftar NPC & Pelanggan
 
 ### NPC (Warga)
 
-![](assets/img/game/potret/misran.webp) **Pak Misran** - pemilik warung dalam game.
-
 Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobrol untuk menyapa mereka.
 
 | ID | Nama | Keterangan |
 |---|---|---|
-| pelajar | ![](assets/img/game/potret/warga_pelajar.webp) Dimas | Warga desa |
-| kantoran | ![](assets/img/game/potret/warga_kantoran.webp) Pak Rudi | Warga desa |
-| ojek | ![](assets/img/game/potret/warga_ojek.webp) Kang Asep | Warga desa |
-| ibu_rumah_tangga | ![](assets/img/game/potret/warga_ibu_rumah_tangga.webp) Bu Ida | Warga desa |
-| anak | ![](assets/img/game/potret/warga_anak.webp) Ucup | Warga desa |
-| nenek | ![](assets/img/game/potret/warga_nenek.webp) Nenek Sumi | Warga desa |
-| siswi | ![](assets/img/game/potret/warga_siswi.webp) Neng Shinta | Warga desa |
-| giska | ![](assets/img/game/potret/warga_giska.webp) Mba Giska | Warga desa |
-| santri_putih | ![](assets/img/game/potret/warga_santri_putih.webp) Kang Fadil | Warga desa |
-| santri_hitam | ![](assets/img/game/potret/warga_santri_hitam.webp) Kang Hasan | Warga desa |
-| tukang | ![](assets/img/game/potret/warga_tukang.webp) Mang Ujang | Warga desa |
-| petani | ![](assets/img/game/potret/warga_petani.webp) Abah Karta | Warga desa |
-| pak_rt | ![](assets/img/game/potret/warga_pak_rt.webp) Pak RT | Warga desa |
-| kurir | ![](assets/img/game/potret/warga_kurir.webp) Kang Dadan | Warga desa |
+| pelajar | Dimas | Warga desa |
+| kantoran | Pak Rudi | Warga desa |
+| ojek | Kang Asep | Warga desa |
+| ibu_rumah_tangga | Bu Ida | Warga desa |
+| anak | Ucup | Warga desa |
+| nenek | Nenek Sumi | Warga desa |
+| siswi | Neng Shinta | Warga desa |
+| giska | Mba Giska | Warga desa |
+| santri_putih | Kang Fadil | Warga desa |
+| santri_hitam | Kang Hasan | Warga desa |
+| tukang | Mang Ujang | Warga desa |
+| petani | Abah Karta | Warga desa |
+| pak_rt | Pak RT | Warga desa |
+| kurir | Kang Dadan | Warga desa |
 | ibu_rumah_tangga | Bu Eni | Warga desa (pengganti Pak Misran di warung setelah epilog) |
 | anak | Raka | Warga desa (kasir baru di warung) |
 | kantoran | Kang Dedi | Warga desa (istirahat di rumah) |
@@ -47,6 +47,15 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 - **Mba Giska**: token listrik, teh botol, air mineral, kopi susu, danda, data 5gb
 - **Pak RT**: sachet, kopi susu, kerupuk
 
+**Perubahan v1.4 (barang brand):** karena `kerupuk` sekarang **Molto**, `buku_tulis` **Wipol**, `sabun` **Sunlight**, `deterjen` **Rinso**, dan `kopi_bubuk` **Garam**, daftar suka ikut bergeser:
+
+- **Ibu rumah tangga**: Molto 2.0, Wipol 2.0 (baru).
+- **Nenek**: Garam 1.5 (dulu 1.0), Wipol 1.5 (baru).
+- **Santri putih/hitam**: Molto 1.5 (baru).
+- **Mba Giska**: Molto 2.0 (baru).
+- **Pak RT**: Wipol 1.5 (baru), **tidak lagi suka kerupuk**.
+- **Pelajar, anak kecil, siswi**: **tidak lagi suka kerupuk dan buku tulis** (nilai 0).
+- **Kantoran, ojek, tukang, petani, Pak RT**: nilai suka Garam turun jadi 0.3-0.5 (dulu 1.0-2.0).
 
 Tipe-tipe pelanggan yang datang ke warung. Setiap tipe punya kesukaan barang yang berbeda, jadi stok yang tepat akan membuat mereka lebih sering belanja.
 
@@ -174,6 +183,7 @@ Tiap tipe warga menyimpan poin akrab tersendiri. Poin naik/turun dari cara kamu 
 - **Langganan setia** (60+): peluang tip 20% dan ulasan bagus 25%.
 - **Sudah seperti keluarga** (85+): sesekali mengirim makanan ke warung, peluang 1/7 per hari, jeda minimal 5 hari, datang pukul 10.00-15.30, tidak saat libur atau Ramadan. Energi yang didapat +15 s.d. +25 tergantung warganya (mis. Nenek +20, Ibu Rumah Tangga +25, Giska +15).
 - Neo bisa dikasih makan setelah quest "Si Neo Hilang" selesai dengan pilihan membantu, butuh stok makanan kucing di warung, dan 1 kali sehari.
+- **Bonus akrab per peran (v1.4.1):** hanya untuk **kurir** dan **Haji Doni**, sebesar **+5% per tingkat akrab di atas Baru kenal**. Kurir: waktu antar lebih cepat 5%/tingkat. Haji Doni: upah kerja "Nasi kotak Jumat" naik 5%/tingkat (`BONUS_AKRAB_PER_TINGKAT`).
 
 ### Warga Membalas Sapaan
 
@@ -213,7 +223,7 @@ Keringanan ini juga menggeser bias harga pasaran ke arah harga naik, lihat **8.9
 | Lvl | Nama | Pelanggan | Barang | Omzet | Hadiah | Khusus | Upgrade wajib | Barang baru |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Pemula | 15 | 25 | Rp100.000 | Rp15.000 | beruntun 5 | - | - |
-| 2 | Mulai Dikenal | 40 | 70 | Rp400.000 | Rp50.000 | multi 8 | kipas | kerupuk |
+| 2 | Mulai Dikenal | 40 | 70 | Rp400.000 | Rp50.000 | multi 8 | kipas | kerupuk (kini **Molto**) |
 | 3 | Langganan Kampung | 90 | 160 | Rp1.000.000 | Rp100.000 | laba_hari 40000 | spanduk, bangku | minuman energi |
 | 4 | Warung Ramai | 180 | 320 | Rp2.200.000 | Rp200.000 | multi 25 | kurir_cepat | - |
 | 5 | Juragan Warung | 350 | 620 | Rp4.500.000 | Rp300.000 | beruntun 20 | radio | - |
@@ -250,7 +260,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
 - **Target:** Rp150.000
 - **Batas:** 12 hari
 - **Level terkait:** 1
-- **Barang terbuka setelah lunas:** teh botol
+- **Barang terbuka setelah lunas:** teh botol (kini **Granita Teh Tarik**) dan **Garam Segitiga Emas** *(v1.4: garam pindah ke sini dari bab arisan Bu Ida)*
 
 **Dialog awal bab:**
 
@@ -316,7 +326,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
   **Agus:** Butuh Rp650.000, Pak. Maaf ya, ngerepotin Bapak terus.
   **Pak Misran:** Jangan bilang begitu. Kamu cepat sembuh, itu yang paling penting.
 
-**Setelah naik level:** *Berkat ajaran Agus, warungmu sekarang melayani top-up e-wallet dan paket data (isi saldonya lewat Belanja Online).*
+**Setelah naik level:** *Berkat ajaran Agus, warungmu sekarang melayani top-up DANA dan paket data (isi saldonya lewat Belanja Online).*
 
 ### Bab 5 - Laptop untuk Kuliah
 
@@ -533,8 +543,6 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
 
 ## 5. Quest Warga
 
-Ada **34 cerita warga yang aktif di v1.3.1**. Lima cerita tambahan (5.35-5.39) sudah ada di data game tetapi masih dimatikan kode, jadi belum bisa ditemui; lihat peringatan sebelum 5.35.
-
 Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjalan-jalan. Pemain mendekat lalu menekan "Sapa" untuk memulai cerita. Setiap cerita punya beberapa tahap yang bisa pindah area atau tokoh. Setiap pilihan berujung pada satu dari lima hasil: membantu, menolak, lanjut ke tahap berikut, mengulang karena jawaban salah, atau menunda sampai nanti. Hasil cerita bisa menambah reputasi, membuka barang baru, atau mengubah frekuensi pelanggan datang. Reputasi adalah skor warung yang menambah keramaian pelanggan; nilainya tidak menentukan level berikutnya.
 
 **Nama di depan dialog** adalah tokoh yang sedang bicara. Narasi ditulis miring tanpa nama.
@@ -547,7 +555,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 - Pilihan: membantu atau menolak.
 - Setelah cerita selesai muncul **obrolan** (percakapan warga).
 
-### 5.1 Ucup Ingin Sekolah
+### 4.1 Ucup Ingin Sekolah
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 1 · HARI SEKOLAH (bukan Minggu) · **JANJI** (hanya hari libur warung) · **hasil menentukan hadiah selanjutnya:** **membantu** membuka **Ucup Juara Kelas**, **menolak** membuka **Susu Sekolah** · *Catatan: jalur membantu langsung membuka susu kotak tanpa perlu menyelesaikan misi Susu Sekolah.*
 
@@ -626,7 +634,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.2 Beras Abah Karta
+### 4.2 Beras Abah Karta
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 1
 #### Tahap 1 - Sawah · Abah Karta (pukul 07.00-17.00)
@@ -727,7 +735,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.3 Persiapan Pengajian
+### 4.3 Persiapan Pengajian
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 2
 #### Tahap 1 - Masjid · Haji Doni (pukul 07.00-17.00)
@@ -792,7 +800,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.4 Surat untuk Emak
+### 4.4 Surat untuk Emak
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 2
 #### Tahap 1 - Pesantren · Kang Hasan (pukul 15.00-21.00)
@@ -860,7 +868,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.5 Layangan Dimas
+### 4.5 Layangan Dimas
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 3 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Sawah · Dimas (pukul 14.00-18.00)
@@ -924,7 +932,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.6 Si Neo Hilang
+### 4.6 Si Neo Hilang
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 4
 #### Tahap 1 - Rumah Warga · Mba Giska (pukul 08.00-18.00)
@@ -1031,7 +1039,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.7 Hadiah Lomba HUT Sekolah
+### 4.7 Hadiah Lomba HUT Sekolah
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 3 · HARI SEKOLAH (bukan Minggu) · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - SD · Neng Shinta (pukul 13.00-17.00)
@@ -1098,7 +1106,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.8 Kasbon Bu Ida
+### 4.8 Kasbon Bu Ida
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 6 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Pasar · Bu Ida (pukul 08.00-19.00, selama pasar buka)
@@ -1167,7 +1175,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.9 Surat dari Cucu
+### 4.9 Surat dari Cucu
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 5 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Rumah Warga · Nenek Sumi (pukul 09.00-17.00)
@@ -1255,7 +1263,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.10 Program Bantuan Warung
+### 4.10 Program Bantuan Warung
 
 - **Syarat muncul:** Level ≥ 6 · Hari ≥ 10 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Warung · Mas Fariz (pukul 10.00-16.00)
@@ -1346,7 +1354,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.11 Snack Rapat Pak Rudi
+### 4.11 Snack Rapat Pak Rudi
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 4 · bukan Ramadan
 #### Tahap 1 - Warung · Pak Rudi (pukul 07.00-10.00)
@@ -1425,7 +1433,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.12 Motor Kang Asep Mogok
+### 4.12 Motor Kang Asep Mogok
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 5
 #### Tahap 1 - SD · Kang Asep (pukul 15.00-20.00)
@@ -1492,7 +1500,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.13 Istri Kang Dadan Melahirkan
+### 4.13 Istri Kang Dadan Melahirkan
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 7
 #### Tahap 1 - Warung · Kang Dadan (pukul 17.00-21.00)
@@ -1556,7 +1564,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.14 Perkakas Mang Ujang
+### 4.14 Perkakas Mang Ujang
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 8
 #### Tahap 1 - Masjid · Mang Ujang (pukul 07.00-12.00)
@@ -1625,7 +1633,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.15 Kitab Kang Fadil
+### 4.15 Kitab Kang Fadil
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 6
 #### Tahap 1 - Pesantren · Kang Fadil (pukul 07.00-12.00)
@@ -1691,7 +1699,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.16 Lampu Kedip Zebra Cross
+### 4.16 Lampu Kedip Zebra Cross
 
 - **Syarat muncul:** Level ≥ 6 · Hari ≥ 9
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 16.00-21.00)
@@ -1756,7 +1764,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.17 Izin Agen Air Galon
+### 4.17 Izin Agen Air Galon
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 1
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-21.00)
@@ -1794,7 +1802,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.18 Pangkalan Gas Resmi
+### 4.18 Pangkalan Gas Resmi
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 1
 #### Tahap 1 - SD · Kang Asep (pukul 15.00-20.00)
@@ -1834,25 +1842,25 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.19 Pesanan Arisan Ibu-Ibu
+### 4.19 Pesanan Arisan Ibu-Ibu
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Pasar · Bu Ida (pukul 08.00-19.00, selama pasar buka)
 
   **Bu Ida:** Eh, Pak Misran, mampir ke pasar juga? Ibu-ibu arisan mau masak besar buat syukuran kampung sebentar lagi.
-  **Bu Ida:** Kami perlu gula pasir sama teh celup yang banyak. Di lapak saya cuma ada buah. Kalau beli di grosir Haji Maman, ibu-ibu repot bolak-balik naik angkot.
+  **Bu Ida:** Kami perlu gula pasir yang banyak. Garamnya sudah ada di warung Bapak, gulanya yang belum. Kalau beli di grosir Haji Maman, ibu-ibu repot bolak-balik naik angkot.
   **Bu Ida:** Kalau Bapak mau sediakan, kami langsung borong. Nanti seterusnya juga belanja di warung Bapak.
-  *Untuk stok pertama gula dan teh celup, Pak Misran harus keluar modal Rp150.000.*
+  *Untuk stok pertama gula pasir, Pak Misran harus keluar modal Rp100.000.* *(v1.4: dulu Rp150.000 untuk gula + teh celup.)*
 
 **Pertanyaan:**
 
-  **Pak Misran:** (Sediakan gula & teh celup dengan modal Rp150.000? Ibu-ibu langsung memborong Rp220.000.)
+  **Pak Misran:** (Sediakan gula pasir dengan modal Rp100.000? Ibu-ibu langsung memborong Rp150.000.)
 **Pilihan jawaban:**
 
-1. **"Sediakan (modal Rp150.000)"**
+1. **"Sediakan (modal Rp100.000)"**
 
-  **Pak Misran:** Siap, Bu Ida. Besok pagi gula dan teh celupnya sudah ada di warung.
-  **Bu Ida:** Alhamdulillah! Ini uang borongannya Rp220.000, Pak. Sisanya nanti ibu-ibu belanja sendiri-sendiri.
+  **Pak Misran:** Siap, Bu Ida. Besok pagi gula pasirnya sudah ada di warung.
+  **Bu Ida:** Alhamdulillah! Ini uang borongannya Rp150.000, Pak. Sisanya nanti ibu-ibu belanja sendiri-sendiri.
 
 2. **"Nanti dulu"**
 
@@ -1860,17 +1868,17 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 **HASIL - BANTU:**
 
-- Uang masuk: Rp220.000
+- Uang masuk: Rp150.000 *(v1.4; dulu Rp220.000)*
 - Keramaian warung: +2%
-- Barang baru terbuka: gula, kopi bubuk
+- Barang baru terbuka: gula *(v1.4: garam sudah terbuka lebih dulu)*
 - Pelanggan: Bu Ida 1,3x lebih sering
 
   **Pop-up "Barang Baru Terbuka!"**
 
-  Ibu-ibu arisan memborong gula dan teh celup. Kini keduanya jadi barang tetap di warung.
+  Ibu-ibu arisan memborong gula pasir. Kini gula pasir jadi barang tetap di warung.
 
-  - Gula pasir & teh celup sekarang bisa dijual
-  - Borongan Rp220.000 (untung Rp70.000)
+  - Gula pasir sekarang bisa dijual
+  - Borongan Rp150.000 (untung Rp50.000)
   - Warung 2% lebih ramai
 
 **Sapaan warga setelah cerita selesai:**
@@ -1881,7 +1889,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.20 Ucup Juara Kelas
+### 4.20 Ucup Juara Kelas
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · HARI SEKOLAH (bukan Minggu) · bukan Ramadan · **JANJI** (hanya hari libur warung) · **setelah** quest "Ucup Ingin Sekolah" selesai dengan hasil **membantu**
 
@@ -1934,7 +1942,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.21 Susu Sekolah
+### 4.21 Susu Sekolah
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · hari sekolah (bukan Minggu) · bukan bulan Ramadan (hari 55-84) · hanya hari libur warung (sejak v1.0 hanya Jumat), dan itu pun hanya kalau ada janji untuk hari itu · setelah menolak "Ucup Ingin Sekolah" · setelah quest "Hadiah Lomba HUT Sekolah" selesai. Tempat: SD, pukul 13.00-17.00.
 
@@ -1988,7 +1996,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.22 Hama Wereng di Sawah
+### 4.22 Hama Wereng di Sawah
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 1
 #### Tahap 1 - Sawah · Abah Karta (pukul 07.00-17.00)
@@ -2046,7 +2054,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.23 Laundry Mba Giska
+### 4.23 Laundry Mba Giska
 
 - **Syarat muncul:** Level ≥ 6 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Rumah Warga · Mba Giska (pukul 09.00-18.00)
@@ -2093,7 +2101,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.24 Loket Token Listrik
+### 4.24 Loket Token Listrik
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 16.00-21.00)
@@ -2134,7 +2142,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.25 Dimas Masuk SMK
+### 4.25 Dimas Masuk SMK
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Sawah · Dimas (pukul 14.00-18.00)
@@ -2196,7 +2204,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.26 Freezer Es Krim
+### 4.26 Freezer Es Krim
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Warung · Kang Dadan (pukul 10.00-17.00)
@@ -2236,7 +2244,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.27 Umrah untuk Ibunda
+### 4.27 Umrah untuk Ibunda
 
 - **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
 #### Tahap 1 - Masjid · Haji Doni (pukul 07.00-17.00)
@@ -2289,9 +2297,9 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.28 Agus Pulang
+### 4.28 Agus Pulang
 
-- **Syarat muncul:** Level ≥ 1 · Hari ≥ 85 · Hari ≤ 85
+- **Syarat muncul:** Hari ≥ 85 · Hari ≤ 85
 #### Tahap 1 - Warung · Agus (pukul 07.00-22.00)
 
   *Hari Raya Idulfitri. Takbir masih terdengar dari masjid. Seorang pemuda dengan ransel besar berjalan pelan ke depan warung.*
@@ -2331,7 +2339,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.29 Takjil Masjid
+### 4.29 Takjil Masjid
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 56 · Hari ≤ 84 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Masjid · Haji Doni (pukul 09.00-17.00)
@@ -2390,7 +2398,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.30 Abah Karta Tersesat
+### 4.30 Abah Karta Tersesat
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1
 #### Tahap 1 - Masjid · Abah Karta (pukul 16.00-21.00)
@@ -2485,7 +2493,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.31 Rahasia Pak Rudi
+### 4.31 Rahasia Pak Rudi
 
 - **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · bukan Ramadan · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Masjid · Pak Rudi (pukul 10.00-15.00)
@@ -2570,7 +2578,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.32 Wali Wisuda Kang Fadil
+### 4.32 Wali Wisuda Kang Fadil
 
 - **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
 #### Tahap 1 - Pesantren · Kang Fadil (pukul 08.00-17.00)
@@ -2653,7 +2661,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ---
 
-### 5.33 Rahasia Kang Dadan
+### 4.33 Rahasia Kang Dadan
 
 - **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
 #### Tahap 1 - Warung · Kang Dadan (pukul 16.00-21.00)
@@ -2736,7 +2744,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 
 
-### 5.34 Kampung Kita
+### 4.34 Kampung Kita
 
 - **Syarat muncul:** Level ≥ 10 · Hari ≥ 1
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-20.00)
@@ -2768,51 +2776,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Pak RT:** Jangan terlalu lama, Pak. Batas waktunya tidak panjang.
 
-#### Tahap 2 - Misi: minta tanda tangan seluruh warga
-
-Misi: minta tanda tangan seluruh warga. Tahap ini **14 warga** ditemui di 7 lokasi berbeda: Rumah Warga (Nenek Sumi, Mba Giska), Warung (pelanggan kantoran, kurir), Masjid (Mang Ujang, Haji Doni), Sawah (Abah Karta, Dimas), Pasar (Bu Ida), SD (Ucup, Neng Shinta, Kang Asep), Pesantren (Kang Fadil, Kang Hasan). Buka pukul **07.00-21.00**.
-
-  *Nenek Sumi menandatangani pelan-pelan, huruf demi huruf.*
-  **Nenek Sumi:** Digusur? Nenek lahir di rumah ini, Misran. Suami Nenek juga berpulang di sini.
-  **Nenek Sumi:** Mana pulpennya. Tangan Nenek gemetar, tapi tanda tangan Nenek masih bagus.
-  **Mba Giska:** Saya kan warga baru, Pak. Boleh ikut tanda tangan?
-  **Pak Misran:** Mba Giska sudah warga kampung ini. Neo juga.
-  **Mba Giska:** (tersenyum) Kalau begitu saya tanda tangan dengan bangga. Di kota saya nggak pernah punya kampung seperti ini.
-  **Pelanggan kantoran:** Kampung ini tempat anak saya belajar naik sepeda, Pak. Tentu saya tanda tangan.
-  **Pelanggan kantoran:** Kalau perlu, saya bantu ketik surat keberatannya. Saya biasa bikin laporan.
-  **Kang Dadan:** Saya antar paket ke seluruh kampung ini, Pak. Tiap pagar saya hafal.
-  **Kang Dadan:** Kalau kampung ini hilang, hilang juga peta di kepala saya. Mana, saya tanda tangan.
-  **Mang Ujang:** Genteng masjid ini saya yang benerin tiap musim hujan, Pak.
-  **Mang Ujang:** Masa mau diratakan buat jalan tol? Saya tanda tangan, pakai cap jempol sekalian!
-  **Haji Doni:** Masjid ini tanah wakaf kakek saya, Pak Misran. Tanah wakaf tidak boleh dijual.
-  **Haji Doni:** Saya tanda tangan, dan surat wakafnya saya bawa ke musyawarah. Biar mereka lihat sendiri.
-  **Abah Karta:** Sawah ini Abah tanam bareng Ambu waktu masih muda...
-  **Abah Karta:** Abah mungkin suka lupa banyak hal, Pak Misran. Tapi Abah nggak akan lupa tanah ini.
-  *Abah Karta menandatangani dengan tangan bergetar.*
-  *Bu Ida sedang menata buah di lapaknya.*
-  **Bu Ida:** Pak, saya takut. Katanya ganti ruginya besar. Suami saya sempat tergoda...
-  **Pak Misran:** Uang bisa habis, Bu. Tetangga yang saling tolong begini nggak bisa dibeli.
-  **Bu Ida:** ...Iya, Pak. Waktu sawah kami gagal panen, yang bantu ya warga sini. Saya tanda tangan.
-  **Dimas:** Pak, saya sudah 17 tahun! Tanda tangan saya sah, kan?
-  **Pak Misran:** Sah, Dimas.
-  **Dimas:** Saya juga mau bikin video soal kampung kita, Pak. Biar orang kota tahu kampung ini indah.
-  **Ucup:** Pak Misran, kampung kita mau dihapus?
-  **Pak Misran:** Belum, Cup. Makanya Bapak minta tanda tangan semua orang.
-  **Ucup:** Ucup belum bisa tanda tangan... Ucup gambar saja, ya? Ini gambar warung Pak Misran.
-  *Ucup menggambar warung kecil dengan matahari besar di atasnya. Pak Misran menyelipkannya di lembar tanda tangan.*
-  **Neng Shinta:** Pak, teman-teman sekelas juga mau bikin poster: "Kampung Kami Bukan Jalan Tol"!
-  **Neng Shinta:** Tanda tangan saya pakai pulpen warna pink, ya, Pak, hehe.
-  **Kang Asep:** Jalan tol mah buat orang lewat, Pak. Kita mah orang yang tinggal.
-  **Kang Asep:** Anak-anak ojek pangkalan juga mau datang ke musyawarah. Saya tanda tangan!
-  **Kang Fadil:** Pesantren juga dapat surat yang sama, Pak. Kiai sudah menandatanganinya.
-  **Kang Fadil:** Kami para santri akan ikut ke musyawarah dan mendoakan kampung ini.
-  **Kang Hasan:** Kampung Emak saya dulu juga digusur, Pak. Sampai akhir hayatnya, Emak masih sering cerita soal rumah lamanya.
-  **Kang Hasan:** Jangan sampai terjadi lagi di sini. Ini tanda tangan saya.
-
-Sesudah semua ditemui:
-
-  *Lembar tanda tangan itu kini penuh: dua belas tanda tangan, satu gambar warung, dan satu cap jempol.*
-  **Pak Misran:** Alhamdulillah... semuanya setuju. Saya harus segera menemui Pak RT.
+#### Tahap 2 - ? · ? (pukul 07.00-21.00)
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
@@ -2874,14 +2838,21 @@ Sesudah semua ditemui:
 ---
 
 
-> **⚠️ Belum aktif di v1.3.1.** Lima cerita di bawah (5.35-5.39) ada di `event.json` tetapi dimatikan kode: `game_state.gd` menyetel `CERITA_BERCABANG_AKTIF = false`, dan game menghapus kelimanya dari daftar event saat dimuat. Cerita ini **tidak bisa ditemui** di v1.3 maupun v1.3.1. Isinya tetap didokumentasikan di sini sebagai data yang sudah disiapkan pengembang, lengkap dengan dialog aslinya.
+### Balas Budi Warga
 
-**Jumlah cerita warga yang bisa dimainkan di v1.3.1: 34**, bukan 39.
+Warga yang pernah kamu bantu di quest bisa membalas budi. Yang dihitung sebagai penolong: NPC tipe itu, kecuali Fariz, Agus, dan Preman. Tiap bentuk balas budi maksimal **sekali per 14 hari**, kecuali patungan sewa yang punya aturan sendiri (lihat di bawah).
 
-### 5.35 Dompet Kang Asep
+- **Sewa kios menunggak**: pada minggu ke-2, penolong patungan **15% tunggakan per orang** (maksimal **50%**, dibulatkan ke Rp1.000). Mulai v1.0 bantuan ini dibatasi: maksimal **2 kali seumur simpanan** dan jarak antar bantuan minimal **60 hari**. Kalau jatahnya habis, warga tidak bisa patungan sewa lagi. Kalau lunas, hitungan minggu tunggakan direset; kalau belum, kamu dapat tambahan waktu seminggu.
+- **Preman nongkrong**: durasi kejadian dipotong **15% per penolong**, dengan batas bawah 40 menit.
 
-- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · bercabang · **⚠️ belum aktif di v1.3.1**
+Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak atau ada preman.
 
+---
+
+
+### 4.35 Dompet Kang Asep
+
+- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1
 #### Tahap 1 - Rumah Warga · Nenek Sumi (pukul 08.00-16.00)
 
   **Nenek Sumi:** Misran, sini sebentar. Tadi Nenek menemukan ini di jalan dekat pos ronda.
@@ -2899,13 +2870,12 @@ Sesudah semua ditemui:
   **Pak Misran:** Iya, Nek. Sore nanti Kang Asep biasanya mangkal di depan SD.
   *Temui Kang Asep di depan SD sore hari.*
 
-2. **"Nanti saja"** (menunda)
+2. **"Nanti saja"**
 
   **Nenek Sumi:** Jangan lama-lama, ya. Kasihan, pasti dia lagi bingung.
 
-#### Tahap 2 - SD · Kang Asep (pukul 15.00-20.00)
+#### Tahap 2 - Depan SD · Kang Asep (pukul 15.00-20.00)
 
-  **Pak Misran:** (Cari Kang Asep di depan SD.)
   **Kang Asep:** Pak Misran! Saya dari pagi bolak-balik nyari dompet. Itu... itu dompet saya, Pak?
   **Pak Misran:** Nenek Sumi yang menemukan di dekat pos ronda.
   **Kang Asep:** Alhamdulillah! STNK-nya ada. Uangnya... masih ada, Pak? Itu buat bayar cicilan motor besok.
@@ -2915,27 +2885,29 @@ Sesudah semua ditemui:
   **Pak Misran:** (Apa yang Pak Misran katakan?)
 **Pilihan jawaban:**
 
-1. **"Lengkap, Kang. Silakan dihitung"**
+1. **"Lengkap, Kang. Silakan dihitung"** *(jujur)*
 
   **Kang Asep:** Tiga ratus ribu... pas! Ya Allah, Pak. Saya nggak tahu harus bilang apa.
   **Pak Misran:** Bilang terima kasih ke Nenek Sumi saja, Kang. Beliau yang menemukan.
   **Kang Asep:** Siap, Pak. Mulai hari ini, kalau Bapak perlu antar barang, saya yang antar. Gratis!
 
-2. **"Isinya tinggal Rp100 ribu, Kang"**
+2. **"Isinya tinggal Rp100 ribu, Kang"** *(ambil uang)*
 
   *Pak Misran menyerahkan dompet itu. Dua lembar seratus ribuan sudah pindah ke saku bajunya.*
   **Kang Asep:** Cuma seratus...? Ya sudah, Pak. Mungkin jatuh waktu saya buru-buru.
   **Kang Asep:** Yang penting STNK-nya selamat. Makasih, Pak Misran.
   *Kang Asep tersenyum, tapi matanya sempat menatap Pak Misran agak lama.*
 
-3. **"Lengkap. Tapi boleh minta uang rokok?"**
+3. **"Lengkap. Tapi boleh minta uang rokok?"** *(imbalan)*
 
   **Kang Asep:** Oh... iya, Pak, tentu. Ini lima puluh ribu.
   *Kang Asep menyerahkan uangnya sambil tersenyum kaku.*
 
-**HASIL - BANTU:**
+**HASIL - JUJUR:**
 
-- Reputasi: +2 (hanya cabang jujur)
+- Reputasi: +2
+- Pesan WA: Kang Asep: "Pak Misran, dompet saya kembali utuh. Saya cerita ke penumpang semua. Makasih, Pak!"
+- Kang Asep sekarang percaya penuh. Di **Minimarket di Ujung Jalan** dan **Siapa Pegang Kas Kampung?** ia membela Pak Misran di depan warga.
 
   **Pop-up "Dompet Kembali Utuh"**
 
@@ -2944,23 +2916,48 @@ Sesudah semua ditemui:
   - Kang Asep makin akrab dengan Pak Misran
   - +2 ulasan bintang 5 dari warga
 
-**HASIL - CABANG LAIN:**
+**HASIL - AMBIL UANG:**
 
-- **Ambil Rp200.000:** uang +Rp200.000, tanpa perubahan reputasi. Pop-up "Dompet Kembali": *"Kang Asep menerima dompetnya. Rp200 ribu masuk ke laci warung. Tidak ada yang tahu... untuk sekarang."*
-- **Minta imbalan:** uang +Rp50.000, reputasi -1. Pop-up "Dompet Kembali": *"Kang Asep berterima kasih, tapi di pangkalan ojek ia bercerita bahwa Pak Misran minta imbalan."* — 1 ulasan bintang 3.
+- Uang: **+Rp200.000**
+- Reputasi: 0
+
+  **Pop-up "Dompet Kembali"**
+
+  Kang Asep menerima dompetnya. Rp200 ribu masuk ke laci warung. Tidak ada yang tahu... untuk sekarang.
+
+  - +Rp200.000
+
+**HASIL - MINTA IMBALAN:**
+
+- Uang: **+Rp50.000**
+- Reputasi: -1
+
+  **Pop-up "Dompet Kembali"**
+
+  Kang Asep berterima kasih, tapi di pangkalan ojek ia bercerita bahwa Pak Misran minta imbalan.
+
+  - +Rp50.000
+  - 1 ulasan bintang 3 dari warga
 
 **Sapaan warga setelah cerita selesai:**
 
-- **Jujur:** **Kang Asep:** Pak Misran, dompet saya sekarang saya ikat tali ke celana. Nggak mau kejadian lagi, hehe. / **Pak Misran:** Bagus, Kang. Tapi kalau jatuh lagi, insyaallah kembali.
-- **Ambil:** **Kang Asep:** Pak, saya masih heran. Pagi itu saya yakin isinya tiga ratus ribu... / **Pak Misran:** (Pak Misran pura-pura sibuk menghitung kembalian.)
-- **Imbalan:** **Kang Asep:** Pak Misran, sehat? Saya buru-buru, ada penumpang. / **Pak Misran:** (Kang Asep sekarang jarang mengobrol lama.)
+*Cabang jujur:*
+
+- **Kang Asep:** Pak Misran, dompet saya sekarang saya ikat tali ke celana. Nggak mau kejadian lagi, hehe. / **Pak Misran:** Bagus, Kang. Tapi kalau jatuh lagi, insyaallah kembali.
+
+*Cabang ambil uang:*
+
+- **Kang Asep:** Pak, saya masih heran. Pagi itu saya yakin isinya tiga ratus ribu... / **Pak Misran:** (Pak Misran pura-pura sibuk menghitung kembalian.)
+
+*Cabang minta imbalan:*
+
+- **Kang Asep:** Pak Misran, sehat? Saya buru-buru, ada penumpang. / **Pak Misran:** (Kang Asep sekarang jarang mengobrol lama.)
 
 ---
 
-### 5.36 Ucup dan Sebatang Cokelat
+### 4.36 Ucup dan Sebatang Cokelat
 
-- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · bercabang · **⚠️ belum aktif di v1.3.1**
-
+- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1
 #### Tahap 1 - Warung · Ucup (pukul 16.00-19.00)
 
   *Dari balik etalase, Pak Misran melihat Ucup memasukkan sebatang cokelat ke saku celananya.*
@@ -2974,33 +2971,27 @@ Sesudah semua ditemui:
   **Pak Misran:** (Apa yang Pak Misran lakukan?)
 **Pilihan jawaban:**
 
-1. **"Bapak antar kamu ke rumah, bilang ke ibumu"**
+1. **"Bapak antar kamu ke rumah, bilang ke ibumu"** *(lapor)*
 
   **Ucup:** Jangan, Pak... nanti Ucup dimarahi...
   *Sore itu ibu Ucup datang ke warung membayar cokelat itu. Ucup bersembunyi di belakang ibunya, matanya merah.*
 
-2. **"Ambil saja. Anggap hadiah dari Bapak"**
+2. **"Ambil saja. Anggap hadiah dari Bapak"** *(maaf)*
 
   **Pak Misran:** Ya sudah, bawa untuk adikmu. Tapi lain kali bilang dulu, ya.
   **Ucup:** Beneran, Pak? Makasih, Pak Misran! Ucup janji nggak gitu lagi!
   *Ucup berlari pulang. Pak Misran tidak yakin apakah keputusannya benar.*
 
-3. **"Bantu Bapak angkat kardus, cokelatnya jadi upahmu"**
+3. **"Bantu Bapak angkat kardus, cokelatnya jadi upahmu"** *(kerja)*
 
   **Pak Misran:** Cokelat itu harus dibayar, Cup. Tapi bayarnya boleh pakai tenaga. Sejam bantu Bapak susun kardus, setuju?
   **Ucup:** Setuju, Pak!
   *Satu jam kemudian, Ucup berkeringat tapi tersenyum lebar memegang cokelat yang sekarang benar-benar miliknya.*
   **Ucup:** Pak, kalau Ucup butuh uang lagi, boleh bantu-bantu di sini lagi?
 
-**HASIL - BANTU:**
+**HASIL - LAPOR:**
 
-  **Pop-up "Cerita Selesai"**
-
-  Ucup pulang membawa cokelat untuk adiknya.
-
-  - Ucup makin akrab dengan Pak Misran
-
-**HASIL - TOLAK:**
+- Reputasi: 0
 
   **Pop-up "Cerita Selesai"**
 
@@ -3008,165 +2999,212 @@ Sesudah semua ditemui:
 
   - Ucup jadi agak takut ke warung
 
-**HASIL - CABANG KHUSUS:**
+**HASIL - MAAFKAN:**
 
-- **Kerja (opsi 3):** pop-up "Upah Pertama Ucup" — *"Ucup belajar bahwa sesuatu yang berharga harus diusahakan. Sejak hari itu ia sering menawarkan bantuan."* Ucup makin akrab.
+- Reputasi: 0
+
+  **Pop-up "Cerita Selesai"**
+
+  Ucup pulang membawa cokelat untuk adiknya.
+
+  - Ucup makin akrab dengan Pak Misran
+
+**HASIL - KERJA (paling disarankan):**
+
+- Reputasi: 0
+- Membantu Ucup memakan waktu game **60 menit**
+
+  **Pop-up "Upah Pertama Ucup"**
+
+  Ucup belajar bahwa sesuatu yang berharga harus diusahakan. Sejak hari itu ia sering menawarkan bantuan.
+
+  - Ucup makin akrab dengan Pak Misran
+  - Di **Agus Ingin Pulang** dan **Siapa Pegang Kas Kampung?**, Ucup ikut muncul membantu
 
 **Sapaan warga setelah cerita selesai:**
 
-- **Kerja:** **Ucup:** Pak Misran, ada kardus yang perlu diangkat? Ucup kuat, lho! / **Pak Misran:** Nanti sore, ya, Cup. Belajar dulu.
-- **Maaf:** **Ucup:** Pak, adik Ucup suka banget cokelatnya. Katanya cokelat paling enak sedunia. / **Pak Misran:** Syukurlah, Cup.
-- **Lapor:** **Ucup:** ...Siang, Pak. / **Pak Misran:** (Ucup buru-buru lewat tanpa menoleh.)
+*Cabang kerja:*
+
+- **Ucup:** Pak Misran, ada kardus yang perlu diangkat? Ucup kuat, lho! / **Pak Misran:** Nanti sore, ya, Cup. Belajar dulu.
+
+*Cabang maaf:*
+
+- **Ucup:** Pak, adik Ucup suka banget cokelatnya. Katanya cokelat paling enak sedunia. / **Pak Misran:** Syukurlah, Cup.
+
+*Cabang lapor:*
+
+- **Ucup:** ...Siang, Pak. / **Pak Misran:** (Ucup buru-buru lewat tanpa menoleh.)
 
 ---
 
-### 5.37 Agus Ingin Pulang
+### 4.37 Agus Ingin Pulang
 
-- **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · bercabang · bukan warga akrab · **⚠️ belum aktif di v1.3.1**
-
+- **Syarat muncul:** Level ≥ 8 · Hari ≥ 1
 #### Tahap 1 - Warung · Agus (pukul 06.00-09.00)
 
   *Pagi-pagi sekali, seorang pemuda berdiri di depan warung dengan ransel besar. Agus pulang naik bus malam tanpa kabar.*
   **Agus:** Pak... Agus mau ngomong sesuatu, tapi Bapak jangan marah dulu, ya.
   **Agus:** Nilai Agus semester ini turun. Agus capek, Pak. Tiap hari mikirin uang kos, uang kuliah, uang yang Bapak kirim...
   **Agus:** Agus mau berhenti kuliah. Agus bantu Bapak jaga warung saja. Biar Bapak nggak kerja sendirian.
-  *Kalau sudah menyelesaikan Ucup dan Sebatang Cokelat dengan cabang kerja: Ucup lewat sambil membawa kardus, melambai ke Agus.*
-  **Agus:** Tuh, Pak. Ucup saja bisa bantu Bapak. Masa anak sendiri nggak?
+  *Ucup lewat sambil membawa kardus, melambai ke Agus.* *(hanya kalau `ucup_belajar`)*
+  **Agus:** Tuh, Pak. Ucup saja bisa bantu Bapak. Masa anak sendiri nggak? *(hanya kalau `ucup_belajar`)*
 
 **Pertanyaan:**
 
   **Pak Misran:** (Apa jawaban Pak Misran?)
 **Pilihan jawaban:**
 
-1. **"Lanjutkan kuliahmu. Biar Bapak yang kerja"**
+1. **"Lanjutkan kuliahmu. Biar Bapak yang kerja"** *(kuliah)*
 
   **Pak Misran:** Gus, Bapak buka warung ini supaya kamu bisa jadi lebih dari Bapak. Jangan berhenti di tengah jalan.
   **Agus:** Tapi, Pak...
   **Pak Misran:** Nilai turun itu biasa. Yang penting kamu bangkit lagi. Bapak percaya sama kamu.
   **Agus:** (diam lama) ...Iya, Pak. Agus balik ke kota sore ini. Agus janji semester depan lebih baik.
 
-2. **"Cuti dulu. Istirahat dan bantu Bapak beberapa hari"**
+2. **"Cuti dulu. Istirahat dan bantu Bapak beberapa hari"** *(cuti)*
 
   **Pak Misran:** Kamu capek, Gus. Bapak juga pernah capek. Istirahat di sini dulu, bantu Bapak beberapa hari.
   **Pak Misran:** Nanti kalau pikiranmu sudah jernih, baru kita putuskan bareng.
   **Agus:** Makasih, Pak. Agus kira Bapak bakal marah besar...
   *Untuk pertama kalinya setelah sekian lama, Agus tertawa lepas di depan warung.*
 
-3. **"Bapak kerja keras buat kamu, kok malah mau berhenti?!"**
+3. **"Bapak kerja keras buat kamu, kok malah mau berhenti?!"** *(marah)*
 
   **Pak Misran:** Bapak bangun subuh, tutup malam, semua buat kamu! Kamu malah mau berhenti?!
   **Agus:** ...Agus ngerti, Pak. Maaf sudah bikin Bapak kecewa.
   *Agus kembali ke kota siang itu juga. Pesan Wasap-nya sejak hari itu jadi pendek-pendek.*
 
-**HASIL - BANTU:**
+**HASIL - KULIAH:**
 
-  **Pop-up "Agus Pulang"**
+  **Pop-up "Agus Kembali Kuliah"**
 
-  Pak Misran dan Agus bicara dari hati ke hati.
+  Agus berangkat ke kota dengan semangat baru.
 
-- **Kuliah (opsi 1):** pop-up "Agus Kembali Kuliah" — *"Agus berangkat ke kota dengan semangat baru."* Chat Agus: *"Pak, Agus sudah sampai. Makasih ya, Pak. Agus nggak akan nyerah."*
-- **Cuti (opsi 2):** pop-up "Agus di Rumah" — *"Agus istirahat di kampung dan membantu Pak Misran beberapa hari."* Agus membantu di warung **3 hari** (mulai besok).
+  - Agus semangat kuliah lagi
+- Pesan WA: Agus: "Pak, Agus sudah sampai. Makasih ya, Pak. Agus nggak akan nyerah."
 
-**HASIL - TOLAK:**
+**HASIL - CUTI:**
+
+- Agus membantu di warung **3 hari** (mulai besok)
+- Saat **Minimarket di Ujung Jalan** muncul, Agus masih di kampung dan ikut bertanya ke warga
+
+  **Pop-up "Agus di Rumah"**
+
+  Agus istirahat di kampung dan membantu Pak Misran beberapa hari.
+
+  - Agus membantu di warung 3 hari (mulai besok)
+
+**HASIL - MARAH:**
 
   **Pop-up "Agus Kembali ke Kota"**
 
   Agus pergi dengan hati berat.
-
-- Chat Agus: *"Agus sudah sampai kos, Pak."*
+- Pesan WA: Agus: "Agus sudah sampai kos, Pak."
 
 ---
 
-### 5.38 Minimarket di Ujung Jalan
+### 4.38 Minimarket di Ujung Jalan
 
-- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · bercabang · bukan warga akrab · **⚠️ belum aktif di v1.3.1**
-
+- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-17.00)
 
   **Pak RT:** Pak Misran, ada kabar penting. Perusahaan minimarket mau sewa lahan kosong di ujung jalan.
   **Pak RT:** Mereka minta tanda tangan warga. Katanya tiap rumah yang tanda tangan dapat uang Rp300 ribu.
   **Pak Misran:** Minimarket? Di kampung kita?
   **Pak RT:** Warga pada nanya ke saya: Pak Misran setuju atau tidak? Warung Bapak yang paling kena dampaknya.
-  *Kalau sudah menyelesaikan Dompet Kang Asep dengan cabang jujur:*
-  **Pak RT:** Kang Asep bilang dia ikut Pak Misran saja. Katanya orang jujur pasti mikirin kampung.
-  *Kalau sudah menyelesaikan Agus Ingin Pulang dengan cabang cuti:*
-  **Pak RT:** Agus juga sudah keliling minta pendapat anak-anak muda, Pak. Rajin anak Bapak.
+  **Pak RT:** Kang Asep bilang dia ikut Pak Misran saja. Katanya orang jujur pasti mikirin kampung. *(hanya kalau `asep_utang_budi`)*
+  **Pak RT:** Agus juga sudah keliling minta pendapat anak-anak muda, Pak. Rajin anak Bapak. *(hanya kalau `agus_cuti`)*
 
 **Pertanyaan:**
 
   **Pak Misran:** (Apa sikap Pak Misran?)
 **Pilihan jawaban:**
 
-1. **"Saya tidak setuju. Mari ajak warga menolak"**
+1. **"Saya tidak setuju. Mari ajak warga menolak"** *(tolak)*
 
   **Pak Misran:** Warung kecil di kampung ini bukan cuma warung saya, Pak RT. Ada Bu Ida, ada pedagang pasar.
   **Pak RT:** Saya sepakat. Nanti malam kita kumpul di masjid.
 
-2. **"Usul: boleh buka, asal produk warga dititip di sana"** (hanya muncul kalau nilai **percaya** ≥ 2)
+2. **"Usul: boleh buka, asal produk warga dititip di sana"** (baru terbuka kalau warga sudah cukup percaya, kepercayaan 2 ke atas)
 
   **Pak Misran:** Bagaimana kalau kita minta syarat: kerupuk Bu Ida, gula aren Abah Karta, semua dititip di rak mereka.
   **Pak RT:** Wah, itu ide bagus! Warga pasti percaya kalau Pak Misran yang usul.
   *Perusahaan setuju. Minimarket dibuka dengan rak khusus produk kampung.*
 
-3. **"Setuju saja. Kampung butuh kemajuan"**
+3. **"Setuju saja. Kampung butuh kemajuan"** *(setuju)*
 
   **Pak RT:** Oh... baik, Pak. Kalau Pak Misran setuju, warga lain juga pasti ikut.
   *Seminggu kemudian, papan nama minimarket berwarna terang berdiri di ujung jalan.*
 
-**HASIL - BANTU:**
-
-  **Pop-up "Cerita Selesai"**
-
-  Warga mengikuti sikap Pak Misran.
-
-- **Tolak (opsi 1):** reputasi +2, pop-up "Kampung Menolak" — *"Malam itu warga sepakat menolak. Lahan kosong di ujung jalan dijadikan lapangan voli."* Warung sedikit lebih ramai (+2%), +2 ulasan bintang 5.
-- **Kompromi (opsi 2):** reputasi +3, pop-up "Rak Produk Kampung" — *"Minimarket buka, tapi produk warga ikut terjual di sana. Warga bangga, dan tetap belanja harian di warung Pak Misran."* Warung sedikit lebih ramai (+1%), +3 ulasan bintang 5.
-
 **HASIL - TOLAK:**
 
-  **Pop-up "Cerita Selesai"**
+- Reputasi: +2
+- Keramaian warung: **+2%**
 
-  Minimarket berdiri di ujung jalan.
+  **Pop-up "Kampung Menolak"**
 
-- **Setuju (opsi 3):** uang +Rp300.000, pop-up "Minimarket Buka" — *"Pak Misran menerima uang tanda tangan. Sebagian pembeli sekarang belanja di minimarket."* Warung sedikit lebih sepi (-3%).
+  Malam itu warga sepakat menolak. Lahan kosong di ujung jalan dijadikan lapangan voli.
+
+  - Warung sedikit lebih ramai
+  - +2 ulasan bintang 5 dari warga
+
+**HASIL - KOMPROMI:**
+
+- Reputasi: +3
+- Keramaian warung: **+1%**
+
+  **Pop-up "Rak Produk Kampung"**
+
+  Minimarket buka, tapi produk warga ikut terjual di sana. Warga bangga, dan tetap belanja harian di warung Pak Misran.
+
+  - Warung sedikit lebih ramai
+  - +3 ulasan bintang 5 dari warga
+
+**HASIL - SETUJU:**
+
+- Uang: **+Rp300.000**
+- Keramaian warung: **-3%**
+
+  **Pop-up "Minimarket Buka"**
+
+  Pak Misran menerima uang tanda tangan. Sebagian pembeli sekarang belanja di minimarket.
+
+  - +Rp300.000
+  - Warung sedikit lebih sepi
 
 ---
 
-### 5.39 Siapa Pegang Kas Kampung?
+### 4.39 Siapa Pegang Kas Kampung?
 
-- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · **setelah "Dompet Kang Asep" selesai** · bercabang · bukan warga akrab · **⚠️ belum aktif di v1.3.1**
-
+- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · **setelah cerita "Dompet Kang Asep" selesai**, apa pun pilihanmu di sana
 #### Tahap 1 - Masjid · Pak RT (pukul 16.00-21.00)
 
   **Pak RT:** Pak Misran, warga sudah mengumpulkan Rp5 juta untuk memperbaiki pos ronda dan lampu jalan.
   **Pak RT:** Kami butuh bendahara: orang yang pegang uangnya dan belanja bahannya. Banyak warga menyebut nama Bapak.
-  *Kalau Dompet Kang Asep selesai dengan cabang jujur:*
-  *Kang Asep yang sedang duduk di teras masjid langsung berdiri.*
-  **Kang Asep:** Saya setuju, Pak RT! Dompet saya dulu kembali utuh, sampai ke receh-recehnya.
-  *Kalau Dompet Kang Asep selesai dengan cabang ambil:*
-  *Kang Asep yang sedang duduk di teras masjid menatap Pak Misran, lalu berbisik pada Pak RT.*
-  **Pak RT:** (pelan) Pak Misran... Kang Asep bilang uang di dompetnya dulu kurang dua ratus ribu. Itu cuma salah paham, kan?
-  *Kalau Ucup dan Sebatang Cokelat selesai dengan cabang kerja:*
-  *Dari jauh, Ucup mengacungkan jempol. "Ucup bantu angkat semen, Pak!"*
+  *Kang Asep yang sedang duduk di teras masjid langsung berdiri.* *(hanya kalau `asep_utang_budi`)*
+  **Kang Asep:** Saya setuju, Pak RT! Dompet saya dulu kembali utuh, sampai ke receh-recehnya. *(hanya kalau `asep_utang_budi`)*
+  *Kang Asep yang sedang duduk di teras masjid menatap Pak Misran, lalu berbisik pada Pak RT.* *(hanya kalau `ambil_uang_asep`)*
+  **Pak RT:** (pelan) Pak Misran... Kang Asep bilang uang di dompetnya dulu kurang dua ratus ribu. Itu cuma salah paham, kan? *(hanya kalau `ambil_uang_asep`)*
+  *Dari jauh, Ucup mengacungkan jempol. "Ucup bantu angkat semen, Pak!"* *(hanya kalau `ucup_belajar`)*
 
 **Pertanyaan:**
 
   **Pak Misran:** (Apa jawaban Pak Misran?)
 **Pilihan jawaban:**
 
-1. **"Saya bersedia, Pak RT"** (tidak muncul kalau pernah mengambil uang Kang Asep)
+1. **"Saya bersedia, Pak RT"** (hanya ada kalau Pak Misran tidak pernah mengambil uang Kang Asep)
 
   **Pak RT:** Alhamdulillah. Saya umumkan di grup, ya.
   *Dua minggu kemudian, pos ronda dicat ulang dan lampu jalan menyala terang sampai ujung gang.*
 
-2. **"Sebelumnya saya mau mengaku sesuatu..."** (hanya muncul kalau pernah mengambil uang Kang Asep)
+2. **"Sebelumnya saya mau mengaku sesuatu..."** (hanya ada kalau Pak Misran pernah mengambil uang Kang Asep)
 
   **Pak Misran:** Kang Asep benar. Waktu itu saya ambil dua ratus ribu dari dompetnya. Saya khilaf.
   *Pak Misran mengembalikan uang itu ke tangan Kang Asep. Masjid mendadak sunyi.*
   **Kang Asep:** ...Saya hargai kejujuran Bapak. Nggak semua orang berani ngaku di depan warga.
   **Pak RT:** Kalau begitu saya tetap minta Bapak jadi bendahara. Orang yang berani mengaku salah, insyaallah amanah.
 
-3. **"Itu salah paham. Saya tetap bersedia"** (hanya muncul kalau pernah mengambil uang Kang Asep)
+3. **"Itu salah paham. Saya tetap bersedia"** (hanya ada kalau Pak Misran pernah mengambil uang Kang Asep)
 
   **Pak RT:** ...Begitu, ya. Saya rundingkan dulu dengan warga.
   *Malamnya, di grup warga, Pak RT mengumumkan bendahara baru: Haji Doni.*
@@ -3175,31 +3213,59 @@ Sesudah semua ditemui:
 
   **Pak RT:** Baik, Pak. Kami cari orang lain. Tapi kalau berubah pikiran, kabari saya.
 
-**HASIL - BANTU:**
+**HASIL - BENDAHARA:**
+
+- Reputasi: +3
+
+  **Pop-up "Bendahara Kampung"**
+
+  Pak Misran dipercaya memegang kas kampung. Pos ronda dan lampu jalan selesai diperbaiki.
+
+  - +3 ulasan bintang 5 dari warga
+- Pesan WA: Pak RT: "Bapak-Ibu, pos ronda & lampu jalan sudah beres. Laporan belanja lengkap dari Pak Misran sudah saya tempel di pos. Hatur nuhun!"
+
+**HASIL - MENGAKU:**
+
+- Uang: **-Rp200.000** (dikembalikan ke Kang Asep)
+- Reputasi: +1
+
+  **Pop-up "Berani Mengaku"**
+
+  Pak Misran mengembalikan uang Kang Asep di depan warga. Pak RT tetap mempercayakan kas kampung kepadanya.
+
+  - -Rp200.000 dikembalikan ke Kang Asep
+  - +1 ulasan bintang 5 dari warga
+
+**HASIL - MENGELAK:**
+
+- Reputasi: -2
+
+  **Pop-up "Warga Mulai Curiga"**
+
+  Haji Doni menjadi bendahara. Beberapa warga mulai berbisik tentang Pak Misran.
+
+  - 2 ulasan bintang 1 dari warga
+
+**HASIL - MENOLAK:**
 
   **Pop-up "Cerita Selesai"**
 
-- **Bersedia (opsi 1):** reputasi +3, pop-up "Bendahara Kampung" — *"Pak Misran dipercaya memegang kas kampung. Pos ronda dan lampu jalan selesai diperbaiki."* +3 ulasan bintang 5. Chat dari Pak RT: *"Bapak-Ibu, pos ronda & lampu jalan sudah beres. Laporan belanja lengkap dari Pak Misran sudah saya tempel di pos. Hatur nuhun!"*
-- **Mengaku (opsi 2):** reputasi +1, uang **-Rp200.000** dikembalikan ke Kang Asep, pop-up "Berani Mengaku" — *"Pak Misran mengembalikan uang Kang Asep di depan warga. Pak RT tetap mempercayakan kas kampung kepadanya."* +1 ulasan bintang 5.
-
-**HASIL - TOLAK:**
-
-- **Mengelak (opsi 3):** reputasi -2, pop-up "Warga Mulai Curiga" — *"Haji Doni menjadi bendahara. Beberapa warga mulai berbisik tentang Pak Misran."* 2 ulasan bintang 1.
-- **Menolak (opsi 4):** pop-up "Cerita Selesai" — *"Haji Doni menjadi bendahara kas kampung."* Tanpa perubahan reputasi.
+  Haji Doni menjadi bendahara kas kampung.
 
 ---
 
-### Balas Budi Warga
+### 4.40 Cerita Brand Unilever (v1.4)
 
-Warga yang pernah kamu bantu di quest bisa membalas budi. Yang dihitung sebagai penolong: NPC tipe itu, kecuali Fariz, Agus, dan Preman. Tiap bentuk balas budi maksimal **sekali per 14 hari**, kecuali patungan sewa yang punya aturan sendiri (lihat di bawah).
+Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua syarat: **Level ≥ 1**, bisa muncul mulai hari 1 (kecuali Molto mulai hari 2). Hasil "tolong" memberi **+3 reputasi** dan membuat beberapa tipe pelanggan lebih sering datang. Hasil apa pun (tolong/tolak) tetap membuka kerja sampingannya.
 
-- **Sewa kios menunggak**: pada minggu ke-2, penolong patungan **15% tunggakan per orang** (maksimal **50%**, dibulatkan ke Rp1.000). Mulai v1.0 bantuan ini dibatasi: maksimal **2 kali seumur simpanan** dan jarak antar bantuan minimal **60 hari**. Kalau jatahnya habis, warga tidak bisa patungan sewa lagi. Kalau lunas, hitungan minggu tunggakan direset; kalau belum, kamu dapat tambahan waktu seminggu.
-- **Preman nongkrong**: durasi kejadian dipotong **15% per penolong**, dengan batas bawah 40 menit.
+| Cerita | Tokoh & lokasi | Jam | Hasil |
+|---|---|---|---|
+| Lantai Masjid Kang Hasan (`wipol_kang_hasan`) | Kang Hasan, masjid | 07.00-17.00 | Reputasi +3, santri hitam 1,3x & santri putih 1,2x. Buka kerja **Pel masjid pakai Wipol** (pagi). |
+| Baju Bola Ucup (`rinso_ucup`) | Ucup & Nenek Sumi, rumah | 15.00-18.00 | Reputasi +3, anak 1,3x & nenek 1,3x. Buka kerja **Kucek baju pakai Rinso** (pagi). |
+| Piring Pengajian Haji Doni (`sunlight_haji_doni`) | Haji Doni, masjid | 16.00-21.00 | Reputasi +3, Haji Doni 1,3x & ibu rumah tangga 1,2x. Buka kerja **Cuci piring pakai Sunlight** (pagi). |
+| Laundry Wangi Mba Giska (`molto_giska`) | Mba Giska, rumah | 09.00-18.00, hari ≥ 2 | Reputasi +3, Giska 1,3x, santri putih 1,1x, kantoran 1,1x. Buka kerja **Bantu laundry pakai Molto** (pagi). |
 
-Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak atau ada preman.
-
----
-
+Catatan: `laundry_giska` (cerita lama "Laundry Mba Giska") sekarang terbuka **Level 1** (dulu Level 6) dan dialognya memakai Rinso & Sunlight, bukan "sabun & deterjen".
 
 ## 6. Daftar Kejadian Acak
 
@@ -3209,7 +3275,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 |---|---|---|---|---|
 | Listrik padam | Hari 2 | 2 | Minuman tidak laris | Beli genset |
 | Rombongan datang | Hari 2 | 2.5 | Lebih ramai, air mineral/teh/ciki laris | - |
-| Palak preman | Hari 2 | 1.5 | Setoran Rp10.000-20.000 | Beli CCTV |
+| Palak preman | Hari 2 | 1.5 → **2.6** (v1.4) | Setoran Rp10.000-20.000, sekarang bisa dilawan duel 3 ronde | Beli CCTV atau lawan preman |
 | Borongan | Hari 2 | 2.5 | Pesanan 2-3 jenis, 3-8 unit, reputasi +2 | - |
 | Gajian (tanggal muda) | Hari 2 | 4 | Pelanggan datang lebih sering, belanja lebih banyak | - |
 | Arisan | Hari 2 | 2 | Pesanan 2-4 jenis, 3-6 unit, tip Rp5.000-15.000, reputasi +1 | - |
@@ -3218,7 +3284,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 | Uang palsu | 8 | - | Ketahuan saat tutup, hanya uang tunai | Beli QRIS |
 | Tikus | 6 | - | Makan barang (beras, gula, kerupuk, rengginang, biskuit, roti) | Neo minimal Tetangga akrab |
 
-**Catatan undian:** Gajian paling sering muncul (bobot 4), palak preman paling jarang (bobot 1.5). Kejadian bertanda "-" (preman nongkrong, pencurian, uang palsu, tikus) tidak ikut undian bobot; mereka dicek terpisah tiap hari dengan peluang sendiri: pencurian 8%, tikus 7%, uang palsu 5%.
+**Catatan undian:** Gajian paling sering muncul (bobot 4). Sejak v1.4 bobot palak preman **naik dari 1.5 ke 2.6**, kira-kira **10% per hari buka biasa** (dulu 6,4%), **7,5%** di tanggal muda, **12%** di awal game sebelum arisan, dan **3,5%** kalau punya CCTV. Kejadian bertanda "-" (preman nongkrong, pencurian, uang palsu, tikus) tidak ikut undian bobot; mereka dicek terpisah tiap hari dengan peluang sendiri: pencurian 8%, tikus 7%, uang palsu 5%.
 
 **Angka pelengkap:**
 
@@ -3240,7 +3306,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 **Gajian:** Hari gajian pabrik. Warga lebih ramai belanja dan belanjanya lebih banyak. Hanya tanggal 25 s.d. 3 (tanggal muda).
 
-**Arisan:** Pesanan arisan (ciki, biskuit, kerupuk, rengginang, teh botol, kopi bubuk, permen, roti). 2-4 jenis, 3-6 unit. Tip Rp5.000-15.000 (peluang 50%). Reputasi +1.
+**Arisan:** Pesanan arisan (ciki, biskuit, rengginang, teh botol, permen, roti). 2-4 jenis, 3-6 unit. Tip Rp5.000-15.000 (peluang 50%). Reputasi +1. *(v1.4: daftar barang dipangkas: "kerupuk" diganti rengginang, "kopi bubuk" diganti roti.)*
 
 **Preman nongkrong:** Preman nongkrong di warung. Jeda 8x (sangat sepi). Durasi 3-4 menit. CCTV membantu.
 
@@ -3248,7 +3314,9 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 **Uang palsu:** Mulai hari 8. Ketahuan saat tutup, hanya uang tunai. QRIS mengurangi kejadian.
 
-**Tikus:** Mulai hari 6. Malam hari, ketahuan saat buka. Jarang kalau Neo minimal Tetangga akrab. Makan beras, gula, kerupuk, rengginang, biskuit, roti.
+**Tikus:** Mulai hari 6. Malam hari, ketahuan saat buka. Jarang kalau Neo minimal Tetangga akrab. Makan beras, gula, rengginang, biskuit, roti. *(v1.4: "kerupuk" dihapus dari daftar.)*
+
+**Preman bisa dilawan (v1.4):** saat preman minta uang keamanan, pilih lawan lewat **duel 3 ronde** (mini-game ketuk). Menang = tidak bayar dan reputasi aman; kalah = tetap setor. CCTV tetap menurunkan peluang preman datang.
 
 ## 7. Karakter Kasbon (Hutang)
 
@@ -3347,43 +3415,43 @@ Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jua
 
 | Nama Barang | Modal | Jual | Keuntungan | Peluang |
 |---|---|---|---|---|
-| ![](assets/img/game/barang/mi_goreng.webp) Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
-| ![](assets/img/game/barang/mi_rebus.webp) Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
-| ![](assets/img/game/barang/minyak_goreng.webp) Minyak goreng 1 L | Rp17.000 | Rp19.500 | Rp2.500 | 6 |
-| ![](assets/img/game/barang/galon.webp) Galon isi ulang | Rp6.000 | Rp8.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/lpg.webp) LPG 3 kg | Rp18.000 | Rp22.000 | Rp4.000 | 3 |
-| ![](assets/img/game/barang/beras.webp) Beras 1 kg | Rp13.000 | Rp15.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/telur.webp) Telur | Rp2.000 | Rp2.500 | Rp500 | 6 |
-| ![](assets/img/game/barang/ciki.webp) Ciki | Rp1.500 | Rp2.500 | Rp1.000 | 8 |
-| ![](assets/img/game/barang/permen.webp) Permen | Rp200 | Rp500 | Rp300 | 6 |
-| ![](assets/img/game/barang/biskuit.webp) Biskuit | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
-| ![](assets/img/game/barang/air_mineral.webp) Air mineral 600 ml | Rp2.500 | Rp4.000 | Rp1.500 | 7 |
-| ![](assets/img/game/barang/teh_botol.webp) Teh manis botol | Rp3.000 | Rp4.500 | Rp1.500 | 6 |
-| ![](assets/img/game/barang/kopi_susu.webp) Kopi susu botol | Rp4.500 | Rp6.500 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/soda.webp) Minuman soda kaleng | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/minuman_energi.webp) Minuman energi | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/sachet.webp) Minuman sachet | Rp1.000 | Rp1.500 | Rp500 | 6 |
-| ![](assets/img/game/barang/kerupuk.webp) Kerupuk | Rp500 | Rp1.000 | Rp500 | 7 |
-| ![](assets/img/game/barang/sayur.webp) Sayuran (cabai, bawang, tomat) | Rp4.000 | Rp5.000 | Rp1.000 | 5 |
-| ![](assets/img/game/barang/obat.webp) Obat warung | Rp2.500 | Rp3.500 | Rp1.000 | 3 |
-| ![](assets/img/game/barang/buku_tulis.webp) Buku tulis | Rp3.000 | Rp4.500 | Rp1.500 | 3 |
-| ![](assets/img/game/barang/rengginang.webp) Rengginang Nenek Sumi | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/makanan_kucing.webp) Makanan kucing | Rp6.000 | Rp8.000 | Rp2.000 | 3 |
-| ![](assets/img/game/barang/gula.webp) Gula pasir 1/2 kg | Rp8.500 | Rp10.000 | Rp1.500 | 5 |
-| ![](assets/img/game/barang/kopi_bubuk.webp) Teh celup | Rp6.500 | Rp8.500 | Rp2.000 | 3 |
-| ![](assets/img/game/barang/sabun.webp) Sabun mandi | Rp3.000 | Rp4.500 | Rp1.500 | 4 |
-| ![](assets/img/game/barang/deterjen.webp) Deterjen bubuk | Rp8.000 | Rp10.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/susu_kotak.webp) Susu kotak | Rp3.500 | Rp5.000 | Rp1.500 | 4 |
-| ![](assets/img/game/barang/es_krim.webp) Es krim | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
-| ![](assets/img/game/barang/kurma.webp) Kurma 250 g | Rp12.000 | Rp15.000 | Rp3.000 | 3 |
-| ![](assets/img/game/barang/sirup.webp) Sirup botol | Rp13.000 | Rp16.000 | Rp3.000 | 3 |
-| ![](assets/img/game/barang/roti.webp) Roti | Rp3.000 | Rp4.000 | Rp1.000 | 4 |
-| ![](assets/img/game/barang/jamu.webp) Jamu kunyit asam | Rp3.500 | Rp5.000 | Rp1.500 | 3 |
-| ![](assets/img/game/barang/danda.webp) Top-up Saldo E-Wallet Rp10.000 | Rp10.000 | Rp11.000 | Rp1.000 | 3 |
-| ![](assets/img/game/barang/data_2gb.webp) Paket data 2 GB | Rp12.000 | Rp14.000 | Rp2.000 | 3 |
-| ![](assets/img/game/barang/data_5gb.webp) Paket data 5 GB | Rp25.000 | Rp28.000 | Rp3.000 | 2 |
-| ![](assets/img/game/barang/data_10gb.webp) Paket data 10 GB | Rp45.000 | Rp49.000 | Rp4.000 | 1 |
-| ![](assets/img/game/barang/token_listrik.webp) Token listrik Rp20.000 | Rp20.000 | Rp22.000 | Rp2.000 | 2 |
+| Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
+| Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
+| Minyak goreng 1 L → **Minyak Segitiga Emas 1L** | Rp18.750 | Rp20.000 | Rp1.250 | 6 |
+| Galon isi ulang | Rp6.000 | Rp8.000 | Rp2.000 | 4 |
+| LPG 3 kg | Rp18.000 | Rp22.000 | Rp4.000 | 3 |
+| Beras 1 kg | Rp13.000 | Rp15.000 | Rp2.000 | 4 |
+| Telur | Rp2.000 | Rp2.500 | Rp500 | 6 |
+| Ciki | Rp1.500 | Rp2.500 | Rp1.000 | 8 |
+| Permen | Rp200 | Rp500 | Rp300 | 6 |
+| Biskuit | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
+| Air mineral 600 ml | Rp2.500 | Rp4.000 | Rp1.500 | 7 |
+| Teh manis botol → **Granita Teh Tarik** | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
+| Kopi susu botol → **Granita Cappucino** | Rp2.000 | Rp3.000 | Rp1.000 | 4 |
+| Minuman soda kaleng | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
+| Minuman energi | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
+| Kopi sachet | Rp1.000 | Rp1.500 | Rp500 | 6 |
+| Kerupuk → **Molto** (sachet) | Rp350 | Rp500 | Rp150 | 5 |
+| Sayuran (cabai, bawang, tomat) | Rp4.000 | Rp5.000 | Rp1.000 | 5 |
+| Obat warung | Rp2.500 | Rp3.500 | Rp1.000 | 3 |
+| Buku tulis → **Wipol** (pembersih lantai) | Rp4.000 | Rp5.000 | Rp1.000 | 3 |
+| Rengginang Nenek Sumi | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
+| Makanan kucing | Rp6.000 | Rp8.000 | Rp2.000 | 3 |
+| Gula pasir 1/2 kg | Rp8.500 | Rp10.000 | Rp1.500 | 5 |
+| Teh celup → **Garam Segitiga Emas** 250 g | Rp2.100 | Rp2.500 | Rp400 | 3 |
+| Sabun mandi → **Sunlight** (cuci piring) | Rp1.500 | Rp2.000 | Rp500 | 4 |
+| Deterjen bubuk → **Rinso** (sachet) | Rp800 | Rp1.000 | Rp200 | 5 |
+| Susu kotak | Rp3.500 | Rp5.000 | Rp1.500 | 4 |
+| Es krim | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
+| Kurma 250 g | Rp12.000 | Rp15.000 | Rp3.000 | 3 |
+| Sirup botol | Rp13.000 | Rp16.000 | Rp3.000 | 3 |
+| Roti | Rp3.000 | Rp4.000 | Rp1.000 | 4 |
+| Jamu kunyit asam | Rp3.500 | Rp5.000 | Rp1.500 | 3 |
+| Top-up Saldo E-Wallet Rp10.000 → **Top-up DANA Rp50.000** | Rp50.000 | Rp52.000 | Rp2.000 | 1 |
+| Paket data 2 GB | Rp12.000 | Rp14.000 | Rp2.000 | 3 |
+| Paket data 5 GB | Rp25.000 | Rp28.000 | Rp3.000 | 2 |
+| Paket data 10 GB | Rp45.000 | Rp49.000 | Rp4.000 | 1 |
+| Token listrik Rp20.000 | Rp20.000 | Rp22.000 | Rp2.000 | 2 |
 
 
 
@@ -3393,21 +3461,21 @@ Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jua
 
 **Jam laris (barang lebih sering diminta di jam tertentu):**
 - Air mineral 600 ml: jam 11-15
-- Teh manis botol: jam 11-16
-- Kopi susu botol: jam 6-9
+- Granita Teh Tarik: jam 11-16
+- Granita Cappucino: jam 6-9
 - Minuman soda kaleng: jam 16-21
 - Minuman energi: jam 10-16
-- Minuman sachet: jam 6-10
-- Kerupuk: jam 11-14
+- Kopi sachet: jam 6-10
+- Molto: jam 7-11 (x1,4)
 - Sayuran (cabai, bawang, tomat): jam 6-10
-- Buku tulis: jam 6-8
-- Buku tulis: jam 13-15
+- Wipol: jam 6-9 (x1,5)
+- Wipol: jam 15-17 (x1,3)
 - Rengginang Nenek Sumi: jam 15-18
 - Gula pasir 1/2 kg: jam 6-10
 - Gula pasir 1/2 kg: jam 15-18
-- Teh celup: jam 6-10
-- Sabun mandi: jam 15-19
-- Deterjen bubuk: jam 7-11
+- Garam Segitiga Emas: jam 6-10
+- Sunlight: jam 15-19
+- Rinso: jam 7-11
 - Susu kotak: jam 6-9
 - Susu kotak: jam 12-15
 - Es krim: jam 11-16
@@ -3422,15 +3490,23 @@ Ikan hasil mini-game memancing di area sawah. Disimpan di Tas dan dijual di Pasa
 
 | Ikan | Harga jual (Rp) | Kemungkinan muncul | Jendela ketuk (detik) | Keterangan |
 |---|---|---|---|---|
-| ![](assets/img/game/ikan/wader.webp) Ikan wader | 500 | 51 | 0,8 | Biasa |
-| ![](assets/img/game/ikan/mujair.webp) Ikan mujair | 1500 | 27 | 0,75 | Biasa |
-| ![](assets/img/game/ikan/nila.webp) Ikan nila | 2000 | 13,5 | 0,7 | Biasa |
-| ![](assets/img/game/ikan/lele.webp) Ikan lele | 3000 | 5,5 | 0,6 | Biasa |
-| ![](assets/img/game/ikan/gabus.webp) Ikan gabus | 5000 | 2,2 | 0,5 | Langka |
-| ![](assets/img/game/ikan/baung.webp) Ikan baung | 10000 | 0,8 | 0,42 | Langka |
-| ![](assets/img/game/ikan/dewa.webp) Ikan dewa | 100000 | 0,6% (legendaris) | 0,3 | Legendaris |
+| Ikan wader | 500 | 51 | 0,8 | Biasa |
+| Ikan sepat | 700 | 4 | 0,78 | **Baru v1.4** |
+| Ikan betok | 1200 | 3 | 0,75 | **Baru v1.4** |
+| Ikan mujair | 1500 | 27 | 0,75 | Biasa |
+| Ikan nila | 2000 | 13,5 | 0,7 | Biasa |
+| Ikan lele | **2100** (dulu 3000) | 5,5 | 0,6 | Biasa |
+| Ikan tawes | 2500 | 1,5 | 0,68 | **Baru v1.4** |
+| Ikan gabus | **3500** (dulu 5000) | 2,2 | 0,5 | Langka |
+| Belut sawah | 4000 | 0,6 | 0,55 | **Baru v1.4** |
+| Ikan baung | **7000** (dulu 10000) | 0,8 | 0,42 | Langka |
+| Ikan gurame | 7500 | 0,3 | 0,45 | **Baru v1.4** |
+| Ikan dewa | 100000 | 0,6% (legendaris) | 0,3 | Legendaris |
+| Ikan Mustika Naga | 250000 | 0,3% (legendaris) | 0,2 | **Baru v1.4**, hanya 18.00-20.00, maks 1/hari |
 
-Catatan: makin kecil angka = makin langka. Sejak v1.2 **ikan mahal jauh lebih langka**, dan angka itu kembali disetel di v1.3: lele **5,5**, gabus **2,2**, baung **0,8**. Total peluang semua ikan biasa = 100, jadi angka di kolom ini bisa dibaca langsung sebagai persen per ikan yang menyambar. Ikan dewa adalah legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2. Jendela = detik untuk mengetuk saat pelampung tenggelam (ikan langka lebih gesit).
+Catatan: makin kecil angka = makin langka. Mulai v1.2 **ikan mahal jauh lebih langka** (mis. lele dari 12% jadi 4%, gabus dari 6% jadi 1,2%, baung dari 2% jadi 0,3%). Ikan dewa adalah legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2. Jendela = detik untuk mengetuk saat pelampung tenggelam (ikan langka lebih gesit).
+
+**Perubahan v1.4:** 6 ikan baru ditambahkan dan **harga lele, gabus, baung turun 30%** karena memancing seharian dulu terlalu untung. Energi per lemparan naik dari 3% jadi **5%**, waktu 3 menit per lemparan. Ikan Mustika Naga bercahaya (ungu) hanya muncul pukul **18.00-20.00**, maksimal 1 ekor per hari, dan penampakannya diundi terpisah seperti ikan dewa. *(Catatan: komentar data menyebut "Bu Ida beli maks Rp300.000/hari", tapi batas itu **tidak ada di skrip v1.4.1**. Fungsi `jual_hasil_alam()` menjual semua isi Tas tanpa plafon. Anggap tidak ada batas.)*
 
 
 
@@ -3439,11 +3515,11 @@ Buah hasil mini-game petik buah di area sawah. Disimpan di Tas dan dijual di Pas
 
 | Buah | Harga jual (Rp) | Kemungkinan muncul | Keterangan |
 |---|---|---|---|
-| ![](assets/img/game/buah/jambu.webp) Jambu air | 500 | 45 | Biasa |
-| ![](assets/img/game/buah/sawo.webp) Sawo | 700 | 25 | Biasa |
-| ![](assets/img/game/buah/mangga.webp) Mangga | 1000 | 20 | Biasa |
-| ![](assets/img/game/buah/alpukat.webp) Alpukat | 2000 | 10 | Langka |
-| ![](assets/img/game/buah/kelapa.webp) Kelapa | 1500 | 0 | Tidak muncul acak (dapat dari pohon) |
+| Jambu air | 500 | 45 | Biasa |
+| Sawo | 700 | 25 | Biasa |
+| Mangga | 1000 | 20 | Biasa |
+| Alpukat | 2000 | 10 | Langka |
+| Kelapa | 1500 | 0 | Tidak muncul acak (dapat dari pohon) |
 
 Catatan: makin kecil angka = makin langka. Kelapa tidak muncul acak di mini-game petik; didapat dari pohon kelapa yang tumbuh di area sawah.
 
@@ -3470,7 +3546,7 @@ Dua cara mengisi stok warung: **Belanja Online** (aplikasi HP, lewat agen) dan *
   - **55%** kemungkinan lebih mahal: **105%-120%** dari modal.
   - Pembulatan: kelipatan Rp50 untuk harga di bawah Rp1.000, kelipatan Rp100 untuk Rp1.000 ke atas.
 - Barang yang sedang dapat promo harian tidak dijual di grosir.
-- Barang yang dibeli masuk ke **Tas** dulu, baru ditata ke rak warung.
+- Barang yang dibeli masuk ke **Tas** dulu, baru ditata ke rak warung. Sejak v1.4.1 **1 kotak Tas muat 15 barang** (dulu 10).
 - Salah pencet bisa dibatalkan satu-satu lewat tombol **"Batal 1"** (v0.39): barang kembali ke Tas, uang dikembalikan, total belanja dikurangi.
 
 **Perbedaan utamanya**
@@ -3539,14 +3615,14 @@ Harga pasaran (Lihat 8.5) tidak bergerak acak murni di Casual. Ada tiga kondisi:
 
 Tiap minggu 3-5 barang berubah, kelipatan 5%, dan selisih lama menyusut separuh kalau tidak berubah lagi.
 
-### 8.10 Saldo QRIS & Tarik Sebagian
+### 8.10 Saldo QRIS / DANA & Tarik Sebagian
 
-Uang dari pelanggan yang membayar lewat QRIS masuk ke **saldo digital**, bukan langsung ke laci. Saldo ini otomatis dipakai kalau uang laci kurang saat belanja online.
+Uang dari pelanggan yang membayar lewat QRIS masuk ke **saldo DANA**, bukan langsung ke laci (v1.4: dulu "saldo digital"). Saldo ini otomatis dipakai kalau uang laci kurang saat belanja online.
 
-Mulai v1.0, saldo bisa ditarik ke laci **sebagian**, tidak harus semuanya:
+Saldo bisa ditarik ke laci **sebagian**, tidak harus semuanya:
 
 - Pilih nominal **Rp50.000** atau **Rp100.000**, atau tarik **semua** saldo.
-- Tombol tarik ada di aplikasi **Warga Bank** (bagian saldo digital).
+- Tombol tarik ada di aplikasi **DANA** (v1.4: tarik ke neobank), atau **Warga Bank** untuk versi lama.
 - Penarikan semua memakai konfirmasi singkat supaya tidak terpencet tanpa sengaja.
 
 ## 9. Daftar Upgrade
@@ -3563,12 +3639,12 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 | Bangku tunggu | 3 | Rp940.000 | - |
 | Langganan kurir cepat | 4 | Rp1.040.000 | - |
 | Radio | 5 | Rp1.245.000 | Rp500 |
-| Pembayaran QRIS | 6 | Rp1.455.000 | Rp500 |
+| Pembayaran QRIS DANA | 6 | Rp1.455.000 | Rp500 |
 | CCTV | 7 | Rp2.490.000 | Rp1.000 |
 | Genset | 8 | Rp2.075.000 | Rp1.500 |
 | TV warung | 9 | Rp3.190.000 | Rp2.000 |
 | WiFi gratis | 10 | Rp1.105.000 | Rp3.000 |
-| Motor (Wishlist) | - | Cicilan | - |
+| Motor (Wishlist) | - | Cicilan | Rp5.000/hari |
 
 
 **Detail tiap upgrade:**
@@ -3581,7 +3657,7 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 - **Radio** (level 5, Rp1.245.000 + biaya harian Rp500): Lagu dangdut menemani pelanggan. Pelanggan yang puas 50% lebih sering menulis ulasan bagus. Tidak ada lagi keluhan "warungnya sepi" di ulasan. Pembeli 4% lebih ramai. Listrik +Rp500/hari.
 - **WiFi gratis** (level 10, Rp1.105.000 + biaya harian Rp3.000): Router WiFi untuk pembeli. Anak muda dan tukang ojek senang mampir sambil online: sepanjang hari pembeli 6% lebih ramai. Internet +Rp3.000/hari.
 - **Langganan kurir cepat** (level 4, Rp1.040.000): Supplier memakai kurir langganan: waktu antar kurir reguler dan cepat 30% lebih singkat. Pembeli 3% lebih ramai.
-- **Pembayaran QRIS** (level 6, Rp1.455.000 + biaya harian Rp500): Sekitar 1 dari 3 pelanggan bayar pakai scan QR, uangnya masuk saldo digital (tarik ke laci lewat Warga Bank; sejak v1.0 bisa sebagian - lihat 8.10). Waktu melayani +2 detik, peluang tip +10%, tidak ada lagi keluhan "belum bisa QRIS" di ulasan. Pembeli 2% lebih ramai. Biaya layanan QRIS Rp500/hari.
+- **Pembayaran QRIS DANA** (level 6, Rp1.455.000 + biaya harian Rp500): Sekitar 1 dari 3 pelanggan bayar pakai scan QR, uangnya masuk **saldo DANA** (tarik ke laci lewat neobank di aplikasi DANA; sejak v1.0 bisa sebagian - lihat 8.10). Sejak v1.4.1 namanya "Pembayaran QRIS DANA" dan ada stiker DANA di etalase. Waktu melayani +2 detik, peluang tip +10%, tidak ada lagi keluhan "belum bisa QRIS" di ulasan. Pembeli 2% lebih ramai. Biaya layanan QRIS Rp500/hari.
 - **Genset** (level 8, Rp2.075.000 + biaya harian Rp1.500): Listrik cadangan. Saat mati listrik, warung tetap terang dan kulkas tetap dingin. Pembeli 2% lebih ramai. Bensin & perawatan Rp1.500/hari.
 - **CCTV** (level 7, Rp2.490.000 + biaya harian Rp1.000): Kamera pengawas. Kejadian buruk (pencurian, palak) jauh berkurang. Pembeli 1% lebih ramai. Listrik +Rp1.000/hari.
 - **TV warung** (level 9, Rp3.190.000 + biaya harian Rp2.000): TV tabung di atas meja kecil: pembeli betah menunggu sambil menonton. Kesabaran saat antre +30% dan antrean boleh 1 orang lebih panjang. Listrik +Rp2.000/hari.
@@ -3595,9 +3671,10 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 | HP baru | Level 1 | Rp6.000.000 | Tunai |
 | Motor | Level 3 | Rp12.000.000 | Tunai atau cicilan |
 | Rumah baru | Level 6 | Rp18.000.000 | Tunai |
+| Naik Haji Plus | Level 6 | Rp250.000.000 | Tunai (dibantu Agus 30%) |
 
-- Motor dicicil: uang muka Rp2.000.000, sisanya Rp10.000.000 dibagi 10 angsuran Rp1.000.000, jatuh tempo tiap 30 hari. Tidak ada biaya harian motor.
-- Telat bayar angsuran: matel datang, motor ditarik, dan uang cicilan yang sudah dibayar hangus. Motor harus dibeli atau dicicil ulang.
+- Motor dicicil: uang muka Rp2.000.000, sisanya Rp10.000.000 dibagi 10 angsuran Rp1.000.000, jatuh tempo tiap 30 hari.
+- Telat bayar angsuran: matel datang (pukul **11.00**, tidak saat hujan), motor ditarik, dan uang cicilan yang sudah dibayar hangus. Motor harus dibeli atau dicicil ulang. Selama uang belum cukup, penarikan bisa **ditunda maksimal 3 kali** (`MAKS_TUNDA_MOTOR`).
 - Punya motor membuat kurir mengantar barang 40% lebih cepat (waktu kirim ×0,6), selain membuka OjekKampung.
 - Rumah baru membuat semua pengurasan energi berkurang 15%.
 
@@ -3607,20 +3684,24 @@ Catatan: efek total upgrade maksimal +50% keramaian dan +85% kesabaran.
 
 ### Mini-Game Mancing (Ikan)
 
-Lokasi: area sawah. Setiap lemparan memakai 3% energi (v1.0; sebelumnya 5%; tiap lemparan = 3 menit game), tanpa batas waktu, jadi bisa berhenti kapan saja. Rata-rata sekali mancing menghasilkan sekitar Rp10.000. Jam mancing: 06.00-20.00 (dengan suasana senja).
+Lokasi: area sawah. Setiap lemparan memakai **5% energi** (v1.4; sebelumnya 3%; tiap lemparan = 3 menit game), tanpa batas waktu, jadi bisa berhenti kapan saja. Rata-rata sekali mancing menghasilkan sekitar Rp10.000. Jam mancing: 06.00-20.00 (dengan suasana senja).
 
-Cara main:
-1. Lemparkan joran ke air
-2. Tunggu pelampung tenggelam
-3. Ketuk saat pelampung tenggelam (jendela waktu berbeda per ikan)
+Cara main (sesuai panduan di layar):
+1. **Tahan** untuk membidik, lalu **lepas** saat bulatan bidik di dekat ikan (energi -5%)
+2. Tunggu tanda **seru**, lalu **ketuk** tepat waktu (jendela berbeda per ikan)
+3. Kalau ikan menyambar, tahan untuk **menggulung** dan lepas bila senar hampir merah
 4. Ikan yang didapat masuk ke Tas
+
+Target skor **5** (setara upah penuh). Kalau mencapai **10 ikan**, dapat bonus **Rp3.000** sekali per hari (`BONUS_SKOR_GANDA`); ikan **dewa** dan **Mustika Naga** tidak ikut digandakan.
 
 Jendela ketuk (detik): ikan langka lebih gesit (waktu lebih pendek).
 
 Bonus:
 - Lemparkan jauh = peluang ikan langka lebih tinggi
 - Iklan x2 = menggandakan jumlah ikan (kecuali ikan dewa)
-- Ikan dewa: legendaris, peluang 0.5% per ikan yang menyambar, diundi terpisah
+- Ikan dewa: legendaris, peluang 0,6% per ikan yang menyambar, diundi terpisah
+- Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, peluang 0,3%, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
+- 5 ikan baru v1.4 lainnya ikut undian biasa: **Ikan sepat** (Rp700), **Ikan betok** (Rp1.200), **Ikan tawes** (Rp2.500), **Belut sawah** (Rp4.000), **Ikan gurame** (Rp7.500). Harga, peluang, dan jendela ketuk lengkap di [8.2 Harga Ikan](#82-harga-ikan).
 
 ### Mini-Game Petik Buah
 
@@ -3639,17 +3720,17 @@ Kelapa tidak muncul acak; didapat dari pohon kelapa yang tumbuh di area sawah.
 
 | Buah | Jumlah di pohon | Hari tumbuh (matang) |
 |---|---|---|
-| ![](assets/img/game/buah/kelapa.webp) Kelapa | 5 | 4 hari |
-| ![](assets/img/game/buah/jambu.webp) Jambu air | 8 | 2 hari |
-| ![](assets/img/game/buah/mangga.webp) Mangga | 5 | 4 hari |
-| ![](assets/img/game/buah/alpukat.webp) Alpukat | 4 | 5 hari |
+| Kelapa | 5 | 4 hari |
+| Jambu air | 8 | 2 hari |
+| Mangga | 5 | 4 hari |
+| Alpukat | 4 | 5 hari |
 
 ### Aturan Mini-Game
 
-- Mancing: energi -3% per lempar (v1.0; sebelumnya -5%), 3 menit game per lempar, jam 06.00-20.00 (suasana senja). Getaran HP saat ikan menyambar lebih terasa.
+- Mancing: energi **-5% per lempar** (v1.4; sebelumnya -3%), 3 menit game per lempar, jam 06.00-20.00 (suasana senja). Getaran HP saat ikan menyambar lebih terasa.
 - Petik buah: 20 menit game, energi -0%, jam 06.00-18.00
 - Buah matang menunggu dipanen (tidak busuk)
-- Tas: ikan dan buah maksimal 5 per kotak (v0.39). **v0.40**: Tas kini muat **10 barang sejenis** per kotak (ikan, buah, dan barang grosir). Kalau Tas penuh, ikan lebihan dilepas kembali ke sungai dan buah yang tidak muat tidak terambil. Jual ke Bu Ida di Pasar perlu diketuk dua kali supaya tidak terjual tanpa sengaja.
+- Tas: ikan dan buah maksimal 5 per kotak (v0.39). **v0.40**: Tas kini muat **10 barang sejenis** per kotak (ikan, buah, dan barang grosir), **diganti di v1.4.1 menjadi 15 barang sejenis per kotak** (angka dari kode: `ISI_KOTAK_ALAM` dan `ISI_KOTAK_GROSIR` = 15; tidak diumumkan di layar "Yang Baru"). Kalau Tas penuh, ikan lebihan dilepas kembali ke sungai dan buah yang tidak muat tidak terambil. Jual ke Bu Ida di Pasar perlu diketuk dua kali supaya tidak terjual tanpa sengaja.
 
 ### Mini-Game Kerja Sampingan
 
@@ -3661,6 +3742,12 @@ Tiap kerja sampingan punya mini-game sendiri, durasi 20 detik. Skor dibanding ta
 | Bikin rengginang (Nenek Sumi) | Yang **matang** ke tampah, yang **setengah matang** digoreng lagi di wajan lalu diangkat sebelum gosong, yang **gosong** dibuang ke ember. | 12 |
 | Angkut material (Mang Ujang) | Ketuk untuk menjatuhkan sak semen. Minimal separuh sak harus menapak; tumpukan terlalu miring bisa ambruk. | 10 |
 | Bersih-bersih masjid (Kang Fadil) | Tahan dan gosok tiap noda di sajadah dengan sikat sampai bersih. | 18 |
+| Pel masjid pakai Wipol (Kang Hasan, **v1.4**) | Tahan terus untuk mengepel lantai sampai bersih (ada lalat/tikus yang mengganggu). | 100 (% lantai bersih) |
+| Kucek baju Ucup pakai Rinso (Nenek Sumi, **v1.4**) | Tuang Rinso sekali, lalu telusuri jejak noda tanpa keluar jalur. | 7 |
+| Cuci piring masjid pakai Sunlight (Haji Doni, **v1.4**) | Gosok piring dan wajan sampai minyak hilang sebelum waktu habis. | 35 |
+| Laundry wangi Mba Giska pakai Molto (**v1.4**) | Pilah baju putih dan baju warna ke dua mesin, tahan laci untuk menuang Molto (lepas di zona hijau), lalu nyalakan mesin. | 24 |
+
+**Kerja sampingan brand (v1.4):** empat kerja baru dari kisah Unilever: **Wipol** (pel lantai masjid, Kang Hasan, pagi), **Rinso** (kucek baju Ucup, Nenek Sumi, pagi), **Sunlight** (cuci piring masjid, Haji Doni, pagi/malam), dan **Molto** (laundry Mba Giska, pagi). Upahnya **Rp5.000 lebih besar** dari kerja sampingan biasa. Kerja ini terbuka setelah menyelesaikan cerita pembukanya (semua bisa muncul mulai Level 1), dan namanya diumumkan di grup Wasap tiap pagi bersama kerja biasa. Setiap hari tetap ada 2 jadwal kerja (satu pagi, satu malam) yang bergiliran; Hari Jumat: rengginang pagi (10.00-12.00), nasi kotak Jumat berkah siang (upah 1,25x), bagi sembako sore (upah 1,5x).
 
 Mulai v1.0, padi hijau di mini-game panen perlahan **menguning** (sekitar 3-6 detik), dan selalu dijamin ada **minimal 8 rumpun kuning**, jadi tidak mungkin lagi semuanya hijau.
 
@@ -3689,13 +3776,16 @@ Mini-game mengantar penumpang atau barang naik motor, tersedia setelah warung tu
 
 **Aturan & batas:**
 
-- Mulai v1.2 **tidak ada lagi batas 5 order per malam**: semua order hari itu bisa diambil sampai habis, dan **hari Jumat order dua kali lebih banyak**. Plafon penghasilan per malam tetap **acak antara Rp50.000 dan Rp100.000** per hari (kelipatan Rp5.000, cenderung di batas bawah). Kalau plafon tercapai, muncul pesan "Order malam ini sudah sepi". Yang ditampilkan sekaligus maksimal 3 order.
+- Mulai v1.2 **tidak ada lagi batas 5 order per malam**: semua order hari itu bisa diambil sampai habis, dan **hari Jumat order dua kali lebih banyak**. Plafon penghasilan per malam tetap **acak antara Rp50.000 dan Rp100.000** per hari (kelipatan Rp5.000, cenderung di batas bawah). **Diganti di v1.4.1 menjadi Rp120.000-Rp160.000 per malam** (`NGOJOL_TOTAL_MIN` / `NGOJOL_TOTAL_MAKS`; Jumat dua kali lipat). Maksimal **8 order per malam** (sebelumnya 5). Kalau plafon tercapai, muncul pesan "Order malam ini sudah sepi". Yang ditampilkan sekaligus maksimal 3 order.
 - Tarif di kartu order adalah **uang yang kamu terima** (bukan lagi sebelum potongan).
 - Tiap order memakan **30 menit** waktu game dan **10 poin energi**.
-- Ongkos per jarak: **Rp5.000-10.000**, **Rp12.000-20.000**, atau **Rp22.000-30.000**. Order "buru-buru" tambah Rp5.000; hujan ×1,25. Tip maksimal Rp5.000, plafon Rp35.000 per order.
+- Ongkos per jarak: **Rp5.000-10.000**, **Rp12.000-20.000**, atau **Rp22.000-30.000**. Order "buru-buru" tambah Rp5.000; hujan ×1,25. Plafon tarif **Rp35.000 per order**, tip bintang maksimal Rp5.000.
+- **Koin tip (v1.4):** tiap koin **Rp500**, maksimal **12 koin (Rp6.000)** per order, hanya kalau tarif lebih dari 0. Jadi satu order bisa dapat tarif + tip bintang + tip koin.
 - Sejak v1.3.1, tip maksimal **Rp5.000** hanya muncul kalau tarif lebih dari 0 dan skor nyetir minimal **60%**. Nilainya dibulatkan per **Rp500**.
 - Skor nyetir = 40% progres perjalanan + 60% kenyamanan. Ongkos ikut skor, minimum 50% dari nilai order.
 - Jam buka: mulai 07.00 saat hari libur (Jumat), atau jam tutup warung (17.00; 19.00 saat Ramadan). Tutup pukul 22.00, kecuali Kamis pukul 21.30. Mulai v1.2, sesudah kios dibeli ojek bisa narik lagi **17.00-23.30**, dan khusus **Jumat bisa dari pagi sampai malam**.
+
+**Baru di v1.4 (Ngojol):** jalan sekarang **3 lajur** dengan kendaraan warna-warni di lajur kiri, ada **koin tip Rp500** (maks 12 koin/Rp6.000 per order) yang bisa dikumpulkan di jalan, penumpang/barang terlihat di motor, roda berputar, dan sisa jarak tertulis. Mengambil koin tip menambah penghasilan di luar ongkos.
 
 **Cara main:**
 1. Ambil order dari aplikasi OjekKampung
@@ -3723,7 +3813,7 @@ Mini-game membungkus barang. v0.40: barang bisa diseret lagi (bug fix). Misi yan
 
 Sekali sehari, kira-kira antara pukul 09.00 dan 16.30, muncul pembeli khusus yang menawarkan tip. Tawarannya keluar saat pembeli itu sampai di kasir, jadi warung harus sedang buka dan belum lewat pukul 17.00.
 
-Jenis mini-game-nya diundi per hari, satu jenis per hari. Tip dihitung dari hasil mini-game: maksimal Rp6.000 untuk hitung kembalian dan tebak langganan, Rp5.000 untuk bungkus rapi. Hasil di bawah 30% tidak dapat tip; di atas itu nilainya dibulatkan ke Rp500 terdekat.
+Jenis mini-game-nya diundi per hari, satu jenis per hari. Tip dihitung dari hasil mini-game: maksimal **Rp12.000** untuk hitung kembalian, **Rp10.000** untuk bungkus rapi, **Rp15.000** untuk tebak langganan (v1.4.1; dulu Rp6.000 / Rp5.000 / Rp6.000). Hasil di bawah 30% tidak dapat tip; di atas itu nilainya dibulatkan ke Rp500 terdekat.
 
 Mulai v1.0, plafon tip juga mengikuti **total belanja pembeli**: dibulatkan ke bawah ke kelipatan Rp500 (minimal Rp1.000), tanpa melewati plafon mini-game di atas. Sejak v1.2, tip **tidak pernah lebih besar dari total belanjaannya** (misalnya pembeli permen tidak mungkin memberi tip Rp5.000). Pembeli pembawa tip juga membawa pesanan yang lebih besar dari biasanya, dan tidak akan minta kasbon.
 
@@ -3737,7 +3827,7 @@ Mulai v1.0, plafon tip juga mengikuti **total belanja pembeli**: dibulatkan ke b
 
 Setelah punya upgrade QRIS (level 6), pelanggan bisa minta mini-game "Cek QRIS" saat membayar. Mulai v1.2 mini-game ini muncul **paling banyak sekali sehari** (sebelumnya 3 kali), supaya jualan tidak sering terpotong. Muncul pagi-siang hanya saat warung buka dan belum lewat pukul 17.00. Pembeli yang dapat mini-game ini bukan pembeli yang sama dengan pembawa tip.
 
-Cara mainnya: seret HP pembeli ke kode QRIS, lalu putuskan **TERIMA** atau **TOLAK**. Terima hanya kalau notifikasinya berhasil, nominalnya pas, nama warungnya benar, dan buktinya bukan palsu. Selain itu tolak. Durasi 39 detik dengan target **4** (v1.0; sebelumnya 7), tip maksimal Rp6.000.
+Cara mainnya: seret HP pembeli ke kode QRIS, lalu putuskan **TERIMA** atau **TOLAK**. Terima hanya kalau notifikasinya berhasil, nominalnya pas, nama warungnya benar, dan buktinya bukan palsu. Selain itu tolak. Durasi 39 detik dengan target **4** (v1.0; sebelumnya 7), tip maksimal Rp6.000 (**v1.4.1: Rp15.000**).
 
 Mulai v1.0 lebih mudah dibaca: HP pembeli **diperbesar 1,45×** saat mengambil keputusan, area penting disorot, dan kalau HP dilepas dalam jarak dekat langsung otomatis memindai. Kalau salah menerima/menolak, alasannya ditampilkan singkat (2,5 detik) supaya bisa belajar dari kesalahan.
 
@@ -3772,10 +3862,11 @@ Mulai v1.0 lebih mudah dibaca: HP pembeli **diperbesar 1,45×** saat mengambil k
 - **Pasar (lapak Bu Ida)**: buka **05.00-21.00** (juga saat Ramadan; sejak v1.3 ikut jam bangun Pak Misran), **libur Selasa & Kamis**. Ikan dan buah dari Tas bisa dijual ke Bu Ida hanya saat pasar buka. Angkot dari pos ronda Rp2.000 sekali jalan, ±30 menit, jalan 05.00-21.00.
 - **Malam**: pukul 21.00 boleh pulang tidur (hari berganti); sesudah 21.00 energi turun lebih cepat. Ronda malam Jumat (malam Kamis) kumpul di pos ronda mulai 21.00.
 - **Ramadan**: selama Ramadan, beberapa event tidak muncul; warung boleh buka sampai 19.00, buka puasa sekali sehari sesudah Maghrib (18.00), tarawih 19.30-21.00.
+- **Hari besar berulang (v1.4)**: **Ramadan, Lebaran, dan 17 Agustus** sekarang datang **setiap tahun game**, bukan sekali di bab awal. Jadi pemain yang sudah naik kios tetap dapat suasana puasa, takbiran, dan lomba 17an tiap tahun.
 - **Gajian (tanggal muda)**: tanggal 25 s.d. 3 (hari gajian pabrik). Warung lebih ramai.
 - **Warung baru masih sepi**: keramaian hari pertama cuma **40%**, naik **6% per hari**, penuh di **hari ke-11**.
 - **Jam ramai**: 09.00-10.00 dan 15.30-17.00. **Jam sepi**: 13.00-15.30.
-- **Kecepatan waktu** tetap **1,52 menit game per detik nyata** (tidak bisa diubah). Jam buka 09.00-17.00 = 480 menit game, jadi sekitar **5,3 menit nyata**. Kode masih menyimpan pilihan Lambat 1,04 / Cepat 2,4, tetapi tombolnya **disembunyikan** di layar Pengaturan dan game selalu memakai Normal. Di dalam game kecepatan dipercepat lewat tombol **x1 / x5 / x20**. Waktu (dan semua orang) berhenti saat HP atau jendela lain terbuka.
+- **Kecepatan waktu** di Pengaturan: **Lambat 1,04 / Normal 1,52 / Cepat 2,4** menit game per detik nyata. Jam buka 09.00-17.00 = 480 menit game, jadi sekitar **7,7 / 5,3 / 3,3 menit nyata**. Waktu (dan semua orang) berhenti saat HP atau jendela lain terbuka.
 
 ### Motor ke Pasar (v1.3)
 
@@ -3850,7 +3941,7 @@ Saat banjir:
 
 ### Infak, Zakat & THR
 
-Semua transaksi ini lewat aplikasi **Warga Bank** di HP.
+Semua transaksi ini lewat aplikasi **Warga Bank** di HP. Sejak v1.4.1 aplikasinya bernama **Neobank**.
 
 - **Infak masjid**: Rp20.000 / Rp50.000 / Rp100.000, sekali sehari. Efeknya +1 ulasan bintang 5 dari Haji Doni.
 - **Zakat fitrah**: Rp45.000, bisa dibayar mulai hari ke-81 sampai hari ke-84 (Lebaran hari ke-85). Membayar lebih awal memberi +1 ulasan bintang 5 dari Haji Doni; kalau terlewat sampai hari Lebaran, muncul ulasan bintang 2.
@@ -3888,6 +3979,10 @@ Selain berjualan, Pak Misran bisa mengambil kerja sampingan dari warga (ada tand
 | Antar pesanan | Kang Asep | 19.00-21.30 | 90 menit | Dasar |
 | Bersih-bersih masjid | Kang Fadil | 19.00-21.30 | 90 menit | Dasar |
 | Packing pesanan | Mba Giska | 19.00-21.30 | 90 menit | Dasar |
+| Pel masjid Wipol (**v1.4**) | Kang Hasan | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
+| Kucek baju Rinso (**v1.4**) | Nenek Sumi | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
+| Cuci piring Sunlight (**v1.4**) | Haji Doni | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
+| Laundry Molto (**v1.4**) | Mba Giska | 09.00-11.30 | 75 menit | Dasar + Rp5.000 |
 | Bagi sembako | Pak RT (Jumat) | 16.00-17.00 | 180 menit | Dasar × 1,5 |
 | Nasi kotak Jumat | Haji Doni (Jumat) | 13.00-16.00 | 120 menit | Dasar × 1,25 |
 
@@ -3909,7 +4004,7 @@ Selain berjualan, Pak Misran bisa mengambil kerja sampingan dari warga (ada tand
 
 ### Cicilan Sewa
 
-Lewat Warga Bank, sewa bisa dicicil **Rp25.000** atau **Rp50.000** sekali bayar. Uang cicilan dipakai untuk melunasi tunggakan lebih dulu; kalau tunggakan habis, hitungan minggu tunggakan direset. Sisanya baru dipakai untuk sewa minggu ini. Ada juga tombol bayar sekarang dan tunda pada saat tagihan datang. Mulai v1.2, kalau uang di laci kurang, pembayaran sewa **otomatis memakai saldo QRIS** lebih dulu.
+Lewat Warga Bank (kini **Neobank**, v1.4.1), sewa bisa dicicil **Rp25.000** atau **Rp50.000** sekali bayar. Uang cicilan dipakai untuk melunasi tunggakan lebih dulu; kalau tunggakan habis, hitungan minggu tunggakan direset. Sisanya baru dipakai untuk sewa minggu ini. Ada juga tombol bayar sekarang dan tunda pada saat tagihan datang. Mulai v1.2, kalau uang di laci kurang, pembayaran sewa **otomatis memakai saldo QRIS** lebih dulu.
 
 ### Kecelakaan & Sakit
 
@@ -3943,8 +4038,8 @@ Seminggu sekali (hari dipilih acak), Pak Misran bangun pukul **03.00**, sholat t
 | Semoga warung ramai pembeli besok | Pembeli lebih ramai di hari buka berikutnya |
 | Semoga 3 hari ini tidak ada yang berhutang dulu | 3 hari tidak ada warga yang minta berhutang |
 | Semoga dijauhkan dari musibah 3 hari ini | 3 hari kejadian buruk lebih jarang |
-| Semoga diringankan bayar sewa kios | Sewa kios berikutnya **setengah harga** (**★ Sekali pakai**; tidak tersedia kalau kios sudah milik sendiri) |
-| Semoga makin akrab dengan warga besok | Semua warga akrab penuh di hari buka berikutnya (**★ Sekali pakai**) |
+| Semoga diringankan bayar sewa kios | Sewa kios berikutnya **setengah harga** (sekali; tidak tersedia kalau kios sudah milik sendiri) |
+| Semoga makin akrab dengan warga besok | Semua warga akrab penuh di hari buka berikutnya (sekali) |
 | Semoga warga yang berhutang segera membayar | Warga yang berhutang datang membayar di hari buka berikutnya (hanya muncul kalau ada hutang) |
 | Semoga badan sehat dan kuat besok | Energi berkurang lebih lambat seharian besok (×0,75) |
 | Semoga negeri ini baik-baik saja | Sama seperti doa musibah, plus doa untuk negeri |
@@ -4014,7 +4109,7 @@ Tips dari komunitas, dikumpulkan dari [posting Threads](https://www.threads.com/
 - **Reputasi**: bantu warga untuk meningkatkan reputasi dan mendapat ulasan bintang 5.
 - **Iklan**: aktifkan iklan untuk mendapat bonus (x2 ikan, dll). Mode pengembang bisa dimatikan dengan kode khusus.
 - **Pindah HP**: progress bisa dipindah ke HP baru lewat kode transfer. Pembelian "Tanpa Iklan" ikut pindah (diverifikasi ke toko). Kalau belum ikut, buka game sekali di HP lama (versi terbaru, dengan internet) lalu buat kode lagi, atau tekan "Pulihkan Pembelian" kalau memakai akun Google yang sama.
-- **Hemat energi**: jangan mancing tiap hari (tiap lempar −3%); petik buah tidak memakai energi, jadi aman diulang. Ngopi (+30%) dan makan mi rebus (+30%) bisa dipakai di hari yang sama.
+- **Hemat energi**: jangan mancing tiap hari (tiap lempar −3%, **diganti di v1.4.1 menjadi −5%**); petik buah tidak memakai energi, jadi aman diulang. Ngopi (+30%) dan makan mi rebus (+30%) bisa dipakai di hari yang sama.
 
 ### Iklan Harian
 
@@ -4050,13 +4145,10 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 ### Tips Mini-Game (v1.0)
 - **OjekKampung**: ambil order sore-malam setelah warung tutup. Butuh motor (beli di Wishlist). Hujan: ongkos +25% tapi jalan licin. Hindari lubang dan polisi tidur; kendaraan lawan bisa pindah lajur. Plafon malam kini acak Rp50.000-100.000 per hari, jadi jangan kaget kalau order tiba-tiba "sepi".
 - **Bungkus Rapi**: barang bisa diseret lagi (bug fix). Misi yang ditunda selalu muncul.
-- **Tas**: kini muat 10 barang sejenis per kotak (ikan, buah, barang grosir).
+- **Tas**: kini muat 10 barang sejenis per kotak (ikan, buah, barang grosir). **Diganti v1.4.1: 15 barang sejenis per kotak.**
 - **Mancing**: bisa sampai pukul 20.00 dengan suasana senja; energi per lempar turun jadi 3%.
 - **Cek QRIS**: cukup 4 pembayaran, HP pembeli diperbesar saat mengambil keputusan. Baca nominal, nama warung, dan notifikasi sebelum TERIMA.
 - **Panen padi**: padi hijau akan menguning sendiri; tunggu sebentar, selalu ada minimal 8 rumpun kuning.
-- **Lemparkan jauh** untuk peluang ikan langka lebih tinggi. Iklan x2 menggandakan jumlah tangkapan.
-- **Petik buah**: pilih pohon yang matang. Kelapa dipetik dari pohon kelapa, bukan dari mini-game mancing.
-- **Energi**: mancing memakai 3% per lempar, petik buah gratis. Selang-seling agar tidak kehabisan energi.
 
 ### Tips Save & Akun
 - Tautkan akun Google untuk simpanan aman di cloud (bonus Rp100.000). Di iPhone bisa juga Masuk dengan Apple.
@@ -4078,6 +4170,10 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - Dukung developer untuk dapat Lencana ★ Pendukung Awal dan nama emas di papan peringkat.
 - Pembeli Tanpa Iklan dapat Gelar ★ Warga Baik Hati.
 - Dukungan Rp100.000 dapat Gelar ★ Warga Peduli (platinum).
+
+- **Mancing**: lemparkan jauh untuk peluang ikan langka lebih tinggi. Iklan x2 menggandakan jumlah.
+- **Petik buah**: pilih pohon yang matang. Kelapa dari pohon kelapa, bukan dari mini-game.
+- **Energi**: mancing -3% per lempar, petik buah gratis. Selang-seling agar tidak kehabisan energi.
 
 ### Belanja Grosir (Haji Maman)
 
@@ -4207,7 +4303,7 @@ Papan peringkat ("Peringkat Warung") ada di aplikasi smartphone dalam game, mena
 
 **Panel komunitas (live):**
 
-Panel di bawah menampilkan papan **langsung dari server resmi game** (Supabase), data yang sama dengan yang tampil di dalam game. Ada 3 tab: Sepanjang Masa, Mingguan, dan Bulanan, sama seperti di game.
+Panel di bawah menampilkan papan **langsung dari server resmi game** (Supabase), data yang sama dengan yang tampil di dalam game. Ada 3 tab: Sepanjang Masa, Mingguan, dan Bulanan, sama seperti di game. Sejak v1.4 di dalam game ada tab keempat **Adu Laris** (Juara Duel, Paling Laris, Riwayat).
 
 <div id="papanWidget"></div>
 
@@ -4276,7 +4372,266 @@ Papan di server diperbarui tiap 30 menit, dan angka jempol di atas 1.000 ditulis
 
 *Cara wiki tahu: server menyimpan dua daftar kode warung: satu untuk pendukung (emas), satu untuk Warga Peduli (platinum). Kode tiap warung di papan dicocokkan dengan daftar itu, jadi warnanya bukan tebakan.*
 
-## 14. Change Log
+## 14. Fitur Baru v1.4.1
+
+Ringkasan resmi "Yang Baru" di game untuk v1.4/v1.4.1, ditambah catatan dari data gameplay APK.
+
+### 14.1 Ringkasan dari game
+
+**Fitur baru**
+- 4 kerja sampingan baru bareng warga: pel lantai masjid pakai Wipol, cuci baju Ucup pakai Rinso, cuci piring masjid pakai Sunlight, dan laundry wangi Mba Giska pakai Molto.
+- Aplikasi DANA dan neobank di HP: top up DANA gratis, saldo DANA+ yang bertambah tiap hari, dan DANA CICIL 0% untuk biaya rumah sakit, belanja grosir, atau pembeli yang mau nyicil.
+- Naik Haji Plus di Wishlist (mulai Level 6): ikuti perjalanan haji Pak Misran selama 25 hari. Ramadan, Lebaran, dan 17 Agustus kini datang setiap tahun.
+- Lemari baju baru: piala mingguan untuk warung teratas, baju batik Mega Mendung, Kemeja Discord, dan baju event Juragan Emas.
+- Mancing baru dari mata Pak Misran dengan 6 ikan baru, termasuk ikan legendaris bercahaya Ikan Mustika Naga. Ngojol juga baru: 3 lajur, hindari kendaraan, dan kumpulkan koin tip.
+- Preman minta uang keamanan? Sekarang Pak Misran bisa melawan lewat duel 3 ronde. Grup Warga RT juga bisa dibalas, dan ada Kotak Pesan baru di HP.
+
+**Lebih baik**
+- Tampilan baru: jendela, mini-game, papan peringkat, menu jeda, pengaturan, dan rak warung memakai kartu biru berpita. Musik dan efek suara juga baru.
+
+**Perbaikan**
+- Simpanan lebih aman: ada cadangan kedua, dan warung tidak hilang kalau HP mati saat menyimpan. Kalender Hadiah ikut saat Pindah HP, dan banyak perbaikan kecil lainnya.
+
+Versi terpasang: `com.neopawstudio.warunglife` versionName **1.4.1**, versionCode **60** (9 Desember 2026; header APK menandai build 2026-10-30, arsip data bertanggal 9 Des 2026). Build sebelumnya yang jadi dasar wiki ini: v1.3.1 (versionCode 53).
+
+Catatan: layar **Yang Baru** di game hanya punya entri untuk **1.4**, tidak ada entri 1.4.1. Itu masuk akal. Di data gameplay, satu-satunya perubahan 1.4.1 adalah **masker layar TV** di rumah baru (`peta.json`, catatan 9 Des 2026: gambar kamar baru tidak punya layar hijau, jadi maskernya dipisah). Semua poin 1.4 di atas tetap berlaku di 1.4.1.
+
+### 14.2 DANA & Neobank
+
+Dua aplikasi baru di HP Pak Misran:
+
+| Aplikasi | Fungsi |
+|---|---|
+| **DANA** | Saldo DANA, isi saldo (top up) dari neobank gratis tanpa biaya admin, tarik ke neobank, dan **DANA+** (saldo yang bertambah tiap hari). |
+| **Neobank (Tabungan NOW)** | Tempat uang warung + tabungan. Kirim uang ke Agus, bayar sewa, dan setor tarik DANA. |
+
+- **DANA CICIL 0%**: cicilan tanpa bunga untuk biaya rumah sakit, belanja grosir Haji Maman, dan pembeli yang mau nyicil barang. Dipotong otomatis tiap **2 minggu**: saldo DANA dulu, kurangnya dari neobank/uang warung. Yang telat dipotong paling banyak **setengah saldo tiap pagi**.
+- **QRIS**: sekitar 1 dari 3 pelanggan bayar pakai scan QR; uangnya masuk saldo DANA. Biaya layanan **Rp500/hari**. Kelebihan: peluang tip +10%, tidak kena uang palsu.
+- Top-up DANA sekarang **Rp50.000** (dulu e-wallet Rp10.000), untung Rp2.000, peluang dipesan 1. ID barangnya tetap `danda` supaya simpanan lama aman. Menu isi saldo DANA menyediakan pilihan **Rp50.000 / Rp100.000 / Rp500.000** (`DANA_PILIHAN_NOMINAL`).
+- Nama lama **"Neo Bank"** diganti **"Neobank"** di v1.4.1; simpanan lama tetap aman (`NAMA_LAMA_NEOBANK`).
+
+**Angka pasti dari kode (dibongkar dari APK v1.4.1):**
+
+| Hal | Nilai |
+|---|---|
+| Bunga DANA+ | **0,08%-0,12% per hari** (mulai 0,1%; bergeser pelan +/-0,004% tiap hari) |
+| Batas saldo yang ditumbuhkan | **Rp50.000.000** (kelebihannya tidak berbunga) |
+| Pencairan DANA+ | Cair sebagian, modal ikut dipotong proporsional, jadi untung tetap terhitung benar |
+| Limit DANA CICIL | **Rp500.000 + Rp100.000 x (level-1)**, maksimal **Rp2.000.000** |
+| Tenor DANA CICIL | **4 angsuran**, jatuh tempo tiap **14 hari**; minimal belanja grosir **Rp50.000** |
+| Telat cicilan | Sisa ditandai telat; tiap pagi dipotong otomatis **paling banyak setengah** dari (uang laci + saldo DANA) |
+| Riwayat DANA | 40 entri terakhir |
+
+### 14.3 Naik Haji Plus (endgame baru)
+
+- Terbuka di **Wishlist** HP mulai **Level Warung 6**. Harga di Wishlist **Rp250.000.000**.
+- Ikuti perjalanan haji Pak Misran **25 hari**: asrama haji, Madinah (Nabawi, Raudhah, Quba), miqat Bir Ali, umrah (tawaf, sa'i, tahallul), Masjidil Haram, Arafah, Muzdalifah, Mina, Idul Adha, tawaf ifadah, tawaf wada', lalu pulang.
+- **Pak Misran menabung 70% dulu (Rp175.000.000)**; begitu uang mencapai angka itu di Level 6 ke atas, **Agus datang menanggung 30% sisanya (Rp75.000.000)**. Jadi yang dibayar Pak Misran Rp175.000.000, bukan Rp75.000.000. (Koreksi: `HAJI_PERSEN_AGUS = 0.7` adalah porsi yang **harus ditabung pemain**; `bantuan_agus_haji() = harga - harga x 0,7` = Rp75.000.000.)
+- Setelah pulang: warga memanggil **Pak Haji Misran**, dan **baju koko putih** terbuka di lemari baju kamar.
+- Ramadan, Lebaran, dan 17 Agustus kini datang **setiap tahun** (bukan sekali di bab awal), jadi perjalanan panjang tetap punya hari besar.
+
+### 14.4 Lemari Baju & Kostum
+
+Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** juga di lemari yang sama.
+
+| Kostum | Cara membuka |
+|---|---|
+| Baju bawaan | Otomatis (bawaan Pak Misran) |
+| Sarung | Otomatis, versi "tanpa sandal" juga ada |
+| Kaos & sarung | **Hadiah tester**, untuk pemain yang ikut uji coba sebelum rilis |
+| Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka final dikirim server |
+| Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
+| Baju Juragan Emas | **Baju event** (capaian) |
+| Baju koko putih | **Sesudah naik haji** |
+
+Catatan:
+- Tiap baju punya versi **"tanpa sandal"** untuk Pak Misran di rumah. Berkas aset mengonfirmasi 4 kostum baru: `baju_batik`, `baju_discord`, `baju_juragan`, `baju_koko`, masing-masing + versi `_tanpa_sandal`, plus `baju_sarung` dan `baju_bawaan`. Di mini-game cuci baju (Rinso/Molto) ada sprite pakaian warga: blus polkadot, daster, kardigan, rok, tunik.
+- Item yang belum terbuka tampil sebagai siluet dengan keterangan **"Segera hadir"**, **"Hadiah tester"**, atau syaratnya.
+- Koleksi tersimpan di server (`lemari-server`), jadi ikut akun dan tidak hilang saat pindah HP.
+- **Piala mingguan**: top 100 = emas, top 10.000 = perak, top 100.000 = perunggu, dihitung **Senin-Minggu**. Piala tampil di lemari piala dan di papan peringkat.
+
+### 14.5 Teman, Chat & Adu Laris Online
+
+**Teman & Chat**
+- Tambah teman lewat **Kode teman** 6 huruf/angka. Bisa kirim permintaan, hapus teman, dan blokir (blokir = tidak berteman lagi dan tidak bisa saling kirim pesan).
+- Ada daftar teman, jendela chat, dan penanda pesan belum dibaca. Kalau daftar teman penuh, permintaan baru ditolak. Batas teman bawaan **100 orang** (`Temanmu (x/100)`).
+- Chat punya **8 stiker** dan **4 alasan lapor** (kata kasar, menipu/jualan mencurigakan, minta data pribadi, lainnya). Teman yang dilaporkan bisa diblokir. Chat hanya memakai kalimat siap pakai (tidak bisa mengetik bebas).
+
+**Adu Laris online**
+- Duel jualan **1 menit** melawan warung pemain asli, bisa dimainkan kapan saja, **10x sehari** (sesudah warung tutup untuk duel resmi).
+- **Poin**: menang **+3**, seri **+1**. Latihan tidak dicatat; poin hanya dari duel resmi.
+- Riwayat duel tersimpan di HP (lawan, omzet, poin), latihan tidak masuk riwayat.
+- Ajakan duel dikirim ke teman; kalau teman sedang sibuk/Adu Laris/offline, game memberi tahu dan kapan bisa diajak lagi. Ajakan menunggu **7 detik** untuk tersambung, lawan punya **10 detik** untuk menjawab (sisa waktu balasan diperpanjang 5 detik), dan jeda ajak-ulang diatur server (ditampilkan dalam menit).
+- Duel resmi: **40 pembeli**, tip **Rp100/detik**, energi minimal **15%**, berakhir pukul **23.30**, dan kesempatan **10x/hari** direset pukul **00.00 WIB**.
+- Papan Adu Laris mingguan, piala di lemari. Warung yang dikeluarkan dari Papan Peringkat tidak bisa ikut duel resmi (latihan tetap boleh).
+
+### 14.6 Grup Wasap & Kotak Pesan
+
+- **Grup Wasap RT** sekarang punya obrolan sendiri: kabar hujan, kerja sampingan pagi, lelucon warga, dan obrolan hari besar (17an, malam tahun baru, tahun baru).
+- **Warga juga mengobrol saat disapa** (v1.4.1): mulai hari ke-3, peluang **70%** tiap sapaan memicu obrolan tambahan; game mengingat **15 obrolan** dan **6 lelucon** terakhir supaya tidak diulang (`PELUANG_OBROLAN`, `OBROLAN_INGAT`, `LELUCON_INGAT`).
+- **Grup Warga RT bisa dibalas** (dulu hanya bisa dibaca), dan ada **Kotak Pesan baru di HP** untuk pesan penting. Kotak Pesan menampung maksimal **20 pesan**, mengambil pesan baru tiap **3 jam** (`JEDA_AMBIL`, `BATAS_PESAN`).
+- Notifikasi kerja sampingan hari ini selalu diumumkan lewat grup tiap pagi.
+
+### 14.7 Preman Bisa Dilawan
+
+- Saat palak, preman bisa dilawan lewat **duel 3 ronde** (mini-game ketuk). Menang = tidak setor; kalah = tetap bayar.
+- **Butuh energi minimal 40** untuk melawan. Menang: energi terkuras **separuh**, preman **kapok 14 hari** (`PREMAN_KAPOK_HARI`). Kalah: setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit** (`PREMAN_DENDA_KALAH`, `PREMAN_NONGKRONG_KALAH`).
+- Peluang preman datang **naik**: bobot undian 1,5 → **2,6** (kira-kira 10% per hari buka biasa, 7,5% tanggal muda, 12% sebelum arisan, 3,5% kalau punya CCTV).
+- Preman nongkrong tetap ada dan tetap paling efektif ditangkal CCTV (`PREMAN_NEKAT_CCTV` = 1/3).
+
+### 14.8 Harga, Ikan & Keseimbangan
+
+- **Harga perlengkapan warung naik 25%** kecuali etalase kaca (sudah berlaku sejak v1.3.1; harga di [9. Daftar Upgrade](#9-daftar-upgrade) sudah angka baru).
+- **Harga beli kios dari Pak Haji Rasyid Rp30 juta** (Bab 10).
+- **Sewa kios flat** Rp100.000-Rp500.000 per minggu, naik hanya di Level 3, 5, 7, dan 9; kerja sampingan tidak lagi menaikkan sewa. Sewa bisa ditunggak (tanpa denda) atau didenda kalau tidak dibayar.
+- **Stok tiap barang maksimal 100** (stok lama di atas 100 tetap aman dan bisa dijual).
+- **Utang minimal Rp10.000**, cicilan minimal Rp20.000.
+- **Ikan**: 6 ikan baru, harga lele/gabus/baung turun 30%, energi mancing 5%. Detail di [8.2 Harga Ikan](#82-harga-ikan). *(Batas jual Bu Ida Rp300.000/hari yang disebut komentar data tidak ada di skrip; penjualan tanpa plafon.)*
+- **Motor**: cicilan tidak langsung disita kalau matel belum sempat menagih karena hujan atau Pak Misran sakit.
+- **Mini-game**: bisa dijeda, dan capai skor 2x target = langsung selesai + uang tambahan.
+
+### 14.9 Barang yang Diganti (v1.4)
+
+Nama lama **tetap ditulis** supaya pemain versi lama tidak bingung; yang dipakai sekarang adalah kolom "Sekarang". **ID internal tidak berubah**, jadi simpanan lama tetap aman.
+
+| ID | Dulu | Sekarang (v1.4) | Catatan |
+|---|---|---|---|
+| `kerupuk` | Kerupuk | **Molto** (sachet) | Brand Unilever, 6 Des 2026 |
+| `buku_tulis` | Buku tulis | **Wipol** | Brand Unilever, 6 Des 2026 |
+| `sabun` | Sabun mandi | **Sunlight** | Brand Unilever, 6 Des 2026 |
+| `deterjen` | Deterjen bubuk | **Rinso** (sachet) | Brand Unilever, 6 Des 2026 |
+| `teh_botol` | Teh manis botol | **Granita Teh Tarik** | Harga turun |
+| `kopi_susu` | Kopi susu botol | **Granita Cappucino** | Harga turun |
+| `minyak_goreng` | Minyak goreng 1 L | **Minyak Segitiga Emas 1L** | Modal naik |
+| `kopi_bubuk` | Kopi bubuk → teh celup | **Garam Segitiga Emas** 250 g | Brand, 4 Des 2026 |
+| `danda` | Top-up e-wallet Rp10.000 | **Top-up DANA Rp50.000** | Untung tetap Rp2.000 |
+
+Konsekuensi untuk pemain: barang rumah tangga (Molto, Wipol, Sunlight, Rinso, Garam) sekarang jadi barang warung yang **disukai ibu rumah tangga, nenek, santri, dan Mba Giska**, bukan pelajar/anak. Kalau dulu stok kerupuk/buku tulis untuk pelajar, sekarang pelajar hampir tidak membelinya (nilai suka 0).
+
+### 14.10 Tampilan Baru
+
+- Jendela, mini-game, papan peringkat, menu jeda, pengaturan, dan rak warung memakai **kartu biru berpita**.
+- Pop up, naik level, hasil misi, dan menu utama bergaya **emas**.
+- Musik dan efek suara baru; pengaturan suara dipisah **Musik / Efek Suara / Suara Sekitar**.
+- Ikon aplikasi baru (lebih cerah, mengilap, berbayang).
+- Panel Misi bisa diketuk untuk melihat lokasi warga (gambar tempat, hari, jam, apakah bisa ditemui sekarang).
+
+### 14.11 Angka Pasti Hasil Bongkar Kode v1.4.1
+
+Bagian ini diambil langsung dari skrip game (`.gdc` yang didekompilasi), jadi angkanya pasti, bukan perkiraan. Sebagian angka sudah ada di bagian lain; di sini dikumpulkan supaya mudah dicek.
+
+**Wishlist**
+
+| Barang | Harga | Syarat level |
+|---|---|---|
+| Rumah | Rp18.000.000 | 6 |
+| Motor | Rp12.000.000 | 3 |
+| HP | Rp6.000.000 | 1 |
+| Naik Haji Plus | Rp250.000.000 | 6 |
+
+**Energi & waktu**
+
+| Hal | Nilai |
+|---|---|
+| Energi turun siang | 0,039 per menit game |
+| Energi turun malam | 0,099 per menit game |
+| Batas lelah | 30 (di bawahnya lambat) |
+| Jeda istirahat | 120 detik |
+| Tidur / jam batas hari | pukul 26.00 (02.00 dini hari) |
+| Sholat | 10 menit game |
+| Angkot ke Pasar | 30 menit, Rp2.000 |
+| Jalan kaki | 90 menit; motor 15 menit |
+
+**Adu Laris**
+
+| Hal | Nilai |
+|---|---|
+| Durasi | 60 detik |
+| Kesempatan | 10x/hari, reset 00.00 WIB |
+| Pembeli per duel | 40 |
+| Tip | Rp100/detik |
+| Energi minimal | 15% |
+| Jam terakhir duel resmi | 23.30 |
+| Poin | menang +3, seri +1 |
+| Batas omzet wajar | Rp1.250.000 (di atas itu dianggap tidak wajar) |
+| Piala | emas top 100, perak top 10.000, perunggu top 100.000, mingguan Senin-Minggu |
+
+**Ekonomi warung**
+
+| Hal | Nilai |
+|---|---|
+| Harga jual maksimal | 130% harga normal (di atas itu pembeli makin sering menolak) |
+| Diskon promo | 10% / 15% / 20% |
+| Potongan harga upgrade dari iklan | maksimal 60% |
+| Kios turun harga per batas | 6%, maksimal 60% |
+| Bensin eceran | Rp12.000 (isi penuh tangki = 10) |
+| Biaya tertabrak | Rp100.000 |
+| Biaya pingsan | Rp20.000 |
+| Kiriman warga | tiap 5 hari |
+| Promosi ramai | +20% pembeli selama 2 hari, jeda 2 hari |
+| Stok menipis (peringatan) | 5 |
+| Preman minimal | 40 menit main |
+| Tas per kotak | 15 barang sejenis (v1.4.1; dulu 10) |
+| Plafon Ngojol per malam | Rp120.000-Rp160.000 (Jumat x2), maks 8 order |
+| Tip hitung kembalian | maks Rp12.000 |
+| Tip bungkus rapi | maks Rp10.000 |
+| Tip tebak langganan | maks Rp15.000 |
+| Tip Cek QRIS | maks Rp15.000 |
+| Bonus akrab peran | kurir & Haji Doni: +5%/tingkat di atas Baru kenal |
+
+**Biaya kesulitan (kalau main mode ini)**
+
+| Mode | Biaya harian | Batas hari minus |
+|---|---|---|
+| Casual | Rp10.000 | 3 |
+| Hard | Rp20.000 | 1 |
+
+**Kalender Hadiah (persis dari kode)**
+
+- Absen harian **Rp15.000**.
+- Hadiah besar: hari 4 Rp100.000 · 8 Rp150.000 · 12 Rp200.000 · 16 Rp250.000 · 20 Rp300.000 · 24 Rp350.000 · **26 Tanpa Iklan 1 hari** · 28 Rp400.000 · 30 baju Kaos & sarung.
+- Kalau hadiahnya sudah dimiliki: hari **26** diganti **Rp100.000**, hari **30** diganti **Rp500.000** (`UANG_PENGGANTI_IKLAN`, `UANG_PENGGANTI_BAJU`). Siklus kalender 30 hari.
+
+**Server & akun (bukan angka gameplay, tapi berguna saat lapor bug)**
+
+- Data online lewat Supabase `vfeihrxdwynivqcksxwl.supabase.co` (RPC `rest/v1/rpc/`, realtime WebSocket untuk Teman & duel).
+- Cek versi: `neopawstudio.github.io/versi.json`; papan publik: `papan.neopawstudio.com/papan.json`.
+- Kode build Android **60**, iOS **58**.
+- Verifikasi pembelian (Tanpa Iklan/Dukungan) lewat edge function `verifikasi-pembelian`; kode promo & kode pendukung juga diverifikasi server.
+
+## 15. Change Log
+
+### Ringkasan Fitur & Perubahan v1.4.1
+
+**Fitur baru**
+- **DANA & neobank** di HP: top up DANA gratis, **DANA+** bertambah tiap hari, **DANA CICIL 0%** (rumah sakit, grosir Haji Maman, pembeli nyicil).
+- **Naik Haji Plus** di Wishlist mulai Level 6: harga Rp250.000.000, perjalanan haji 25 hari; **pemain menabung 70% (Rp175.000.000)**, lalu **Agus menanggung 30% (Rp75.000.000)**. (Versi lama wiki salah tulis 30%; lihat koreksi di 14.3.)
+- **Lemari baju**: piala mingguan, batik Mega Mendung (layani pembeli), Kemeja Discord (kode promo), Juragan Emas (event), koko putih (sesudah haji), kaos & sarung (hadiah tester).
+- **4 kerja sampingan brand**: Wipol, Rinso, Sunlight, Molto (upah +Rp5.000 dari kerja biasa).
+- **Mancing**: 6 ikan baru termasuk **Mustika Naga** (Rp250.000, 18.00-20.00, maks 1/hari).
+- **Ngojol**: 3 lajur, hindari kendaraan, koin tip.
+- **Teman & Chat**: kode teman 6 karakter; **Adu Laris online** 1 menit, 10x sehari, menang +3 poin seri +1.
+- **Grup Wasap** bisa dibalas, **Kotak Pesan** baru di HP.
+- **Preman bisa dilawan** duel 3 ronde; peluang palak naik (bobot 1,5 → 2,6).
+
+**Keseimbangan**
+- Mancing: energi per lempar 3% → **5%**; harga lele/gabus/baung **-30%**. (Catatan: batas jual Bu Ida Rp300.000/hari tidak ada di skrip v1.4.1.)
+- Barang diganti brand Unilever (lihat [14.9](#149-barang-yang-diganti-v14)); DANA top-up Rp50.000.
+- Utang minimal Rp10.000, cicilan minimal Rp20.000; stok maksimal 100; harga kios Rp30 juta.
+
+**Perbaikan**
+- Simpanan cadangan kedua, aman kalau HP mati saat menyimpan; Kalender Hadiah ikut Pindah HP.
+- Mini-game baru: pel masjid Wipol, kucek baju Rinso, cuci piring Sunlight, laundry Molto.
+- Tampilan kartu biru berpita, gaya emas untuk pop up/menu, musik & efek suara baru.
+
+### v1.4.1 (build 60, 9 Desember 2026)
+
+Diverifikasi dari APK `com.neopawstudio.warunglife` versionName **1.4.1**, versionCode **60**, terpasang 9 Desember 2026 (versi sebelumnya di perangkat: v1.0 `id.tanggaltua.game`). Sejak v1.4 game memakai **Godot 3D** penuh (bukan lagi web/Capacitor): seluruh data gameplay ada di `data/*.json` dalam asset pack `split_assetPackInstallTime.apk`.
+
+- **Perbaikan v1.4.1**: layar TV di kamar baru (rumah upgrade) memakai masker terpisah supaya tidak "mati"; tombol kode (Pindah HP, kode promo, ganti nama) selalu bisa diketik; neobank tidak melebar keluar layar; perbaikan game keluar sendiri di beberapa HP.
+- **Perubahan diam-diam v1.4.1** (tidak tertulis di layar "Yang Baru", ketahuan dari kode): Tas **10 → 15 barang per kotak**; plafon Ngojol **Rp75.000-100.000 → Rp120.000-160.000** per malam, maks **8 order**; tip mini-game naik (**kembalian Rp12.000, bungkus Rp10.000, langganan & QRIS Rp15.000**); **bonus akrab peran** kurir & Haji Doni 5%/tingkat; **obrolan warga** 70% sejak hari ke-3; "Neo Bank" → **"Neobank"**; preman dilawan butuh energi **40**, menang kapok **14 hari** + energi separuh, kalah setor **Rp50.000**; bonus mancing 10 ikan = **Rp3.000**; kalender hari 26/30 diganti uang Rp100.000/Rp500.000 kalau hadiah sudah dimiliki. Catatan: batas jual ikan Rp300.000/hari di komentar data **tidak ada di skrip**, jadi dihapus dari klaim.
+- **Berkas baru**: `obrolan_grup.json` (grup Wasap), 14 skrip baru (adegan_haji, lemari_piala, teman_ajak/chat/duel/online, kotak_pesan, bar_ruas, pita_ll, gaya_ll, teks_loading, awan_gelut, langsung).
+- **Aset baru**: 463 berkas, termasuk 6 kostum di `assets/ui/lemari/`, model `karakter_bapak_sarung`, tekstur baju kotor/bersih untuk mini-game Rinso & Molto, 186 UI baru, 50 suara, 12 ikon DANA/neobank, 6 ikan baru.
 
 ### Ringkasan Fitur & Perubahan v1.3.1
 
@@ -4311,13 +4666,6 @@ Diverifikasi dari APK `com.neopawstudio.warunglife` versionName **1.3.1**, versi
 - Ketukan ganda pada tombol beli dijeda **3 detik** supaya Google Play tidak menerima dua permintaan.
 - Pembaruan HUD, HP, dan panel belanja dijadwalkan supaya tidak tersendat saat banyak data berubah.
 - Rentang GPU yang memakai workaround shader dipersempit, dan paksaan iklan anti-cheat tidak aktif di iOS.
-
-**Koreksi wiki (audit 4 Desember 2026)**
-- Angka peluang ikan di bagian 8.2 disamakan dengan `hasil_alam.json` v1.3.1: wader 51, mujair 27, nila 13,5, lele 5,5, gabus 2,2, baung 0,8; ikan dewa legendaris 0,6%.
-- Lima cerita warga bertanda `bercabang` (5.35-5.39) ditandai **belum aktif**, karena `CERITA_BERCABANG_AKTIF = false` di v1.3.1. Jumlah cerita yang bisa dimainkan tetap **34**.
-- Pilihan **Kecepatan waktu** dihapus dari daftar Pengaturan; tombolnya disembunyikan di v1.3.1 dan game selalu memakai Normal 1,52.
-- Baris biaya **Rp5.000/hari** pada Motor dihapus; motor hanya uang muka Rp2.000.000 + 10 angsuran Rp1.000.000, tanpa biaya harian.
-- Syarat **Level ≥ 1** ditambahkan pada cerita 5.28 Agus Pulang.
 
 ### Ringkasan Fitur & Perubahan v1.3
 
@@ -4475,7 +4823,7 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 - **Pembayaran Google Play**: pembayaran dilacak (belum lunas, lunas, dibatalkan), reminder pembayaran yang belum lunas, metode: pulsa, e-wallet, kartu, QRIS, minimarket.
 - **Epilog "Tiga tahun kemudian..."**: Pak Misran menyerahkan warung ke Bu Eni, Agus jadi guru TIK SD, Neo sudah tua. Scene sinematik dengan musik pamit.
 - **Supporter Badge**: Lencana ★ Pendukung Awal (nama emas di papan peringkat), Gelar ★ Warga Baik Hati (pembeli Tanpa Iklan), Gelar ★ Warga Peduli (platinum untuk dukungan Rp100.000).
-- **Inventory 10 per kotak**: Tas kini muat 10 barang sejenis per kotak (ikan, buah, barang grosir).
+- **Inventory 10 per kotak**: Tas kini muat 10 barang sejenis per kotak (ikan, buah, barang grosir). *(v1.4.1: 15 per kotak.)*
 - **Bungkus Rapi**: barang bisa diseret lagi (bug fix). Misi yang ditunda selalu muncul sesuai daftar.
 - **Cicilan motor**: beli motor bisa dicicil. Matel (debt collector) datang kalau telat bayar, motor bisa disita.
 
@@ -4525,30 +4873,3 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 ### v0.38 (versi dasar wiki ini)
 
 Wiki ini pertama kali ditulis untuk versi 0.38, jadi sebagian besar bagian di atas menggambarkan kondisi game saat v0.38, lengkap dengan pembaruan v0.39, v0.40, dan v1.0 yang disebut di halaman ini. Riwayat perubahan lengkap v0.38 terhadap versi sebelumnya tidak bisa direkonstruksi dari file yang tersedia, karena build v0.37 tidak tersedia untuk dibandingkan.
-
-
-## 15. Pengaturan
-
-Empat kelompok menu: **Suara**, **Tampilan**, **Permainan**, **Lainnya**. Beberapa tombol hanya muncul saat dibuka dari dalam game (lewat menu jeda), bukan dari menu utama.
-
-| Menu | Fungsi |
-|---|---|
-| **Efek Suara** | Slider 0-100%. Volume efek suara game. |
-| **Musik** | Slider 0-100%. Volume musik latar. |
-| **Suara Sekitar** | Slider 0-100%. Volume suara lingkungan (kendaraan, warga, hujan). |
-| **Kualitas grafik** | Tiga pilihan: **Rendah** / **Sedang** / **Tinggi**. Mengatur anti-aliasing 3D (MSAA). Di Android MSAA selalu dimatikan, jadi perbedaan paling terasa di perangkat lain. **Rendah** juga mengecilkan skala render 3D jadi 60% dan membatasi 30 FPS, plus warga & kendaraan lebih sedikit. Berlaku penuh setelah pindah layar. |
-| **Hemat baterai** | Tombol hidup/mati. Aktif = **30 FPS** (lebih awet); mati = **60 FPS** (lebih mulus). Kualitas **Rendah** juga otomatis 30 FPS. |
-| **Cara melayani** | Dua pilihan: **Seret** atau **Klik**. **Seret** = tahan barang di rak lalu seret ke kresek. **Klik** = cukup klik barangnya, langsung masuk kresek (cocok untuk layar kecil; barang tidak bisa diseret jadi tidak ada yang tidak sengaja keseret). |
-| **Bahasa / Language** | **Indonesia** atau **English**. Mengganti bahasa teks tokoh dan antarmuka. |
-| **Data anonim** | Tombol hidup/mati untuk mengirim statistik pemakaian anonim. Saat dimatikan, game juga meminta penghapusan data dari server. Kalau penghapusan gagal (mis. tidak ada internet), coba matikan lagi nanti. |
-| **Ganti nama warung** | Hanya di dalam game. Gratis **1x**, sesudahnya perlu **tonton iklan**. |
-| **Pak Misran nyangkut? Pindahkan** | Hanya di dalam game. Mengembalikan posisi Pak Misran kalau tersangkut saat jalan-jalan di luar warung. Di dalam warung Pak Misran tidak bisa nyangkut, jadi tombol ini tidak berlaku di sana. |
-| **Ulangi tutorial** | Hanya di menu utama. Memutar ulang tutorial lengkap saat memulai permainan baru. |
-| **Kode promo** | Masukkan kode dari NeoPaw Studio untuk mendapat hadiah. |
-| **Tautkan akun / Akun tertaut / Pindah HP** | Tombol menyesuaikan keadaan: **Tautkan akun** kalau akun cloud tersedia tapi belum tertaut, **Akun tertaut ✓** kalau sudah, atau **Pindah HP** kalau akun cloud tidak dipakai. Lihat bagian Save & Akun. |
-| **Pulihkan pembelian** | Memeriksa ulang pembelian **Tanpa Iklan** dan hadiah ke Google Play / App Store, lalu memulihkannya di perangkat ini. |
-| **Kirim masukan** | Membuka formulir masukan di browser. |
-| **Kebijakan privasi** | Membuka halaman kebijakan privasi NeoPaw Studio di browser. |
-| **Aturan Main** | Membuka halaman aturan main di browser. |
-
-**Catatan:** pengaturan disimpan otomatis saat layar Pengaturan ditutup. Pilihan **Kecepatan waktu** sudah disembunyikan dari layar ini sejak v1.3; kecepatan selalu Normal (1,52), dan di dalam game dipercepat lewat tombol x1/x5/x20.

@@ -57,26 +57,25 @@
     "kalender": "kalender.html",
     "tips-trik": "tips-trik.html",
     "papan-peringkat": "leaderboard.html",
-    "pengaturan": "pengaturan.html",
+    "fitur-1-4": "fitur-1-4.html",
     "change-log": "change-log.html"
   };
   const PAGE_TITLES = {
-    "beranda": "Warung Life Simulator Wiki: Panduan v1.3.1",
-    "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v1.3.1",
-    "quest-level": "Warung Life Simulator Wiki: Quest Level v1.3.1",
-    "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v1.3.1",
-    "epilog": "Warung Life Simulator Wiki: Epilog v1.3.1",
-    "quest-warga": "Warung Life Simulator Wiki: Quest Warga v1.3.1",
-    "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v1.3.1",
-    "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v1.3.1",
-    "daftar-harga": "Warung Life Simulator Wiki: Daftar Harga v1.3.1",
-    "daftar-upgrade": "Warung Life Simulator Wiki: Daftar Upgrade v1.3.1",
-    "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v1.3.1",
-    "kalender": "Warung Life Simulator Wiki: Kalender v1.3.1",
-    "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.3.1",
+    "beranda": "Warung Life Simulator Wiki: Panduan v1.4.1",
+    "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v1.4.1",
+    "quest-level": "Warung Life Simulator Wiki: Quest Level v1.4.1",
+    "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v1.4.1",
+    "epilog": "Warung Life Simulator Wiki: Epilog v1.4.1",
+    "quest-warga": "Warung Life Simulator Wiki: Quest Warga v1.4.1",
+    "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v1.4.1",
+    "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v1.4.1",
+    "daftar-harga": "Warung Life Simulator Wiki: Daftar Harga v1.4.1",
+    "daftar-upgrade": "Warung Life Simulator Wiki: Daftar Upgrade v1.4.1",
+    "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v1.4.1",
+    "kalender": "Warung Life Simulator Wiki: Kalender v1.4.1",
+    "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.4.1",
     "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat",
-    "pengaturan": "Warung Life Simulator Wiki: Pengaturan v1.3.1",
-    "change-log": "Warung Life Simulator Wiki: Change Log v1.3.1"
+    "change-log": "Warung Life Simulator Wiki: Change Log v1.4.1"
   };
   const PAGE_MATCH = {
     "beranda": (h) => /^Isi$/i.test(plain(h)),
@@ -93,8 +92,8 @@
     "kalender": (h) => /^11\.\s*Kalender/i.test(plain(h)),
     "tips-trik": (h) => /^12\.\s*Tips/i.test(plain(h)),
     "papan-peringkat": (h) => /^13\.\s*Papan Peringkat/i.test(plain(h)),
-    "pengaturan": (h) => /^15\.\s*Pengaturan/i.test(plain(h)),
-    "change-log": (h) => /^14\.\s*Change Log/i.test(plain(h))
+    "fitur-1-4": (h) => /^14\.\s*Fitur Baru/i.test(plain(h)),
+    "change-log": (h) => /^15\.\s*Change Log/i.test(plain(h))
   };
   const SLUG_TO_PAGE = {
     "isi": "index.html",
@@ -116,6 +115,9 @@
     "13-papan-peringkat": "leaderboard.html",
     "13-papan-peringkat-supporter-badge": "leaderboard.html",
     "13-papan-peringkat--supporter-badge": "leaderboard.html",
+    "14-fitur-baru-v141": "fitur-1-4.html",
+    "14-fitur-baru": "fitur-1-4.html",
+    "15-change-log": "change-log.html",
     "14-change-log": "change-log.html",
     "6-daftar-harga": "daftar-harga.html",
     "7-daftar-harga": "daftar-harga.html",
@@ -131,8 +133,7 @@
     "12-papan-peringkat": "leaderboard.html",
     "12-papan-peringkat--supporter-badge": "leaderboard.html",
     "12-change-log": "change-log.html",
-    "13-change-log": "change-log.html",
-    "15-pengaturan": "pengaturan.html"
+    "13-change-log": "change-log.html"
   };
   const currentPageKey = () => {
     if (window.GUIDE_PAGE) return window.GUIDE_PAGE;
@@ -689,7 +690,7 @@
       { key: "kalender", icon: "📅", label: "Kalender" },
       { key: "tips-trik", icon: "💡", label: "Tips & Trik" },
       { key: "papan-peringkat", icon: "🏅", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
-      { key: "pengaturan", icon: "⚙️", label: "Pengaturan", sep: "PENGATURAN" },
+      { key: "fitur-1-4", icon: "*", label: "Fitur Baru v1.4.1", sep: "VERSI 1.4" },
       { key: "change-log", icon: "🗒️", label: "Change Log", sep: "LOG VERSI" }
     ];
     const cur = currentPageKey();
@@ -994,6 +995,7 @@
       "kalender": "Kalender",
       "tips-trik": "Tips & Trik",
       "papan-peringkat": "Papan Peringkat",
+      "fitur-1-4": "Fitur Baru v1.4.1",
       "change-log": "Change Log"
     };
     crumb.textContent = labels[cur] || cur;
