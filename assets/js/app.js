@@ -872,7 +872,8 @@
     const TABS = [
       { id: "semua", label: "Sepanjang Masa", note: "Kumulatif sejak warung pertama dibuka" },
       { id: "minggu", label: "Mingguan", note: "Mulai dari nol lagi saat periode minggu berganti" },
-      { id: "bulan", label: "Bulanan", note: "Mulai dari nol lagi setiap tanggal 1" }
+      { id: "bulan", label: "Bulanan", note: "Mulai dari nol lagi setiap tanggal 1" },
+      { id: "adu", label: "Adu Laris", note: "Duel 1 menit. Juara Duel = menang +3, seri +1. Paling Laris = rata-rata omzet 3 duel terbaik minggu ini." }
     ];
 
     const BULAN = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
@@ -933,6 +934,86 @@
       return `<div class="leaderboard-table-wrap"><table class="leaderboard-table"><thead>${thead}</thead><tbody>${tbody}</tbody></table></div>${legend}`;
     }
 
+    // Adu Laris: data publik papan.neopawstudio.com (adu13), diambil ulang tiap segarkan.
+    const URL_ADU = "https://papan.neopawstudio.com/papan.json";
+    const SUB_ADU = [["juara", "Juara Duel"], ["laris", "Paling Laris"]];
+    let aduCache = null;
+    let aduSub = "juara";
+
+    function fetchAdu(fresh) {
+      if (aduCache && !fresh) return Promise.resolve(aduCache);
+      return fetch(URL_ADU, { cache: "no-store" })
+        .then((r) => {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        })
+        .then((d) => {
+          if (!d.adu13) throw new Error("data adu tidak tersedia");
+          aduCache = d.adu13;
+          return aduCache;
+        });
+    }
+
+    function tanggalLabel(iso) {
+      const p = String(iso || "").split("-");
+      if (p.length !== 3) return iso || "—";
+      return parseInt(p[2], 10) + " " + BULAN[parseInt(p[1], 10) - 1] + " " + p[0];
+    }
+
+    // Baris adu: [nama, nilai, kode, menang, kalah, seri, omzet, pembeli, level, foto].
+    function buildAduTable(daftar, sub, badge) {
+      const juara = sub === "juara";
+      const thead = juara
+        ? "<tr><th>#</th><th>Nama Warung</th><th>Poin</th><th>Menang</th><th>Kalah</th><th>Seri</th><th>Level</th></tr>"
+        : "<tr><th>#</th><th>Nama Warung</th><th>Omzet Rata-rata</th><th>Menang</th><th>Kalah</th><th>Level</th></tr>";
+      const tbody = daftar.map((row, i) => {
+        const rank = i + 1;
+        const [name, nilai, kode, menang, kalah, seri, omzet, , level] = row;
+        const kelas = rank <= 3 ? ` class="rank-${rank}"` : "";
+        const b = badgeFor(kode, badge);
+        const nama = `<span class="papan-name${b ? " " + b.kelas : ""}">${escapeHtml(String(name || "—"))}</span>`;
+        const chip = b ? ` <span class="badge-chip ${b.kelas}" title="${b.judul}">${b.label}</span>` : "";
+        const kolom = juara
+          ? `<td class="num">${fmtNum(nilai)}</td><td class="num">${fmtNum(menang)}</td><td class="num">${fmtNum(kalah)}</td><td class="num">${fmtNum(seri)}</td>`
+          : `<td class="num">${fmtNum(omzet)}</td><td class="num">${fmtNum(menang)}</td><td class="num">${fmtNum(kalah)}</td>`;
+        return `<tr><td${kelas}>${rank}</td><td class="papan-cell-name">${nama}${chip}</td>${kolom}<td>${Number(level) || 0}</td></tr>`;
+      }).join("");
+      return `<div class="leaderboard-table-wrap"><table class="leaderboard-table"><thead>${thead}</thead><tbody>${tbody}</tbody></table></div>`;
+    }
+
+    // Tabel panjang: tampilkan 10 baris, sisanya discroll di dalam kotak.
+    function batasiBaris(wrap) {
+      if (!wrap) return;
+      const rows = [...wrap.querySelectorAll("tbody tr")];
+      if (rows.length <= 10 || !wrap.querySelector("thead")) return;
+      // Ukur jarak dari tepi atas kotak ke dasar baris ke-10, tanpa batas tinggi.
+      wrap.style.maxHeight = "none";
+      const kotak = wrap.getBoundingClientRect();
+      const baris10 = rows[9].getBoundingClientRect();
+      const butuh = Math.ceil(baris10.bottom - kotak.top + wrap.scrollTop) + 1;
+      wrap.style.maxHeight = butuh + "px";
+    }
+
+    // Ukur ulang tiap kali tabel berubah tinggi (font, badge, atau layar berganti).
+    let pengamatBaris = null;
+    function siapkanBaris() {
+      body.querySelectorAll(".leaderboard-table-wrap").forEach((w) => {
+        batasiBaris(w);
+        const tabel = w.querySelector("table");
+        if (tabel && pengamatBaris) pengamatBaris.observe(tabel);
+      });
+      // Ukur sekali lagi sesudah layout tenang (font/gambar bisa mengubah tinggi baris).
+      setTimeout(() => body.querySelectorAll(".leaderboard-table-wrap").forEach((w) => {
+        w.style.maxHeight = "";
+        batasiBaris(w);
+      }), 400);
+    }
+
+    function tampilError(pesan, id) {
+      body.innerHTML = `<div class="papan-error">Papan tidak bisa dimuat: ${escapeHtml(pesan)}.<br>Periksa koneksi internet, lalu <button class="papan-retry" type="button">muat ulang</button>.</div>`;
+      body.querySelector(".papan-retry").addEventListener("click", () => loadTab(id, true));
+    }
+
     const cache = {};
     let badgeCache = null;
     let current = "semua";
@@ -940,23 +1021,44 @@
     function loadTab(id, fresh) {
       buttons.forEach((b) => b.classList.toggle("active", b.dataset.tab === id));
       body.innerHTML = '<div class="papan-status muted"><div class="spinner"></div>Memuat papan…</div>';
+      const badgeJob = (badgeCache && !fresh)
+        ? Promise.resolve(badgeCache)
+        : fetchBadges().then((b) => { badgeCache = b; return b; }).catch(() => null);
+
+      if (id === "adu") {
+        const job = fetchAdu(fresh).catch((e) => ({ error: e.message }));
+        return Promise.all([job, badgeJob]).then(([data, badge]) => {
+          if (current !== id) return;
+          if (data.error) { tampilError(data.error, id); return; }
+          const blok = data[aduSub] || {};
+          const daftar = blok.daftar || [];
+          const subBar = `<div class="papan-tabs papan-subtabs">` + SUB_ADU.map(([k, label]) =>
+            `<button class="papan-tab${k === aduSub ? " active" : ""}" data-sub="${k}" type="button">${label}</button>`).join("") + `</div>`;
+          const totalAdu = blok.jumlah_warung != null ? fmtNum(blok.jumlah_warung) : "";
+          const status = `Top ${daftar.length} dari ${totalAdu} warung · minggu ${tanggalLabel(data.minggu)} · diperbarui ${data.jam || "—"}`;
+          body.innerHTML = `<div class="papan-status muted">${status}</div>` + subBar +
+            buildAduTable(daftar, aduSub, badge) +
+            (daftar.length > 10 ? '<div class="papan-scroll-hint muted">Geser tabel untuk melihat peringkat berikutnya.</div>' : "");
+          body.querySelectorAll("[data-sub]").forEach((b) => b.addEventListener("click", () => {
+            aduSub = b.dataset.sub;
+            loadTab("adu");
+          }));
+          siapkanBaris();
+        });
+      }
+
       const job = (fresh || !cache[id])
         ? fetchData(id).then((d) => { cache[id] = d; return d; })
             .catch((e) => { cache[id] = { error: e.message }; return cache[id]; })
         : Promise.resolve(cache[id]);
-      const badgeJob = (badgeCache && !fresh)
-        ? Promise.resolve(badgeCache)
-        : fetchBadges().then((b) => { badgeCache = b; return b; }).catch(() => null);
       return Promise.all([job, badgeJob]).then(([data, badge]) => {
         if (current !== id) return;
-        if (data.error) {
-          body.innerHTML = `<div class="papan-error">Papan tidak bisa dimuat: ${escapeHtml(data.error)}.<br>Periksa koneksi internet, lalu <button class="papan-retry" type="button">muat ulang</button>.</div>`;
-          body.querySelector(".papan-retry").addEventListener("click", () => loadTab(id, true));
-          return;
-        }
+        if (data.error) { tampilError(data.error, id); return; }
         const totalWarung = data.jumlah_warung != null ? fmtNum(data.jumlah_warung) : "";
         const status = `Top 50 dari ${totalWarung} warung · ${bulanLabel(data.bulan)}`;
-        body.innerHTML = `<div class="papan-status muted">${status}</div>` + buildTable(data.daftar || [], badge);
+        body.innerHTML = `<div class="papan-status muted">${status}</div>` + buildTable(data.daftar || [], badge) +
+          ((data.daftar || []).length > 10 ? '<div class="papan-scroll-hint muted">Geser tabel untuk melihat peringkat berikutnya.</div>' : "");
+        siapkanBaris();
       });
     }
 
@@ -982,6 +1084,21 @@
         refreshBtn.textContent = "↻ Segarkan";
       });
     });
+
+    if (window.ResizeObserver) {
+      pengamatBaris = new ResizeObserver(() => siapkanBaris());
+    }
+
+    function ukurUlang() {
+      body.querySelectorAll(".leaderboard-table-wrap").forEach((w) => {
+        w.style.maxHeight = "";
+        batasiBaris(w);
+      });
+    }
+
+    window.addEventListener("resize", ukurUlang);
+    // Font web bisa datang sesudah render dan mengubah tinggi baris.
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(ukurUlang).catch(() => {});
 
     loadTab(current);
   }

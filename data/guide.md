@@ -4342,7 +4342,7 @@ Pilihan yang tersedia: **Pak Misran, Agus, Pak RT, Mba Giska, Pak Rudi, Dimas, N
 
 ### ADU LARIS (v1.3)
 
-Duel jualan **1 menit** melawan warung **pemain asli**. Lawan diambil dari cuplikan Papan Peringkat; kalau tidak ada lawan online, game memakai warung bot. Sejak v1.3 Adu Laris bisa dimainkan **kapan saja**, tidak harus sesudah warung tutup. Ada **papan Adu Laris mingguan**, dan **mode Latihan** yang bisa dimainkan kapan saja.
+Duel jualan **1 menit** melawan warung **pemain asli**. Lawan diambil dari cuplikan Papan Peringkat; kalau tidak ada lawan online, game memakai warung bot. Sejak v1.3 Adu Laris bisa dimainkan **kapan saja**, tidak harus sesudah warung tutup. Ada **papan Adu Laris mingguan**, dan **mode Latihan** yang bisa dimainkan kapan saja. Papan itu bisa dilihat langsung di wiki: halaman **Papan Peringkat** punya tab **Adu Laris** dengan dua daftar live, **Juara Duel** (poin) dan **Paling Laris** (rata-rata omzet 3 duel terbaik minggu ini), masing-masing top 100 mingguan.
 
 - Duel resmi boleh dimainkan selama bukan tutorial/latihan dan belum pukul **23.30**.
 - Batas **10 kali sehari** (v1.3; sebelumnya 5). Sesudah habis, ada hitungan waktu sampai terbuka lagi.

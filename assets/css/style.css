@@ -21,9 +21,10 @@
 
 /* Leaderboard table */
 .leaderboard-section { margin: 24px 0; }
-.leaderboard-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.leaderboard-table-wrap { overflow-x: auto; overflow-y: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
 .leaderboard-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .leaderboard-table th, .leaderboard-table td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--hairline); }
+.leaderboard-table thead th { position: sticky; top: 0; z-index: 2; }
 .leaderboard-table th { font-weight: 600; color: var(--strong); background: var(--wash); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
 .leaderboard-table tbody tr:hover { background: var(--wash); }
 .leaderboard-table tbody tr:last-child td { border-bottom: none; }
@@ -207,3 +208,5 @@
 .guide-content .galeri figure { margin: 0; width: 104px; text-align: center; }
 .guide-content .galeri img { width: 100%; height: auto; border-radius: 8px; background: var(--wash); }
 .guide-content .galeri figcaption { margin-top: 6px; font-size: 10px; line-height: 1.35; color: var(--muted); }
+.papan-subtabs { margin: 2px 0 8px; }
+.papan-scroll-hint { margin: 6px 0 0; font-size: 11px; }
