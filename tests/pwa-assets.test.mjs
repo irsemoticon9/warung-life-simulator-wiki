@@ -10,7 +10,7 @@ const pages = [
   "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
   "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
   "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-  "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
+  "lemari-baju.html", "lemari-baju.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
   "tips-trik.html"
 ];
 const localAssets = [

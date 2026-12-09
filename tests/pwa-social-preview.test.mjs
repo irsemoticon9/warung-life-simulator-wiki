@@ -11,7 +11,7 @@ const pages = [
   "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
   "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
   "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-  "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
+  "lemari-baju.html", "lemari-baju.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
   "tips-trik.html"
 ];
 
@@ -24,7 +24,7 @@ test("og-preview.png berukuran 1200x630 PNG", () => {
 
 test("service worker memuat gambar preview dengan versi cache baru", () => {
   const sw = readFileSync(join(root, "sw.js"), "utf8");
-  assert.ok(sw.includes('const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209m";'));
+  assert.ok(sw.includes('const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209n";'));
   assert.ok(sw.includes('"./assets/img/og-preview.png"'));
   assert.ok(sw.includes('key.startsWith("warung-wiki-")'));
 });

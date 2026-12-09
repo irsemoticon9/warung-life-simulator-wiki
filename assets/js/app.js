@@ -58,6 +58,7 @@
     "tips-trik": "tips-trik.html",
     "papan-peringkat": "leaderboard.html",
     "fitur-1-4": "fitur-1-4.html",
+    "lemari-baju": "lemari-baju.html",
     "change-log": "change-log.html"
   };
   const PAGE_TITLES = {
@@ -75,6 +76,7 @@
     "kalender": "Warung Life Simulator Wiki: Kalender v1.4.1",
     "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.4.1",
     "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat",
+    "lemari-baju": "Warung Life Simulator Wiki: Lemari Baju dan Kostum v1.4.1",
     "change-log": "Warung Life Simulator Wiki: Change Log v1.4.1"
   };
   const PAGE_MATCH = {
@@ -93,7 +95,8 @@
     "tips-trik": (h) => /^12\.\s*Tips/i.test(plain(h)),
     "papan-peringkat": (h) => /^13\.\s*Papan Peringkat/i.test(plain(h)),
     "fitur-1-4": (h) => /^14\.\s*Fitur Baru/i.test(plain(h)),
-    "change-log": (h) => /^15\.\s*Change Log/i.test(plain(h))
+    "lemari-baju": (h) => /^15\.\s*Lemari Baju/i.test(plain(h)),
+    "change-log": (h) => /^16\.\s*Change Log/i.test(plain(h))
   };
   const SLUG_TO_PAGE = {
     "isi": "index.html",
@@ -117,6 +120,9 @@
     "13-papan-peringkat--supporter-badge": "leaderboard.html",
     "14-fitur-baru-v141": "fitur-1-4.html",
     "14-fitur-baru": "fitur-1-4.html",
+    "15-lemari-baju-kostum": "lemari-baju.html",
+    "15-lemari-baju": "lemari-baju.html",
+    "16-change-log": "change-log.html",
     "15-change-log": "change-log.html",
     "14-change-log": "change-log.html",
     "6-daftar-harga": "daftar-harga.html",
@@ -691,6 +697,7 @@
       { key: "tips-trik", icon: "💡", label: "Tips & Trik" },
       { key: "papan-peringkat", icon: "🏅", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
       { key: "fitur-1-4", icon: "*", label: "Fitur Baru v1.4.1", sep: "VERSI 1.4" },
+      { key: "lemari-baju", icon: "👕", label: "Lemari Baju & Kostum" },
       { key: "change-log", icon: "🗒️", label: "Change Log", sep: "LOG VERSI" }
     ];
     const cur = currentPageKey();
@@ -996,6 +1003,7 @@
       "tips-trik": "Tips & Trik",
       "papan-peringkat": "Papan Peringkat",
       "fitur-1-4": "Fitur Baru v1.4.1",
+      "lemari-baju": "Lemari Baju & Kostum",
       "change-log": "Change Log"
     };
     crumb.textContent = labels[cur] || cur;

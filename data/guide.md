@@ -4369,6 +4369,16 @@ Tiap kerja sampingan punya **papan juara mingguan** yang tampil saat kamu diajak
 
 Mini-game **tidak lagi berhenti di 2x target**, jadi skormu bisa setinggi-tingginya. Catatan: bonus "capai 2x target" tetap memberi uang tambahan dan mengakhiri permainan lebih cepat kalau diinginkan. Skor yang dikirim diperiksa dulu sebelum masuk papan.
 
+### Piala Mingguan (v1.4)
+
+Tiga piala untuk warung teratas, dihitung **Senin-Minggu**: top 100 = **emas**, top 10.000 = **perak**, top 100.000 = **perunggu**. Piala tampil di **lemari piala** di kamar dan di papan peringkat.
+
+<div class="galeri">
+<figure><img src="assets/img/game/piala/piala-emas.webp" alt="Piala emas" loading="lazy"><figcaption>Emas (top 100)</figcaption></figure>
+<figure><img src="assets/img/game/piala/piala-perak.webp" alt="Piala perak" loading="lazy"><figcaption>Perak (top 10.000)</figcaption></figure>
+<figure><img src="assets/img/game/piala/piala-perunggu.webp" alt="Piala perunggu" loading="lazy"><figcaption>Perunggu (top 100.000)</figcaption></figure>
+</div>
+
 ### Jempol & Lapor Nama
 
 Di papan dalam game, kamu bisa memberi jempol ke warung lain. Batasnya **1 kali per warung per hari** dan maksimal **10 jempol per hari**, dengan syarat ID perangkat minimal 16 karakter. Tombol **⚑** dipakai untuk melaporkan nama warung yang tidak pantas; nama warung juga disaring dari kata terlarang, termasuk penyamarannya dengan angka atau simbol (mis. `0` untuk `o`, `@` untuk `a`).
@@ -4451,42 +4461,7 @@ Dua aplikasi baru di HP Pak Misran:
 
 ### 14.4 Lemari Baju & Kostum
 
-Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** juga di lemari yang sama.
-
-| Kostum | Cara membuka |
-|---|---|
-| Baju bawaan | Otomatis (bawaan Pak Misran) |
-| Sarung | Otomatis, versi "tanpa sandal" juga ada |
-| Kaos & sarung | **Hadiah tester**, untuk pemain yang ikut uji coba sebelum rilis |
-| Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka final dikirim server |
-| Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
-| Baju Juragan Emas | **Baju event** (capaian) |
-| Baju koko putih | **Sesudah naik haji** |
-
-**Gambar kostum** (diambil langsung dari aset game v1.4.1):
-
-<div class="galeri">
-<figure><img src="assets/img/game/kostum/baju-bawaan.webp" alt="Baju bawaan Pak Misran" loading="lazy"><figcaption>Baju bawaan</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-sarung.webp" alt="Sarung" loading="lazy"><figcaption>Sarung</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-koko.webp" alt="Baju koko putih" loading="lazy"><figcaption>Baju koko putih</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy"><figcaption>Batik Mega Mendung</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy"><figcaption>Kemeja Discord</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" loading="lazy"><figcaption>Juragan Emas</figcaption></figure>
-</div>
-
-**Piala mingguan** (tampil di lemari piala):
-
-<div class="galeri">
-<figure><img src="assets/img/game/piala/piala-emas.webp" alt="Piala emas" loading="lazy"><figcaption>Emas (top 100)</figcaption></figure>
-<figure><img src="assets/img/game/piala/piala-perak.webp" alt="Piala perak" loading="lazy"><figcaption>Perak (top 10.000)</figcaption></figure>
-<figure><img src="assets/img/game/piala/piala-perunggu.webp" alt="Piala perunggu" loading="lazy"><figcaption>Perunggu (top 100.000)</figcaption></figure>
-</div>
-
-Catatan:
-- Tiap baju punya versi **"tanpa sandal"** untuk Pak Misran di rumah. Berkas aset mengonfirmasi 4 kostum baru: `baju_batik`, `baju_discord`, `baju_juragan`, `baju_koko`, masing-masing + versi `_tanpa_sandal`, plus `baju_sarung` dan `baju_bawaan`. Di mini-game cuci baju (Rinso/Molto) ada sprite pakaian warga: blus polkadot, daster, kardigan, rok, tunik.
-- Item yang belum terbuka tampil sebagai siluet dengan keterangan **"Segera hadir"**, **"Hadiah tester"**, atau syaratnya.
-- Koleksi tersimpan di server (`lemari-server`), jadi ikut akun dan tidak hilang saat pindah HP.
-- **Piala mingguan**: top 100 = emas, top 10.000 = perak, top 100.000 = perunggu, dihitung **Senin-Minggu**. Piala tampil di lemari piala dan di papan peringkat.
+Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** juga di lemari yang sama. Daftar lengkap kostum, cara membukanya, dan gambar tiap baju ada di halaman **15. Lemari Baju & Kostum**; gambar piala ada di **13. Papan Peringkat**.
 
 ### 14.5 Teman, Chat & Adu Laris Online
 
@@ -4641,7 +4616,38 @@ Bagian ini diambil langsung dari skrip game (`.gdc` yang didekompilasi), jadi an
 - Kode build Android **60**, iOS **58**.
 - Verifikasi pembelian (Tanpa Iklan/Dukungan) lewat edge function `verifikasi-pembelian`; kode promo & kode pendukung juga diverifikasi server.
 
-## 15. Change Log
+## 15. Lemari Baju & Kostum
+
+Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tombol **Lihat Piala** untuk melihat piala mingguan yang sudah kamu dapat (gambarnya di **13. Papan Peringkat**).
+
+**Gambar semua kostum** (sprite asli game v1.4.1; versi "tanpa sandal" tidak ditampilkan):
+
+<div class="galeri">
+<figure><img src="assets/img/game/kostum/baju-bawaan.webp" alt="Baju bawaan Pak Misran" loading="lazy"><figcaption>Baju bawaan</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-sarung.webp" alt="Sarung" loading="lazy"><figcaption>Sarung</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-koko.webp" alt="Baju koko putih" loading="lazy"><figcaption>Baju koko putih</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy"><figcaption>Batik Mega Mendung</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy"><figcaption>Kemeja Discord</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" loading="lazy"><figcaption>Juragan Emas</figcaption></figure>
+</div>
+
+| Kostum | Cara membuka |
+|---|---|
+| Baju bawaan | Otomatis (bawaan Pak Misran) |
+| Sarung | Otomatis, versi "tanpa sandal" juga ada |
+| Kaos & sarung | **Hadiah tester**, untuk pemain yang ikut uji coba sebelum rilis |
+| Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka final dikirim server |
+| Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
+| Baju Juragan Emas | **Baju event** (capaian) |
+| Baju koko putih | **Sesudah naik haji** |
+
+Catatan:
+- Tiap baju punya versi **"tanpa sandal"** untuk Pak Misran di rumah. Berkas aset mengonfirmasi 4 kostum utama: `baju_batik`, `baju_discord`, `baju_juragan`, `baju_koko`, masing-masing + versi `_tanpa_sandal`, plus `baju_sarung` dan `baju_bawaan`. Di mini-game cuci baju (Rinso/Molto) ada sprite pakaian warga: blus polkadot, daster, kardigan, rok, tunik.
+- Item yang belum terbuka tampil sebagai siluet dengan keterangan **"Segera hadir"**, **"Hadiah tester"**, atau syaratnya.
+- Koleksi tersimpan di server (`lemari-server`), jadi ikut akun dan tidak hilang saat pindah HP.
+- **Piala mingguan**: top 100 = emas, top 10.000 = perak, top 100.000 = perunggu, dihitung **Senin-Minggu**. Piala tampil di lemari piala dan di papan peringkat.
+
+## 16. Change Log
 
 ### Ringkasan Fitur & Perubahan v1.4.1
 

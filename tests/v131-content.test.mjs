@@ -12,7 +12,7 @@ const pages = [
   "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
   "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
   "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-  "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
+  "lemari-baju.html", "lemari-baju.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
   "tips-trik.html"
 ];
 
@@ -30,7 +30,7 @@ test("guide.md mendokumentasikan rilis v1.4.1", () => {
     "### v1.3.1 (build 53, Desember 2026)",
     "### v1.3 (build 52, November 2026)"
   ], "guide.md");
-  const changelog = guide.slice(guide.indexOf("## 15. Change Log"));
+  const changelog = guide.slice(guide.indexOf("## 16. Change Log"));
   const versions = [...changelog.matchAll(/^### v\d[^\r\n]*/gm)].map((m) => m[0]);
   assert.equal(versions[0], "### v1.4.1 (build 60, 9 Desember 2026)");
   assert.equal(versions[1], "### v1.3.1 (build 53, Desember 2026)");
@@ -106,6 +106,6 @@ test("app.js memetakan judul soft navigation ke v1.4.1", () => {
 });
 
 test("cache PWA dan README memakai versi v1.4.1", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209m"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v1.4.1-20261209m"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209n"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v1.4.1-20261209n"], "README.md");
 });

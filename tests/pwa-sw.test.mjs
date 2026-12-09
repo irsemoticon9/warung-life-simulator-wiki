@@ -20,7 +20,7 @@ function walk(dir) {
 test("sw.js ada dan memakai versi cache yang ditentukan", () => {
   assert.equal(existsSync(swPath), true, "sw.js belum ada");
   const sw = readFileSync(swPath, "utf8");
-  assert.ok(sw.includes('const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209m"'), "versi cache salah");
+  assert.ok(sw.includes('const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209n"'), "versi cache salah");
   assert.ok(sw.includes("caches.open(WIKI_CACHE_VERSION)"), "cache tidak dibuka dengan versi");
 });
 
@@ -34,7 +34,7 @@ test("precache mencakup seluruh aset lokal", () => {
     "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
     "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
     "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-    "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
+    "lemari-baju.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
     "tips-trik.html"
   ];
   assert.ok(/cache\.addAll\(/.test(sw), "precache tidak memakai cache.addAll");
