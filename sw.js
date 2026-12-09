@@ -1,6 +1,6 @@
 // Warung Life Wiki service worker.
 // Naikkan WIKI_CACHE_VERSION setiap kali HTML, CSS, JS, gambar, font, atau data/guide.md berubah.
-const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209l";
+const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209m";
 
 const PRECACHE = [
   "./",
@@ -39,9 +39,6 @@ const PRECACHE = [
   "./assets/img/game/kostum/baju-juragan.webp",
   "./assets/img/game/kostum/baju-koko.webp",
   "./assets/img/game/kostum/baju-sarung.webp",
-  "./assets/img/game/piala/cahaya-emas.webp",
-  "./assets/img/game/piala/cahaya-perak.webp",
-  "./assets/img/game/piala/cahaya-perunggu.webp",
   "./assets/img/game/piala/piala-emas.webp",
   "./assets/img/game/piala/piala-perak.webp",
   "./assets/img/game/piala/piala-perunggu.webp",
