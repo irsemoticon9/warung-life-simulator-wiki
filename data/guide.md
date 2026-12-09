@@ -4463,6 +4463,22 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** j
 | Baju Juragan Emas | **Baju event** (capaian) |
 | Baju koko putih | **Sesudah naik haji** |
 
+**Gambar kostum** (diambil langsung dari aset game v1.4.1):
+
+| Baju bawaan | Sarung | Baju koko putih |
+|---|---|---|
+| <img src="assets/img/game/kostum/baju-bawaan.webp" alt="Baju bawaan Pak Misran" width="120"> | <img src="assets/img/game/kostum/baju-sarung.webp" alt="Sarung" width="120"> | <img src="assets/img/game/kostum/baju-koko.webp" alt="Baju koko putih" width="120"> |
+
+| Kemeja batik Mega Mendung | Kemeja Discord | Baju Juragan Emas |
+|---|---|---|
+| <img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" width="120"> | <img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" width="120"> | <img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" width="120"> |
+
+**Piala mingguan** (tampil di lemari piala):
+
+| Emas (top 100) | Perak (top 10.000) | Perunggu (top 100.000) |
+|---|---|---|
+| <img src="assets/img/game/piala/piala-emas.webp" alt="Piala emas" width="90"> | <img src="assets/img/game/piala/piala-perak.webp" alt="Piala perak" width="90"> | <img src="assets/img/game/piala/piala-perunggu.webp" alt="Piala perunggu" width="90"> |
+
 Catatan:
 - Tiap baju punya versi **"tanpa sandal"** untuk Pak Misran di rumah. Berkas aset mengonfirmasi 4 kostum baru: `baju_batik`, `baju_discord`, `baju_juragan`, `baju_koko`, masing-masing + versi `_tanpa_sandal`, plus `baju_sarung` dan `baju_bawaan`. Di mini-game cuci baju (Rinso/Molto) ada sprite pakaian warga: blus polkadot, daster, kardigan, rok, tunik.
 - Item yang belum terbuka tampil sebagai siluet dengan keterangan **"Segera hadir"**, **"Hadiah tester"**, atau syaratnya.

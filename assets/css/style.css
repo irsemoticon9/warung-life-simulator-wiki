@@ -200,3 +200,9 @@
 @keyframes page-in{from{opacity:0;transform:translateY(4px)}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media (prefers-reduced-motion: reduce){.guide-content{transition:opacity var(--page-fade) linear}.guide-content.is-switching{transform:none}.install-button,.install-dialog,.nav-card{transition:none}}
+
+/* Gambar aset game di dalam panduan */
+.guide-content img { max-width: 100%; height: auto; border-radius: 8px; vertical-align: middle; }
+.guide-content td img { display: block; margin: 0 auto; }
+.guide-content table:has(img) td { text-align: center; vertical-align: top; }
+.guide-content table:has(img) th { text-align: center; }
