@@ -3759,6 +3759,15 @@ Tiap kerja sampingan punya mini-game sendiri, durasi 20 detik. Skor dibanding ta
 
 **Kerja sampingan brand (v1.4):** empat kerja baru dari kisah Unilever: **Wipol** (pel lantai masjid, Kang Hasan, pagi), **Rinso** (kucek baju Ucup, Nenek Sumi, pagi), **Sunlight** (cuci piring masjid, Haji Doni, pagi/malam), dan **Molto** (laundry Mba Giska, pagi). Upahnya **Rp5.000 lebih besar** dari kerja sampingan biasa. Kerja ini terbuka setelah menyelesaikan cerita pembukanya (semua bisa muncul mulai Level 1), dan namanya diumumkan di grup Wasap tiap pagi bersama kerja biasa. Setiap hari tetap ada 2 jadwal kerja (satu pagi, satu malam) yang bergiliran; Hari Jumat: rengginang pagi (10.00-12.00), nasi kotak Jumat berkah siang (upah 1,25x), bagi sembako sore (upah 1,5x).
 
+**Detail mini-game brand (semua durasi 20 detik, energi 10 poin):**
+
+| Mini-game | Cara main | Nilai & penalti |
+|---|---|---|
+| **Pembersih lantai Wipol** (Kang Hasan) | Tahan ember untuk menuang: lepas saat takaran di **60-84%** biar dapat takaran pas. Salah takaran cuma melemahkan kuas 20%. Setelah itu tahan dan gosok jari di lantai sampai bersih. | Target **100% bersih** (6 petak, selesai di 98,5%). Ada **2 lalat per petak** dan **tikus** di petak 3 dan 5 yang mengotori lagi. |
+| **Kucek baju Rinso** (Nenek Sumi) | Tuang Rinso sekali ke baskom (kalau meleset dihitung salah), lalu **seret jari** mengikuti jejak noda tanpa keluar jalur. | Target **7**. Ada **20 rintangan**; keluar jalur atau salah tuang mengurangi skor. |
+| **Cuci piring Sunlight** (Haji Doni) | Tahan spons untuk menuang sabun (takaran pas **60-84%**), lalu gosok benda yang melambung. Piring/kuali berminyak butuh **2 kali usap**. | Target **35**. Piring 1, gelas/tumbler 1, **panci dan kuali 3**. Gosok gelas kotor terus bisa **pecah** (skor -1). Ada 9% benda berminyak berlabel "panci/wajan penuh lemak". |
+| **Laundry Molto** (Mba Giska) | Pilah baju: putih ke mesin **PUTIH**, warna ke mesin **BERWARNA** (salah mesin = skor -1). Tahan laci Molto sampai **60-84%**, pilih wangi **mawar, manis, atau segar** sesuai permintaan pelanggan (salah wangi = skor -1), lalu nyalakan mesin. | Target **24**. Ada **10 pelanggan**, tiap orang 3 baju. Pelanggan protes kalau salah wangi atau salah mesin. |
+
 Mulai v1.0, padi hijau di mini-game panen perlahan **menguning** (sekitar 3-6 detik), dan selalu dijamin ada **minimal 8 rumpun kuning**, jadi tidak mungkin lagi semuanya hijau.
 
 Empat kerjaan lain (antar pesanan, packing, sembako, nasi kotak) memakai mini-game mencocokkan:
@@ -4478,6 +4487,8 @@ Catatan:
 ### 14.6 Grup Wasap & Kotak Pesan
 
 - **Grup Wasap RT** sekarang punya obrolan sendiri: kabar hujan, kerja sampingan pagi, lelucon warga, dan obrolan hari besar (17an, malam tahun baru, tahun baru).
+- **37 obrolan grup** (data `obrolan_grup.json`) dari Pak RT, Ucup, Nenek Sumi, Kang Asep, Mba Giska, dan warga lain. Tiap obrolan punya **3 pilihan balasan**; akrab bertambah **+1 sampai +3** sesuai pilihan. Sebagian balasan menaikkan permintaan barang pada jam tertentu, misalnya sachet kopi ramai pukul 07.00-12.00. Ada juga **10 lelucon** warga di luar obrolan.
+- Pilihan balasan terbaik biasanya yang menawarkan dagangan warung, bukan yang menjawab seadanya.
 - **Warga juga mengobrol saat disapa** (v1.4.1): mulai hari ke-3, peluang **70%** tiap sapaan memicu obrolan tambahan; game mengingat **15 obrolan** dan **6 lelucon** terakhir supaya tidak diulang (`PELUANG_OBROLAN`, `OBROLAN_INGAT`, `LELUCON_INGAT`).
 - **Grup Warga RT bisa dibalas** (dulu hanya bisa dibaca), dan ada **Kotak Pesan baru di HP** untuk pesan penting. Kotak Pesan menampung maksimal **20 pesan**, mengambil pesan baru tiap **3 jam** (`JEDA_AMBIL`, `BATAS_PESAN`).
 - Notifikasi kerja sampingan hari ini selalu diumumkan lewat grup tiap pagi.
@@ -4485,6 +4496,8 @@ Catatan:
 ### 14.7 Preman Bisa Dilawan
 
 - Saat palak, preman bisa dilawan lewat **duel 3 ronde** (mini-game ketuk). Menang = tidak setor; kalah = tetap bayar.
+- **Cara duel:** preman memunculkan titik pukulan (badan, dua tangan, dua kaki). Ketuk titik itu sebelum lingkarannya habis. Ronde 1/2/3 minta **10/11/12 pukulan**, minimal **8/9/10** harus kena, jeda makin rapat (**0,85 / 0,7 / 0,58 detik**), jendela ketuk makin sempit (**0,13 / 0,12 / 0,105 detik**). Ketukan paling pas (selisih di bawah **0,05 detik**) dapat tanda **PAS**.
+- Kamu punya **3 nyawa**. Tiga kali meleset = kalah duel. Menang duel cukup **2 ronde** dari 3.
 - **Butuh energi minimal 40** untuk melawan. Menang: energi terkuras **separuh**, preman **kapok 14 hari** (`PREMAN_KAPOK_HARI`). Kalah: setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit** (`PREMAN_DENDA_KALAH`, `PREMAN_NONGKRONG_KALAH`).
 - Peluang preman datang **naik**: bobot undian 1,5 → **2,6** (kira-kira 10% per hari buka biasa, 7,5% tanggal muda, 12% sebelum arisan, 3,5% kalau punya CCTV).
 - Preman nongkrong tetap ada dan tetap paling efektif ditangkal CCTV (`PREMAN_NEKAT_CCTV` = 1/3).
