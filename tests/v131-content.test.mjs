@@ -106,6 +106,6 @@ test("app.js memetakan judul soft navigation ke v1.4.1", () => {
 });
 
 test("cache PWA dan README memakai versi v1.4.1", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209q"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v1.4.1-20261209q"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209r"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v1.4.1-20261209r"], "README.md");
 });
