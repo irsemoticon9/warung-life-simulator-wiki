@@ -89,7 +89,7 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
       "favicon.png?v=41",
       "warung-life-logo.png?v=41",
       "warung-life-hero.png?v=41",
-      "og-preview.png?v=132"
+      "og-preview.png?v=133"
     ], page);
     assert.ok(!html.includes("v1.3.1.1"), `${page} masih punya versi dobel`);
   }

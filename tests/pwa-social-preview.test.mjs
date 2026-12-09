@@ -30,7 +30,7 @@ test("service worker memuat gambar preview dengan versi cache baru", () => {
 });
 
 const escapeHtml = (s) => s.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-const imageUrl = baseUrl + "assets/img/og-preview.png?v=132";
+const imageUrl = baseUrl + "assets/img/og-preview.png?v=133";
 
 test("setiap halaman punya tag Open Graph dan Twitter Card yang absolut", () => {
   for (const page of pages) {
