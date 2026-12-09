@@ -1,5 +1,6 @@
 # Warung Life Simulator Wiki - Fanmade (v1.4.1)
 > Sebuah Wiki Fanmade untuk Warung Life Simulator.
+> Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
 > **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4/v1.4.1 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.1](#14-fitur-baru-v141).
