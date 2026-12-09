@@ -13,23 +13,37 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 
 | ID | Nama | Keterangan |
 |---|---|---|
-| pelajar | Dimas | Warga desa |
-| kantoran | Pak Rudi | Warga desa |
-| ojek | Kang Asep | Warga desa |
-| ibu_rumah_tangga | Bu Ida | Warga desa |
-| anak | Ucup | Warga desa |
-| nenek | Nenek Sumi | Warga desa |
-| siswi | Neng Shinta | Warga desa |
-| giska | Mba Giska | Warga desa |
-| santri_putih | Kang Fadil | Warga desa |
-| santri_hitam | Kang Hasan | Warga desa |
-| tukang | Mang Ujang | Warga desa |
-| petani | Abah Karta | Warga desa |
-| pak_rt | Pak RT | Warga desa |
-| kurir | Kang Dadan | Warga desa |
-| ibu_rumah_tangga | Bu Eni | Warga desa (pengganti Pak Misran di warung setelah epilog) |
-| anak | Raka | Warga desa (kasir baru di warung) |
-| kantoran | Kang Dedi | Warga desa (istirahat di rumah) |
+| pelajar | <img class="ikon" src="assets/img/game/warga/pelajar.webp" alt=""> Dimas | Warga desa |
+| kantoran | <img class="ikon" src="assets/img/game/warga/kantoran.webp" alt=""> Pak Rudi | Warga desa |
+| ojek | <img class="ikon" src="assets/img/game/warga/ojek.webp" alt=""> Kang Asep | Warga desa |
+| ibu_rumah_tangga | <img class="ikon" src="assets/img/game/warga/ibu-rumah-tangga.webp" alt=""> Bu Ida | Warga desa |
+| anak | <img class="ikon" src="assets/img/game/warga/anak.webp" alt=""> Ucup | Warga desa |
+| nenek | <img class="ikon" src="assets/img/game/warga/nenek.webp" alt=""> Nenek Sumi | Warga desa |
+| siswi | <img class="ikon" src="assets/img/game/warga/siswi.webp" alt=""> Neng Shinta | Warga desa |
+| giska | <img class="ikon" src="assets/img/game/warga/giska.webp" alt=""> Mba Giska | Warga desa |
+| santri_putih | <img class="ikon" src="assets/img/game/warga/santri-putih.webp" alt=""> Kang Fadil | Warga desa |
+| santri_hitam | <img class="ikon" src="assets/img/game/warga/santri-hitam.webp" alt=""> Kang Hasan | Warga desa |
+| tukang | <img class="ikon" src="assets/img/game/warga/tukang.webp" alt=""> Mang Ujang | Warga desa |
+| petani | <img class="ikon" src="assets/img/game/warga/petani.webp" alt=""> Abah Karta | Warga desa |
+| pak_rt | <img class="ikon" src="assets/img/game/warga/pak-rt.webp" alt=""> Pak RT | Warga desa |
+| kurir | <img class="ikon" src="assets/img/game/warga/kurir.webp" alt=""> Kang Dadan | Warga desa |
+| ibu_rumah_tangga | <img class="ikon" src="assets/img/game/warga/ibu-rumah-tangga.webp" alt=""> Bu Eni | Warga desa (pengganti Pak Misran di warung setelah epilog) |
+| anak | <img class="ikon" src="assets/img/game/warga/anak.webp" alt=""> Raka | Warga desa (kasir baru di warung) |
+| kantoran | <img class="ikon" src="assets/img/game/warga/kantoran.webp" alt=""> Kang Dedi | Warga desa (istirahat di rumah) |
+
+**Warga lain yang muncul di jalan:**
+
+<div class="galeri">
+<figure><img src="assets/img/game/warga/haji-doni.webp" alt="Haji Doni" loading="lazy"><figcaption>Haji Doni</figcaption></figure>
+<figure><img src="assets/img/game/warga/preman.webp" alt="Preman" loading="lazy"><figcaption>Preman</figcaption></figure>
+<figure><img src="assets/img/game/warga/kucing.webp" alt="Neo" loading="lazy"><figcaption>Neo (kucing)</figcaption></figure>
+</div>
+
+**Peta desa** (warung, sawah, masjid, pasar, sekolah):
+
+<div class="galeri peta">
+<figure><img src="assets/img/game/peta/peta-desa.webp" alt="Peta desa" loading="lazy"><figcaption>Peta desa</figcaption></figure>
+</div>
 
 ### Pelanggan (Tipe)
 
@@ -3416,43 +3430,43 @@ Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jua
 
 | Nama Barang | Modal | Jual | Keuntungan | Peluang |
 |---|---|---|---|---|
-| Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
-| Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
-| Minyak goreng 1 L → **Minyak Segitiga Emas 1L** | Rp18.750 | Rp20.000 | Rp1.250 | 6 |
-| Galon isi ulang | Rp6.000 | Rp8.000 | Rp2.000 | 4 |
-| LPG 3 kg | Rp18.000 | Rp22.000 | Rp4.000 | 3 |
-| Beras 1 kg | Rp13.000 | Rp15.000 | Rp2.000 | 4 |
-| Telur | Rp2.000 | Rp2.500 | Rp500 | 6 |
-| Ciki | Rp1.500 | Rp2.500 | Rp1.000 | 8 |
-| Permen | Rp200 | Rp500 | Rp300 | 6 |
-| Biskuit | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
-| Air mineral 600 ml | Rp2.500 | Rp4.000 | Rp1.500 | 7 |
-| Teh manis botol → **Granita Teh Tarik** | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
-| Kopi susu botol → **Granita Cappucino** | Rp2.000 | Rp3.000 | Rp1.000 | 4 |
-| Minuman soda kaleng | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
-| Minuman energi | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
-| Kopi sachet | Rp1.000 | Rp1.500 | Rp500 | 6 |
-| Kerupuk → **Molto** (sachet) | Rp350 | Rp500 | Rp150 | 5 |
-| Sayuran (cabai, bawang, tomat) | Rp4.000 | Rp5.000 | Rp1.000 | 5 |
-| Obat warung | Rp2.500 | Rp3.500 | Rp1.000 | 3 |
-| Buku tulis → **Wipol** (pembersih lantai) | Rp4.000 | Rp5.000 | Rp1.000 | 3 |
-| Rengginang Nenek Sumi | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
-| Makanan kucing | Rp6.000 | Rp8.000 | Rp2.000 | 3 |
-| Gula pasir 1/2 kg | Rp8.500 | Rp10.000 | Rp1.500 | 5 |
+| <img class="ikon" src="assets/img/game/barang/mi-goreng.webp" alt=""> Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
+| <img class="ikon" src="assets/img/game/barang/mi-rebus.webp" alt=""> Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
+| <img class="ikon" src="assets/img/game/barang/minyak-goreng.webp" alt=""> Minyak goreng 1 L → **Minyak Segitiga Emas 1L** | Rp18.750 | Rp20.000 | Rp1.250 | 6 |
+| <img class="ikon" src="assets/img/game/barang/galon.webp" alt=""> Galon isi ulang | Rp6.000 | Rp8.000 | Rp2.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/lpg.webp" alt=""> LPG 3 kg | Rp18.000 | Rp22.000 | Rp4.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/beras.webp" alt=""> Beras 1 kg | Rp13.000 | Rp15.000 | Rp2.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/telur.webp" alt=""> Telur | Rp2.000 | Rp2.500 | Rp500 | 6 |
+| <img class="ikon" src="assets/img/game/barang/ciki.webp" alt=""> Ciki | Rp1.500 | Rp2.500 | Rp1.000 | 8 |
+| <img class="ikon" src="assets/img/game/barang/permen.webp" alt=""> Permen | Rp200 | Rp500 | Rp300 | 6 |
+| <img class="ikon" src="assets/img/game/barang/biskuit.webp" alt=""> Biskuit | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
+| <img class="ikon" src="assets/img/game/barang/air-mineral.webp" alt=""> Air mineral 600 ml | Rp2.500 | Rp4.000 | Rp1.500 | 7 |
+| <img class="ikon" src="assets/img/game/barang/teh-botol.webp" alt=""> Teh manis botol → **Granita Teh Tarik** | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
+| <img class="ikon" src="assets/img/game/barang/kopi-susu.webp" alt=""> Kopi susu botol → **Granita Cappucino** | Rp2.000 | Rp3.000 | Rp1.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/soda.webp" alt=""> Minuman soda kaleng | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/minuman-energi.webp" alt=""> Minuman energi | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/sachet.webp" alt=""> Kopi sachet | Rp1.000 | Rp1.500 | Rp500 | 6 |
+| <img class="ikon" src="assets/img/game/barang/molto.webp" alt=""> Kerupuk → **Molto** (sachet) | Rp350 | Rp500 | Rp150 | 5 |
+| <img class="ikon" src="assets/img/game/barang/sayur.webp" alt=""> Sayuran (cabai, bawang, tomat) | Rp4.000 | Rp5.000 | Rp1.000 | 5 |
+| <img class="ikon" src="assets/img/game/barang/obat.webp" alt=""> Obat warung | Rp2.500 | Rp3.500 | Rp1.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/wipol.webp" alt=""> Buku tulis → **Wipol** (pembersih lantai) | Rp4.000 | Rp5.000 | Rp1.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/rengginang.webp" alt=""> Rengginang Nenek Sumi | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/makanan-kucing.webp" alt=""> Makanan kucing | Rp6.000 | Rp8.000 | Rp2.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/gula.webp" alt=""> Gula pasir 1/2 kg | Rp8.500 | Rp10.000 | Rp1.500 | 5 |
 | Teh celup → **Garam Segitiga Emas** 250 g | Rp2.100 | Rp2.500 | Rp400 | 3 |
-| Sabun mandi → **Sunlight** (cuci piring) | Rp1.500 | Rp2.000 | Rp500 | 4 |
-| Deterjen bubuk → **Rinso** (sachet) | Rp800 | Rp1.000 | Rp200 | 5 |
-| Susu kotak | Rp3.500 | Rp5.000 | Rp1.500 | 4 |
-| Es krim | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
-| Kurma 250 g | Rp12.000 | Rp15.000 | Rp3.000 | 3 |
-| Sirup botol | Rp13.000 | Rp16.000 | Rp3.000 | 3 |
-| Roti | Rp3.000 | Rp4.000 | Rp1.000 | 4 |
-| Jamu kunyit asam | Rp3.500 | Rp5.000 | Rp1.500 | 3 |
+| <img class="ikon" src="assets/img/game/barang/sunlight.webp" alt=""> Sabun mandi → **Sunlight** (cuci piring) | Rp1.500 | Rp2.000 | Rp500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/rinso.webp" alt=""> Deterjen bubuk → **Rinso** (sachet) | Rp800 | Rp1.000 | Rp200 | 5 |
+| <img class="ikon" src="assets/img/game/barang/susu-kotak.webp" alt=""> Susu kotak | Rp3.500 | Rp5.000 | Rp1.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/es-krim.webp" alt=""> Es krim | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/kurma.webp" alt=""> Kurma 250 g | Rp12.000 | Rp15.000 | Rp3.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/sirup.webp" alt=""> Sirup botol | Rp13.000 | Rp16.000 | Rp3.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/roti.webp" alt=""> Roti | Rp3.000 | Rp4.000 | Rp1.000 | 4 |
+| <img class="ikon" src="assets/img/game/barang/jamu.webp" alt=""> Jamu kunyit asam | Rp3.500 | Rp5.000 | Rp1.500 | 3 |
 | Top-up Saldo E-Wallet Rp10.000 → **Top-up DANA Rp50.000** | Rp50.000 | Rp52.000 | Rp2.000 | 1 |
 | Paket data 2 GB | Rp12.000 | Rp14.000 | Rp2.000 | 3 |
 | Paket data 5 GB | Rp25.000 | Rp28.000 | Rp3.000 | 2 |
 | Paket data 10 GB | Rp45.000 | Rp49.000 | Rp4.000 | 1 |
-| Token listrik Rp20.000 | Rp20.000 | Rp22.000 | Rp2.000 | 2 |
+| <img class="ikon" src="assets/img/game/barang/token-listrik.webp" alt=""> Token listrik Rp20.000 | Rp20.000 | Rp22.000 | Rp2.000 | 2 |
 
 
 
@@ -3491,19 +3505,19 @@ Ikan hasil mini-game memancing di area sawah. Disimpan di Tas dan dijual di Pasa
 
 | Ikan | Harga jual (Rp) | Zona lemparan | Jendela ketuk (detik) | Keterangan |
 |---|---|---|---|---|
-| Ikan wader | 500 | Dekat | 0,95 | Biasa |
-| Ikan sepat | 700 | Dekat | 0,93 | **Baru v1.4** |
-| Ikan betok | 1200 | Dekat, Tengah | 0,9 | **Baru v1.4** |
-| Ikan mujair | 1500 | Dekat, Tengah | 0,9 | Biasa |
-| Ikan nila | 2000 | Dekat, Tengah, Jauh | 0,85 | Biasa |
-| Ikan lele | **2100** (dulu 3000) | Tengah, Jauh | 0,8 | Biasa |
-| Ikan tawes | 2500 | Tengah, Jauh | 0,84 | **Baru v1.4** |
-| Ikan gabus | **3500** (dulu 5000) | Tengah, Jauh | 0,75 | Langka |
-| Belut sawah | 4000 | Tengah, Jauh | 0,78 | **Baru v1.4** |
-| Ikan baung | **7000** (dulu 10000) | Jauh | 0,7 | Langka |
-| Ikan gurame | 7500 | Jauh | 0,72 | **Baru v1.4** |
-| Ikan dewa | 100000 | Semua | 0,3 | Legendaris |
-| Ikan Mustika Naga | 250000 | Semua | 0,2 | **Baru v1.4**, hanya 18.00-20.00, maks 1/hari |
+| <img class="ikon" src="assets/img/game/ikan/wader.webp" alt=""> Ikan wader | 500 | Dekat | 0,95 | Biasa |
+| <img class="ikon" src="assets/img/game/ikan/sepat.webp" alt=""> Ikan sepat | 700 | Dekat | 0,93 | **Baru v1.4** |
+| <img class="ikon" src="assets/img/game/ikan/betok.webp" alt=""> Ikan betok | 1200 | Dekat, Tengah | 0,9 | **Baru v1.4** |
+| <img class="ikon" src="assets/img/game/ikan/mujair.webp" alt=""> Ikan mujair | 1500 | Dekat, Tengah | 0,9 | Biasa |
+| <img class="ikon" src="assets/img/game/ikan/nila.webp" alt=""> Ikan nila | 2000 | Dekat, Tengah, Jauh | 0,85 | Biasa |
+| <img class="ikon" src="assets/img/game/ikan/lele.webp" alt=""> Ikan lele | **2100** (dulu 3000) | Tengah, Jauh | 0,8 | Biasa |
+| <img class="ikon" src="assets/img/game/ikan/tawes.webp" alt=""> Ikan tawes | 2500 | Tengah, Jauh | 0,84 | **Baru v1.4** |
+| <img class="ikon" src="assets/img/game/ikan/gabus.webp" alt=""> Ikan gabus | **3500** (dulu 5000) | Tengah, Jauh | 0,75 | Langka |
+| <img class="ikon" src="assets/img/game/ikan/belut.webp" alt=""> Belut sawah | 4000 | Tengah, Jauh | 0,78 | **Baru v1.4** |
+| <img class="ikon" src="assets/img/game/ikan/baung.webp" alt=""> Ikan baung | **7000** (dulu 10000) | Jauh | 0,7 | Langka |
+| <img class="ikon" src="assets/img/game/ikan/gurame.webp" alt=""> Ikan gurame | 7500 | Jauh | 0,72 | **Baru v1.4** |
+| <img class="ikon" src="assets/img/game/ikan/dewa.webp" alt=""> Ikan dewa | 100000 | Semua | 0,3 | Legendaris |
+| <img class="ikon" src="assets/img/game/ikan/mustika-naga.webp" alt=""> Ikan Mustika Naga | 250000 | Semua | 0,2 | **Baru v1.4**, hanya 18.00-20.00, maks 1/hari |
 
 Zona mengikuti meter jarak saat melempar: **Dekat** 0,06-0,28, **Tengah** 0,40-0,62, **Jauh** 0,75-0,97. Ikan di luar zona kail tidak akan menyambar. Bobot per zona (makin besar makin sering):
 
@@ -3779,6 +3793,18 @@ Empat kerjaan lain (antar pesanan, packing, sembako, nasi kotak) memakai mini-ga
 | Packing (Mba Giska) | Pilih kardus yang pas: kecil, sedang, atau besar sesuai barangnya. | 14 |
 | Bagi sembako (Pak RT) | Lihat kartu warga, klik namanya di daftar. | 13 |
 | Nasi kotak (Haji Doni) | Baca daftar isi kotak, klik lauk yang diminta. | 15 |
+
+**Tampilan tiap mini-game kerja:**
+
+<div class="galeri lebar">
+<figure><img src="assets/img/game/kerja/panen.webp" alt="Panen padi" loading="lazy"><figcaption>Panen padi</figcaption></figure>
+<figure><img src="assets/img/game/kerja/rengginang.webp" alt="Bikin rengginang" loading="lazy"><figcaption>Bikin rengginang</figcaption></figure>
+<figure><img src="assets/img/game/kerja/angkut.webp" alt="Angkut material" loading="lazy"><figcaption>Angkut material</figcaption></figure>
+<figure><img src="assets/img/game/kerja/masjid.webp" alt="Bersih-bersih masjid" loading="lazy"><figcaption>Bersih masjid</figcaption></figure>
+<figure><img src="assets/img/game/kerja/antar.webp" alt="Antar pesanan" loading="lazy"><figcaption>Antar pesanan</figcaption></figure>
+<figure><img src="assets/img/game/kerja/packing.webp" alt="Packing" loading="lazy"><figcaption>Packing</figcaption></figure>
+<figure><img src="assets/img/game/kerja/sembako.webp" alt="Bagi sembako" loading="lazy"><figcaption>Bagi sembako</figcaption></figure>
+</div>
 
 Kalau bermain sebagai Bu Eni setelah epilog, tiga kerjaan memakai versi lain: angkut jadi "masak sarapan tukang", antar jadi "siapkan pesanan", dan bersih masjid pakai sajadah saf perempuan.
 
@@ -4364,6 +4390,13 @@ Cara main & skor:
 - Trofi: **+3** menang, **+1** seri, **0** kalah. Beruntun hanya naik saat menang.
 - Kekuatan lawan mengikuti level warungmu (±1 level) plus beruntunmu, dengan kecenderungan jago 25%-92%.
 
+<div class="galeri lebar">
+<figure><img src="assets/img/game/adu/adu-laris.webp" alt="Adu Laris" loading="lazy"><figcaption>Mode Adu Laris</figcaption></figure>
+<figure><img src="assets/img/game/adu/pita-menang.webp" alt="Pita menang" loading="lazy"><figcaption>Menang</figcaption></figure>
+<figure><img src="assets/img/game/adu/pita-kalah.webp" alt="Pita kalah" loading="lazy"><figcaption>Kalah</figcaption></figure>
+<figure><img src="assets/img/game/adu/pita-seri.webp" alt="Pita seri" loading="lazy"><figcaption>Seri</figcaption></figure>
+</div>
+
 ### Papan Juara Kerja Sampingan (v1.2)
 
 Tiap kerja sampingan punya **papan juara mingguan** yang tampil saat kamu diajak kerja. Isinya peringkat, **skor**, dan **waktu (detik)**. Kalau belum ada yang main, muncul "Belum ada juara minggu ini. Jadilah yang pertama!".
@@ -4378,6 +4411,8 @@ Tiga piala untuk warung teratas, dihitung **Senin-Minggu**: top 100 = **emas**, 
 <figure><img src="assets/img/game/piala/piala-emas.webp" alt="Piala emas" loading="lazy"><figcaption>Emas (top 100)</figcaption></figure>
 <figure><img src="assets/img/game/piala/piala-perak.webp" alt="Piala perak" loading="lazy"><figcaption>Perak (top 10.000)</figcaption></figure>
 <figure><img src="assets/img/game/piala/piala-perunggu.webp" alt="Piala perunggu" loading="lazy"><figcaption>Perunggu (top 100.000)</figcaption></figure>
+<figure><img src="assets/img/game/piala/medali.webp" alt="Medali" loading="lazy"><figcaption>Medali</figcaption></figure>
+<figure><img src="assets/img/game/piala/mahkota.webp" alt="Mahkota" loading="lazy"><figcaption>Mahkota juara</figcaption></figure>
 </div>
 
 ### Jempol & Lapor Nama

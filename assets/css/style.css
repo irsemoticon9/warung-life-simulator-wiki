@@ -206,6 +206,19 @@
 
 /* Gambar aset game di dalam panduan */
 .guide-content img { max-width: 100%; height: auto; border-radius: 8px; vertical-align: middle; }
+.guide-content img.ikon { width: 26px; height: 26px; object-fit: contain; background: var(--wash); border-radius: 6px; padding: 2px; margin-right: 5px; vertical-align: -8px; }
+.guide-content .galeri.lebar figure { width: 230px; }
+.guide-content .galeri.peta figure { width: 280px; }
+@media (max-width: 700px) {
+  .guide-content img.ikon { width: 20px; height: 20px; margin-right: 3px; vertical-align: -5px; padding: 1px; }
+  .guide-content .galeri.lebar figure { width: calc(50% - 6px); }
+  .guide-content .galeri.peta figure { width: 100%; }
+  .guide-content table, .guide-content table:has(th:nth-child(4)) { white-space: normal; font-size: 10px; }
+  .guide-content th, .guide-content td { padding: 4px 4px; }
+  .guide-content table:has(th:nth-child(5)) th,
+  .guide-content table:has(th:nth-child(5)) td { padding: 4px 2px; }
+  .guide-content img.ikon { width: 18px; height: 18px; vertical-align: -4px; }
+}
 .guide-content .galeri { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
 .guide-content .galeri figure { margin: 0; width: 104px; text-align: center; }
 .guide-content .galeri img { width: 100%; height: auto; border-radius: 8px; background: var(--wash); }
