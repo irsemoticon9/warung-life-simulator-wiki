@@ -400,7 +400,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
   **Agus:** Tapi uang pendaftarannya harus dibayar sebelum daftar ulang, Pak. Butuh Rp150.000. Ibu nggak punya uang segitu.
   **Pak Misran:** Tenang, Gus. Bapak kumpulkan dulu dari warung, nanti Bapak kirim.
   **Agus:** Paling lambat 12 hari lagi ya, Pak. Makasih, Pak.
-  *Modal Pak Misran Rp630.000: Rp500.000 untuk etalase kaca, sisanya Rp130.000 untuk stok. Pangkalan sudah menitipkan 2 tabung gas dan 3 galon di rak, tapi izin penyalur gas dan agen air galon belum keluar, jadi belum boleh dijual. Rak lainnya masih kosong. Klik HP, lalu buka Belanja Online untuk membeli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing) sebelum membuka warung.*
+  *Modal Pak Misran Rp630.000: etalase kaca Rp425.000 dibeli pertama (wajib sebelum belanja stok), sisanya Rp205.000 untuk stok. Pangkalan sudah menitipkan 2 tabung gas dan 3 galon di rak, tapi izin penyalur gas dan agen air galon belum keluar, jadi belum boleh dijual. Rak lainnya masih kosong. Klik HP, lalu buka Belanja Online untuk membeli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing) sebelum membuka warung.*
   *Sewa kios dibayar setiap Minggu malam. Kumpulkan uang dari berjualan, lalu kirim untuk Agus lewat HP, aplikasi Wasap. Kiriman untuk Agus adalah misi utama, jadi dahulukan. Misi utama juga salah satu tugas Level Warung: selesaikan semua tugasnya untuk naik level.*
 
 **Setelah naik level:** *Warung mulai dikenal tetangga. Supplier langganan mau menitipkan barang baru.*
@@ -4505,18 +4505,18 @@ Seminggu sekali (hari dipilih acak), Pak Misran bangun pukul **03.00**, sholat t
 
 ### Tips Pemula
 
-Untuk pemain baru mulai di v1.0, dari hari pertama sampai kebiasaan harian.
+Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan logic v1.4.1).
 
 **Membuka warung (hari 1)**
 
-- Klik HP, buka Belanja Online, lalu beli mie goreng, mie rebus, telur, biskuit, air mineral, sachet, ciki, dan permen (minimal 2 masing-masing) sebelum warung dibuka.
-- Modal Rp630.000 sudah termasuk etalase kaca; Rp130.000 sisanya untuk belanja stok.
+- Modal awal Rp630.000. Beli **etalase kaca (Rp425.000)** dulu lewat tombol Upgrade warung — ini wajib sebelum bisa belanja stok. Sisanya **Rp205.000** untuk belanja stok. *(Catatan: teks peringatan di game masih menulis "sudah termasuk Rp500.000 untuk etalase", tapi potongan aslinya Rp425.000.)*
+- Klik HP, buka Belanja Online, lalu beli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing; yang sudah terbuka wajib minimal 2 stok untuk bisa buka warung) sebelum warung dibuka.
 - 2 tabung gas dan 3 galon sudah dititipkan di rak, tapi belum boleh dijual sebelum izin penyalur gas dan agen air galon keluar.
 
 **Misi utama**
 
 - Kirim uang ke Agus lewat HP (aplikasi Wasap). Ini misi utama sekaligus salah satu tugas level, jadi dahulukan.
-- Bab 1: kumpulkan Rp150.000 dalam 12 hari. Lunas membuka teh botol (barang baru, untung Rp1.500 per botol). Lewat batas bab kena denda 10% dan dialog terlambat.
+- Bab 1: kumpulkan Rp150.000 dalam 12 hari. Lunas membuka **Granita Teh Tarik** (untung Rp1.000 per botol) dan **Garam Segitiga Emas**. Lewat batas bab kena denda 10% dan dialog terlambat.
 
 **Sewa kios**
 
@@ -4527,7 +4527,10 @@ Untuk pemain baru mulai di v1.0, dari hari pertama sampai kebiasaan harian.
 - Cek chat "Sales Grosir" tiap pagi: 1-3 barang kebagian promo 10-20%. Isi stok pas promo, hemat modal.
 - Bandingkan dua kanal belanja (Belanja Online dan kios grosir Haji Maman). Harga keduanya berubah tiap hari, tidak ada yang selalu lebih murah; beli yang lebih murah hari itu.
 - Isi ulang yang laris: mie goreng, mie rebus, air mineral, ciki, biskuit, telur (peluang tinggi, modal murah).
-- Sesuaikan stok dengan jam laris: kopi, susu, jamu di pagi hari (jam 5-9); air mineral dan teh di siang hari (jam 11-16); soda di sore-malam (jam 16-21).
+- Sesuaikan stok dengan jam laris: Granita Cappucino, susu kotak, dan jamu di pagi hari (06.00-09.00; susu kotak juga 12.00-15.00); air mineral dan Granita Teh Tarik di siang hari (11.00-16.00); soda di sore-malam (16.00-21.00).
+- Ambil **kerja sampingan** tiap hari: 1 kerja pagi (07.00-09.00) dan 1 kerja malam (19.00-21.30) bergiliran, 2 kerjaan pertama tiap hari gratis (setelah itu iklan). Energi −10, butuh energi minimal 15. Upahnya Rp35.000 di Level 1-3, Rp40.000 di Level 4-6, Rp50.000 di Level 7+. Kerja brand (Wipol, Rinso, Sunlight, Molto) terbuka sejak Level 1 sesudah cerita pembukanya dan upahnya **+Rp5.000**.
+- Manfaatkan **pukul 05.00-07.00**: energi belum berkurang sebelum pukul 07.00, jadi waktu itu gratis untuk ke Pasar (buka 05.00), keliling kampung, atau kerja pagi. Pasar libur **Selasa & Kamis** — jual ikan/buah hasil mancing dan petik ke Bu Ida di luar hari itu.
+- Stok barang brand v1.4 untuk yang tepat: Molto, Wipol, Sunlight, Rinso, dan Garam disukai ibu rumah tangga, nenek, santri, dan Mba Giska. Pelajar, anak kecil, dan siswi **tidak** menyukai Molto & Wipol sama sekali (nilai 0 — dulu kerupuk/buku tulis memang untuk mereka).
 
 **Hindari dulu**
 
@@ -4539,7 +4542,7 @@ Untuk pemain baru mulai di v1.0, dari hari pertama sampai kebiasaan harian.
 
 - Buka tab jalan-jalan tiap hari. Cerita warga non-acak muncul di lokasi dan jam tertentu; membantu warga menaikkan reputasi dan membuka barang baru.
 - Baca dialog warga sebelum memilih. Membantu dan menolak membuka jalur berbeda, contoh: menolak "Ucup Ingin Sekolah" membuka jalur Susu Sekolah (setelah "Hadiah Lomba HUT Sekolah" selesai).
-- CCTV memangkas pencurian (peluang 8% per hari turun jadi 2%) dan mengurangi palak preman. Untuk tikus, yang membantu adalah hubungan dengan Neo (kucing Bu Ida) di aplikasi HP: minimal "Tetangga akrab". CCTV tidak banyak menolong untuk tikus.
+- CCTV memangkas pencurian (peluang 8% per hari turun jadi 2%) dan mengurangi palak preman. Kalau preman tetap datang memalak, kamu juga bisa melawannya lewat duel 3 ronde (butuh energi minimal 40) — lihat Tips Preman di bawah. Untuk tikus, yang membantu adalah hubungan dengan Neo (kucing Bu Ida) di aplikasi HP: minimal "Tetangga akrab". CCTV tidak banyak menolong untuk tikus.
 
 ---
 
