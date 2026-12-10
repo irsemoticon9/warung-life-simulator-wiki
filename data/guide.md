@@ -213,6 +213,116 @@ Mulai v1.0, warga tidak cuma diam saat disapa di jalan. Setelah sapaan Pak Misra
 
 Balasan ini muncul sebelum obrolan utama, dan tidak muncul kalau obrolannya sendiri sudah diawali salam. Jawaban dipilih acak dari beberapa variasi, jadi tidak selalu sama.
 
+### Obrolan Saat Hujan
+
+Saat hujan turun dan kamu mengobrol dengan warga di jalan, obrolan biasanya diganti obrolan hujan khas tipe warga itu (peluang **60%**; kalau warga itu sedang tidak punya obrolan biasa, selalu muncul). Obrolan cerita sesudah quest dan obrolan hari besar tetap lebih diutamakan dari yang ini. Tiap tipe punya 2 percakapan:
+
+- **Dimas (pelajar):**
+  - **Warga:** Pak Misran! Sepatu saya basah semua, tadi nerobos genangan depan sekolah. / **Pak Misran:** Waduh. Sampai rumah langsung dijemur di dalam, Dim, biar besok kering.
+  - **Warga:** Hujannya awet ya, Pak. Saya lupa bawa jas hujan, terpaksa pinjam payung Ibu. / **Pak Misran:** Untung ada payung. Hati-hati, jalannya licin. *(pagi, siang, sore)*
+- **Pak Rudi (kantoran):**
+  - **Warga:** Hujan begini jalan raya pasti macet, Pak. Bisa telat lagi saya. / **Pak Misran:** Sabar, Pak Rudi. Yang penting selamat sampai tujuan.
+  - **Warga:** Celana saya kecipratan mobil tadi, Pak. Untung bawa celana ganti di tas. / **Pak Misran:** Hahaha, sudah siaga, Pak Rudi.
+- **Kang Asep (ojek):**
+  - **Warga:** Hujan begini orderan malah ramai, Pak. Orang malas keluar, semua pesan antar. / **Pak Misran:** Alhamdulillah, Kang. Tapi pelan-pelan bawa motornya, jalan licin.
+  - **Warga:** Jas hujan saya sobek, Pak. Ini basah setengah badan, hehe. / **Pak Misran:** Waduh, Kang Asep. Nanti mampir warung, minum kopi dulu biar hangat.
+- **Bu Ida (ibu_rumah_tangga):**
+  - **Warga:** Hujan begini pasar sepi, Pak. Pembeli malas keluar, buah saya banyak yang nggak laku. / **Pak Misran:** Sabar, Bu Ida. Besok cerah, pasar ramai lagi.
+  - **Warga:** Hujan-hujan begini enaknya masak mi rebus pakai telur, Pak. Anak-anak pasti senang. / **Pak Misran:** Betul, Bu. Mi sama telur ada di warung.
+- **Ucup (anak):**
+  - **Warga:** Pak Misran! Ucup tadi main hujan-hujanan, seru banget! / **Pak Misran:** Hahaha. Cepat pulang, Cup, ganti baju. Nanti masuk angin dimarahi Nenek.
+  - **Warga:** Pak, Ucup bikin perahu kertas, terus dihanyutkan di selokan. Jalannya cepat sekali! / **Pak Misran:** Wah, pintar. Tapi jangan dekat-dekat selokan, airnya deras.
+- **Nenek Sumi (nenek):**
+  - **Warga:** Hujannya deras, Nak. Lutut Nenek jadi ngilu kalau dingin begini. / **Pak Misran:** Pelan-pelan jalannya, Nek. Pulang nanti minum teh hangat.
+  - **Warga:** Untung rengginang Nenek sudah diangkat sebelum hujan. Kalau tidak, gagal semua. / **Pak Misran:** Alhamdulillah, Nek. Masih rezeki.
+- **Neng Shinta (siswi):**
+  - **Warga:** Pak, payung saya hampir terbang kena angin. Untung saya pegang kuat-kuat. / **Pak Misran:** Hati-hati, Neng Shinta. Jalan di pinggir saja.
+  - **Warga:** Lesnya diliburkan, Pak, gurunya kejebak hujan. Jadi saya pulang lagi deh. / **Pak Misran:** Ya sudah, belajar di rumah saja, Neng. *(pagi, siang, sore)*
+- **Mba Giska (giska):**
+  - **Warga:** Hujan di kampung ternyata adem banget ya, Pak. Di kota hujan malah bikin banjir. / **Pak Misran:** Iya, Mba Giska. Di sini airnya langsung ke sawah.
+  - **Warga:** Si Neo dari tadi tidur terus di dalam, Pak. Nggak mau keluar kalau hujan. / **Pak Misran:** Hehe, kucing memang paling tidak suka basah, Mba.
+- **Kang Fadil (santri_putih):**
+  - **Warga:** Assalamualaikum, Pak. Hujan itu waktu yang mustajab untuk berdoa, kata Kiai. / **Pak Misran:** Waalaikumsalam. Betul, Kang Fadil. Semoga doa kita dikabulkan.
+  - **Warga:** Teras pesantren banjir sedikit, Pak. Habis ini kami mau bersihkan. / **Pak Misran:** Semangat, Kang. Kalau butuh bantuan, kabari saya.
+- **Kang Hasan (santri_hitam):**
+  - **Warga:** Pak, atap asrama bocor lagi. Ember sudah penuh semua, hehe. / **Pak Misran:** Waduh, Kang Hasan. Nanti coba minta tolong Mang Ujang betulkan.
+  - **Warga:** Allahumma shayyiban nafi'an. Semoga hujannya membawa berkah, Pak. / **Pak Misran:** Aamiin, Kang. Sawah warga juga jadi subur.
+- **Mang Ujang (tukang):**
+  - **Warga:** Hujan begini kerjaan berhenti dulu, Pak. Semennya nggak bisa kering. / **Pak Misran:** Istirahat dulu, Mang Ujang. Sekalian ngopi.
+  - **Warga:** Untung atap rumah Pak Haji sudah terpasang kemarin. Kalau belum, bisa basah semua. / **Pak Misran:** Alhamdulillah, pas sekali waktunya.
+- **Abah Karta (petani):**
+  - **Warga:** Alhamdulillah hujan, Pak Misran. Sawah nggak perlu disedot air dari sungai. / **Pak Misran:** Alhamdulillah, Abah. Rezeki buat petani.
+  - **Warga:** Asal jangan kebanyakan, Pak. Kalau sawah kebanjiran, padinya bisa rebah. / **Pak Misran:** Semoga hujannya pas, Abah.
+- **Pak RT (pak_rt):**
+  - **Warga:** Pak Misran, kalau lihat selokan mampet atau air meluap, kabari saya, ya. / **Pak Misran:** Siap, Pak RT. Nanti saya kabari di grup.
+  - **Warga:** Hujan-hujan begini saya tetap keliling, Pak. Takut ada pohon tumbang. / **Pak Misran:** Hati-hati, Pak RT. Jangan lupa jas hujan.
+
+### Obrolan Hari Besar
+
+Pada tiga tanggal ini, obrolan warga diganti obrolan hari besar (peluang **85%** menggantikan obrolan biasa; Mba Giska tidak ikut): **17 Agustus**, **malam tahun baru (31 Desember)**, dan **tahun baru (1 Januari)**. Dialognya dibagi dua: **umum** (berlaku untuk semua tipe) dan **khusus** per tipe. Karena permainan mulai 6 Januari 2025, hari besar pertama dalam simpanan baru muncul di hari ke-224 (17an), ke-360 (malam tahun baru), dan ke-361 (tahun baru), lalu berulang tiap tahun.
+
+**17 Agustus (17an) — umum:**
+
+- **Warga:** Merdeka, Pak Misran! Wah, bandananya keren, Pak. / **Pak Misran:** Merdeka! Setahun sekali, harus semangat.
+- **Warga:** Nanti sore ikut lomba panjat pinang di lapangan, Pak? / **Pak Misran:** Waduh, pinggang saya sudah nggak kuat. Saya jadi penonton saja. *(pagi, siang)*
+- **Warga:** Tadi pagi upacara di balai desa, Pak. Merinding pas lagu Indonesia Raya. / **Pak Misran:** Iya, setiap tahun tetap terasa ya.
+- **Warga:** Bendera di depan warung sudah dipasang, Pak? Pak RT keliling ngecek tuh. / **Pak Misran:** Sudah dong, dari kemarin sore.
+- **Warga:** Pak, kerupuk masih ada? Buat lomba makan kerupuk nanti. / **Pak Misran:** Bapak sudah tidak jual kerupuk, Nak. Coba ke warung Bu Ida. Semoga menang!
+- **Warga:** Lomba balap karung tadi seru, Pak. Ada yang jatuh tiga kali tapi tetap lanjut. / **Pak Misran:** Hahaha, itu namanya semangat pejuang.
+- **Warga:** Hari ini jalanan ramai, Pak. Semua orang pakai baju merah putih. / **Pak Misran:** Kampung jadi meriah. Saya senang lihatnya.
+- **Warga:** Hadiah lomba tahun ini katanya kipas angin, Pak! / **Pak Misran:** Wah, boleh juga. Lumayan buat musim panas.
+- **Warga:** Pak Misran dulu waktu muda pernah menang lomba apa? / **Pak Misran:** Lomba makan kerupuk. Juara satu, tiga tahun berturut-turut!
+- **Warga:** Malam ini ada tirakatan di pos ronda, Pak. Datang ya. / **Pak Misran:** Insyaallah, saya mampir sesudah tutup warung. *(pagi, siang, sore)*
+
+**17 Agustus (17an) — khusus tipe:**
+
+- **Ucup (anak):**
+  - **Warga:** Pak Misran! Aku menang lomba kelereng pakai sendok! / **Pak Misran:** Hebat! Sini, Bapak kasih permen satu buat juara.
+  - **Warga:** Pak, aku mau ikut lomba makan kerupuk. Doain ya! / **Pak Misran:** Bapak doakan. Jangan pakai tangan, ya!
+- **Dimas (pelajar):**
+  - **Warga:** Pagi tadi saya jadi pengibar bendera di sekolah, Pak. Deg-degan banget. / **Pak Misran:** Wah, bangga Bapak dengarnya. Lancar kan?
+- **Neng Shinta (siswi):**
+  - **Warga:** Saya ikut paduan suara upacara tadi, Pak. Suara sampai serak. / **Pak Misran:** Pantas tadi terdengar merdu sampai sini.
+- **Bu Ida (ibu_rumah_tangga):**
+  - **Warga:** Ibu-ibu sini mau lomba masak nasi tumpeng, Pak. Doakan ya. / **Pak Misran:** Pasti menang. Masakan ibu-ibu kampung sini juara semua.
+- **Pak RT (pak_rt):**
+  - **Warga:** Pak Misran, nanti sore lomba di lapangan. Warung boleh nyumbang hadiah sedikit? / **Pak Misran:** Boleh, Pak RT. Nanti saya siapkan minuman dingin buat pemenang. *(pagi, siang)*
+- **Nenek Sumi (nenek):**
+  - **Warga:** Dulu waktu kecil, Nenek ikut lomba gigit koin di semangka, Nak. / **Pak Misran:** Wah, lomba zaman dulu lebih seru ya, Nek.
+- **Mang Ujang (tukang):**
+  - **Warga:** Saya jadi juri panjat pinang, Pak. Pinangnya saya lumuri oli banyak-banyak. / **Pak Misran:** Hahaha, pantas tidak ada yang sampai atas!
+
+**31 Desember (malam tahun baru) — umum:**
+
+- **Warga:** Nanti malam begadang nunggu jam dua belas, Pak? / **Pak Misran:** Kalau kuat. Warung buka sampai malam, siapa tahu ramai. *(pagi, siang, sore)*
+- **Warga:** Pak, ada jual terompet? Anak saya minta dari kemarin. / **Pak Misran:** Waduh, belum ada. Tahun depan saya coba stok.
+- **Warga:** Malam ini katanya ada bakar jagung di pos ronda, Pak. / **Pak Misran:** Wah, enak itu. Nanti saya bawa kopi dari warung. *(pagi, siang, sore)*
+- **Warga:** Nggak terasa ya, Pak, setahun lewat cepat sekali. / **Pak Misran:** Iya. Semoga tahun depan lebih baik buat kita semua.
+- **Warga:** Kembang api di alun-alun katanya besar tahun ini, Pak. / **Pak Misran:** Dari sini juga kelihatan kalau naiknya tinggi.
+
+**31 Desember (malam tahun baru) — khusus tipe:**
+
+- **Ucup (anak):**
+  - **Warga:** Pak, aku mau lihat kembang api! Boleh begadang kan malam ini? / **Pak Misran:** Tanya Ibu dulu, ya. Kalau boleh, Bapak juga ikut nonton.
+- **Pak RT (pak_rt):**
+  - **Warga:** Pak Misran, malam ini ronda ditambah orang ya. Biasanya ramai sampai pagi. / **Pak Misran:** Siap, Pak RT. Saya bantu siapkan kopi buat yang jaga.
+
+**1 Januari (tahun baru) — umum:**
+
+- **Warga:** Selamat tahun baru, Pak Misran! / **Pak Misran:** Selamat tahun baru juga! Semoga rezekinya lancar.
+- **Warga:** Semalam kembang apinya bagus sekali, Pak. Lihat nggak? / **Pak Misran:** Lihat sebentar dari depan warung. Ramai sekali. *(pagi, siang, sore)*
+- **Warga:** Resolusi tahun ini apa, Pak? / **Pak Misran:** Warung makin laris, badan tetap sehat. Itu saja cukup.
+- **Warga:** Ngantuk banget, Pak. Semalam begadang sampai jam dua. / **Pak Misran:** Hahaha, sama. Kopi dulu, biar melek. *(pagi, siang)*
+- **Warga:** Tahun baru, semangat baru ya, Pak. / **Pak Misran:** Betul. Mulai lagi dengan niat yang baik.
+
+**1 Januari (tahun baru) — khusus tipe:**
+
+- **Ucup (anak):**
+  - **Warga:** Pak, semalam aku tiup terompet sampai pipiku sakit! / **Pak Misran:** Hahaha, pantas suaranya kedengaran sampai sini. *(pagi, siang, sore)*
+- **Nenek Sumi (nenek):**
+  - **Warga:** Tahun baru lagi. Semoga Nenek masih sehat lihat tahun depan, Nak. / **Pak Misran:** Aamiin, Nek. Sehat terus, ya.
+
+
 ## 2. Quest Level
 
 Progres dihitung sejak level itu dimulai (boleh lewat beberapa hari). Semua syarat lunas → hadiah + naik level.
@@ -655,6 +765,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.2 Beras Abah Karta
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 1
+
 #### Tahap 1 - Sawah · Abah Karta (pukul 07.00-17.00)
 
   **Abah Karta:** Aduh, Pak Misran... pusing saya. Panen tahun ini bagus, berasnya banyak.
@@ -756,6 +867,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.3 Persiapan Pengajian
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 2
+
 #### Tahap 1 - Masjid · Haji Doni (pukul 07.00-17.00)
 
   **Haji Doni:** Assalamualaikum, Pak Misran. Kebetulan sekali Bapak lewat.
@@ -821,6 +933,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.4 Surat untuk Emak
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 2
+
 #### Tahap 1 - Pesantren · Kang Hasan (pukul 15.00-21.00)
 
   *Kang Hasan berdiri sendirian di halaman pesantren, menggenggam selembar surat yang sudah lusuh.*
@@ -889,6 +1002,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.5 Layangan Dimas
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 3 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Sawah · Dimas (pukul 14.00-18.00)
 
   *Dimas berdiri di pematang sawah sambil menatap ke atas pohon kelapa. Benang layangan menjuntai dari pelepahnya.*
@@ -953,6 +1067,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.6 Si Neo Hilang
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 4
+
 #### Tahap 1 - Rumah Warga · Mba Giska (pukul 08.00-18.00)
 
   **Mba Giska:** Pak Misran, ya? Maaf ganggu, Pak... lihat kucing putih krem nggak? Bulunya lebat, namanya Neo.
@@ -1060,6 +1175,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.7 Hadiah Lomba HUT Sekolah
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 3 · HARI SEKOLAH (bukan Minggu) · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - SD · Neng Shinta (pukul 13.00-17.00)
 
   **Neng Shinta:** Pak Misran! Kebetulan banget. Saya Shinta, yang suka beli pulsa di warung Bapak.
@@ -1127,6 +1243,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.8 Kasbon Bu Ida
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 6 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Pasar · Bu Ida (pukul 08.00-19.00, selama pasar buka)
 
   *Bu Ida duduk di lapaknya. Keranjang buahnya masih setengah penuh.*
@@ -1196,6 +1313,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.9 Surat dari Cucu
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 5 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Rumah Warga · Nenek Sumi (pukul 09.00-17.00)
 
   *Nenek Sumi berdiri di depan rumahnya, memegang amplop putih dekat sekali ke wajahnya.*
@@ -1284,6 +1402,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.10 Program Bantuan Warung
 
 - **Syarat muncul:** Level ≥ 6 · Hari ≥ 10 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Warung · Mas Fariz (pukul 10.00-16.00)
 
   *Seorang pemuda berkaus hitam dan bercelana pendek menghampiri Pak Misran di depan warung. Senyumnya ramah, ponselnya tidak lepas dari tangan.*
@@ -1375,6 +1494,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.11 Snack Rapat Pak Rudi
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 4 · bukan Ramadan
+
 #### Tahap 1 - Warung · Pak Rudi (pukul 07.00-10.00)
 
   **Pak Rudi:** Pak Misran! Untung ketemu. Saya lagi pusing, Pak.
@@ -1454,6 +1574,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.12 Motor Kang Asep Mogok
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 5
+
 #### Tahap 1 - SD · Kang Asep (pukul 15.00-20.00)
 
   **Kang Asep:** Aduh, aduh... Motor saya mogok lagi, sekarang saya tinggal di bengkel. Rantainya putus, kampas remnya juga habis.
@@ -1521,6 +1642,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.13 Istri Kang Dadan Melahirkan
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 7
+
 #### Tahap 1 - Warung · Kang Dadan (pukul 17.00-21.00)
 
   **Kang Dadan:** Pak Misran... maaf ganggu. Boleh bicara sebentar?
@@ -1585,6 +1707,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.14 Perkakas Mang Ujang
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 8
+
 #### Tahap 1 - Masjid · Mang Ujang (pukul 07.00-12.00)
 
   **Mang Ujang:** Astagfirullah... Semua perkakas saya hilang, Pak Misran. Gergaji, bor, palu, semua diambil maling semalam.
@@ -1654,6 +1777,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.15 Kitab Kang Fadil
 
 - **Syarat muncul:** Level ≥ 2 · Hari ≥ 6
+
 #### Tahap 1 - Pesantren · Kang Fadil (pukul 07.00-12.00)
 
   **Kang Fadil:** Assalamualaikum, Pak Misran...
@@ -1720,6 +1844,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.16 Lampu Kedip Zebra Cross
 
 - **Syarat muncul:** Level ≥ 6 · Hari ≥ 9
+
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 16.00-21.00)
 
   **Pak RT:** Pak Misran, pas sekali. Saya lagi keliling minta sumbangan warga.
@@ -1785,6 +1910,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.17 Izin Agen Air Galon
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 1
+
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-21.00)
 
   **Pak RT:** Pak Misran! Kebetulan. Tadi orang depot air isi ulang mampir ke pos ronda, nanyain warung Bapak.
@@ -1823,6 +1949,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.18 Pangkalan Gas Resmi
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 1
+
 #### Tahap 1 - SD · Kang Asep (pukul 15.00-20.00)
 
   **Kang Asep:** Pak Misran! Saya baru dari agen LPG di kecamatan, saudara saya kerja di sana.
@@ -1863,6 +1990,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.19 Pesanan Arisan Ibu-Ibu
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Pasar · Bu Ida (pukul 08.00-19.00, selama pasar buka)
 
   **Bu Ida:** Eh, Pak Misran, mampir ke pasar juga? Ibu-ibu arisan mau masak besar buat syukuran kampung sebentar lagi.
@@ -2017,6 +2145,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.22 Hama Wereng di Sawah
 
 - **Syarat muncul:** Level ≥ 3 · Hari ≥ 1
+
 #### Tahap 1 - Sawah · Abah Karta (pukul 07.00-17.00)
 
   **Abah Karta:** Aduh, Pak Misran... Lihat ini, padinya kena wereng. Batangnya mulai kuning.
@@ -2075,6 +2204,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.23 Laundry Mba Giska
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 1 · **JANJI** (hanya hari libur warung) *(v1.4: dulu Level ≥ 6)*
+
 #### Tahap 1 - Rumah Warga · Mba Giska (pukul 09.00-18.00)
 
   **Mba Giska:** Pak Misran! Saya mau buka usaha laundry kiloan di rumah. Banyak santri sama pekerja yang butuh.
@@ -2122,6 +2252,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.24 Loket Token Listrik
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1
+
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 16.00-21.00)
 
   **Pak RT:** Pak Misran, semalam rumah Nenek Sumi gelap. Token listriknya habis, konter terdekat sudah tutup.
@@ -2163,6 +2294,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.25 Dimas Masuk SMK
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Sawah · Dimas (pukul 14.00-18.00)
 
   **Dimas:** Pak Misran... Dimas keterima di SMK jurusan mesin.
@@ -2225,6 +2357,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.26 Freezer Es Krim
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Warung · Kang Dadan (pukul 10.00-17.00)
 
   **Kang Dadan:** Pak Misran, kantor saya sekarang juga distributor es krim. Mereka cari warung buat titip freezer.
@@ -2265,6 +2398,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.27 Umrah untuk Ibunda
 
 - **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
+
 #### Tahap 1 - Masjid · Haji Doni (pukul 07.00-17.00)
 
   **Haji Doni:** Pak Misran, ibu saya sudah sepuh. Dari dulu beliau ingin sekali umrah sebelum ajal.
@@ -2318,6 +2452,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.28 Agus Pulang
 
 - **Syarat muncul:** Hari ≥ 85 · Hari ≤ 85
+
 #### Tahap 1 - Warung · Agus (pukul 07.00-22.00)
 
   *Hari Raya Idulfitri. Takbir masih terdengar dari masjid. Seorang pemuda dengan ransel besar berjalan pelan ke depan warung.*
@@ -2360,6 +2495,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.29 Takjil Masjid
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 56 · Hari ≤ 84 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Masjid · Haji Doni (pukul 09.00-17.00)
 
   **Haji Doni:** Assalamualaikum, Pak Misran. Setiap sore selama Ramadan, masjid menyiapkan takjil gratis untuk jamaah dan musafir yang lewat.
@@ -2419,6 +2555,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.30 Abah Karta Tersesat
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1
+
 #### Tahap 1 - Masjid · Abah Karta (pukul 16.00-21.00)
 
   *Abah Karta berdiri sendirian di depan masjid. Sarungnya terbalik, matanya terus menatap pintu masjid.*
@@ -2514,6 +2651,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.31 Rahasia Pak Rudi
 
 - **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · bukan Ramadan · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Masjid · Pak Rudi (pukul 10.00-15.00)
 
   *Pak Rudi berdiri di depan masjid dengan kemeja kantor dan tas kerjanya. Matanya kosong.*
@@ -2599,6 +2737,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.32 Wali Wisuda Kang Fadil
 
 - **Syarat muncul:** Level ≥ 8 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+
 #### Tahap 1 - Pesantren · Kang Fadil (pukul 08.00-17.00)
 
   **Kang Fadil:** Pak Misran! Alhamdulillah, saya sudah khatam hafalan 30 juz.
@@ -2682,6 +2821,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.33 Rahasia Kang Dadan
 
 - **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
+
 #### Tahap 1 - Warung · Kang Dadan (pukul 16.00-21.00)
 
   *Kang Dadan berdiri di depan warung, menatap layar HP lama sekali.*
@@ -2765,6 +2905,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 ### 4.34 Kampung Kita
 
 - **Syarat muncul:** Level ≥ 10 · Hari ≥ 1
+
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-20.00)
 
   *Pak RT memegang selembar surat berkop kecamatan. Wajahnya pucat.*
@@ -2871,6 +3012,7 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 ### 4.35 Dompet Kang Asep
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1
+
 #### Tahap 1 - Rumah Warga · Nenek Sumi (pukul 08.00-16.00)
 
   **Nenek Sumi:** Misran, sini sebentar. Tadi Nenek menemukan ini di jalan dekat pos ronda.
@@ -2976,6 +3118,7 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 ### 4.36 Ucup dan Sebatang Cokelat
 
 - **Syarat muncul:** Level ≥ 7 · Hari ≥ 1
+
 #### Tahap 1 - Warung · Ucup (pukul 16.00-19.00)
 
   *Dari balik etalase, Pak Misran melihat Ucup memasukkan sebatang cokelat ke saku celananya.*
@@ -3058,6 +3201,7 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 ### 4.37 Agus Ingin Pulang
 
 - **Syarat muncul:** Level ≥ 8 · Hari ≥ 1
+
 #### Tahap 1 - Warung · Agus (pukul 06.00-09.00)
 
   *Pagi-pagi sekali, seorang pemuda berdiri di depan warung dengan ransel besar. Agus pulang naik bus malam tanpa kabar.*
@@ -3124,6 +3268,7 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 ### 4.38 Minimarket di Ujung Jalan
 
 - **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
+
 #### Tahap 1 - Rumah Warga · Pak RT (pukul 08.00-17.00)
 
   **Pak RT:** Pak Misran, ada kabar penting. Perusahaan minimarket mau sewa lahan kosong di ujung jalan.
@@ -3195,6 +3340,7 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 ### 4.39 Siapa Pegang Kas Kampung?
 
 - **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · **setelah cerita "Dompet Kang Asep" selesai**, apa pun pilihanmu di sana
+
 #### Tahap 1 - Masjid · Pak RT (pukul 16.00-21.00)
 
   **Pak RT:** Pak Misran, warga sudah mengumpulkan Rp5 juta untuk memperbaiki pos ronda dan lampu jalan.
@@ -3276,14 +3422,276 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 
 Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua syarat: **Level ≥ 1**, bisa muncul mulai hari 1 (kecuali Molto mulai hari 2). Hasil "tolong" memberi **+3 reputasi** dan membuat beberapa tipe pelanggan lebih sering datang. Hasil apa pun (tolong/tolak) tetap membuka kerja sampingannya.
 
-| Cerita | Tokoh & lokasi | Jam | Hasil |
-|---|---|---|---|
-| Lantai Masjid Kang Hasan (`wipol_kang_hasan`) | Kang Hasan, masjid | 07.00-17.00 | Reputasi +3, santri hitam 1,3x & santri putih 1,2x. Buka kerja **Pel masjid pakai Wipol** (pagi). |
-| Baju Bola Ucup (`rinso_ucup`) | Ucup & Nenek Sumi, rumah | 15.00-18.00 | Reputasi +3, anak 1,3x & nenek 1,3x. Buka kerja **Kucek baju pakai Rinso** (pagi). |
-| Piring Pengajian Haji Doni (`sunlight_haji_doni`) | Haji Doni, masjid | 16.00-21.00 | Reputasi +3, Haji Doni 1,3x & ibu rumah tangga 1,2x. Buka kerja **Cuci piring pakai Sunlight** (pagi). |
-| Laundry Wangi Mba Giska (`molto_giska`) | Mba Giska, rumah | 09.00-18.00, hari ≥ 2 | Reputasi +3, Giska 1,3x, santri putih 1,1x, kantoran 1,1x. Buka kerja **Bantu laundry pakai Molto** (pagi). |
+#### Lantai Masjid Kang Hasan (`wipol_kang_hasan`)
 
-Catatan: `laundry_giska` (cerita lama "Laundry Mba Giska") sekarang terbuka **Level 1** (dulu Level 6) dan dialognya memakai Rinso & Sunlight, bukan "sabun & deterjen".
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 1
+
+#### Tahap 1 - Masjid · Kang Hasan (07.00-17.00)
+
+  *Kang Hasan mengepel serambi masjid dengan seember air biasa. Lantainya masih lengket, lalat beterbangan di mana-mana.*
+  **Pak Misran:** Assalamualaikum, Kang Hasan. Pagi-pagi sudah ngepel?
+  **Kang Hasan:** Waalaikumsalam, Pak Misran. Besok ada pengajian akbar, Kiai minta masjid kinclong. Tapi dipel air saja nggak bersih-bersih, Pak.
+  **Kang Hasan:** Kang Fadil lagi setoran hafalan, jadi saya sendirian. Lalatnya juga bandel, diusir balik lagi.
+  **Pak Misran:** Pakai pembersih lantai, Kang. Di warung ada Wipol, wangi cemara. Lantai bersih, lalat juga malas mampir.
+  **Kang Hasan:** Wah, kas DKM lagi tipis, Pak. Uang saya juga pas-pasan...
+
+**Pertanyaan:**
+
+  **Pak Misran:** (Bawakan Wipol dari warung dan bantu Kang Hasan ngepel?)
+**Pilihan jawaban:**
+
+1. **"Bawakan Wipol & bantu ngepel (Rp10.000)"**
+
+  **Pak Misran:** Tunggu sebentar, Kang. Bapak ambilkan Wipol di warung, nanti kita pel bareng.
+  *Pak Misran kembali membawa Wipol. Satu sachet dituang ke ember, lalu mereka mengepel serambi sampai ujung.*
+  **Kang Hasan:** Masyaallah, Pak, kinclong! Wangi cemaranya enak, lalatnya pada kabur.
+  **Kang Hasan:** Pak, kalau Bapak ada waktu pagi-pagi, bantu saya ngepel lagi, ya. Nanti saya mintakan upah dari kas DKM.
+  **Pak Misran:** Insyaallah, Kang. Panggil saja Bapak.
+
+2. **"Maaf, belum sempat"**
+
+  **Pak Misran:** Maaf, Kang, Bapak harus jaga warung. Bapak doakan lancar ngepelnya.
+  **Kang Hasan:** Iya, Pak. Kalau nanti Bapak ada waktu pagi-pagi, bantu saya ngepel, ya. Ada upah dari kas DKM.
+
+3. **"Nanti saja"**
+
+  **Pak Misran:** Kang, Bapak ke warung dulu sebentar, ya.
+  **Kang Hasan:** Iya, Pak. Saya ngepel di sini sampai sore.
+
+**HASIL - BANTU:**
+
+- Biaya membantu: Rp10.000
+- Reputasi: +3
+- Pelanggan: Kang Hasan 1,3x lebih sering, Kang Fadil 1,2x lebih sering
+
+  **Pop-up "Masjid Kinclong"**
+
+  Serambi masjid bersih dan wangi cemara. Kang Hasan mengajak Pak Misran ngepel masjid bareng pagi-pagi.
+
+  - Kerja sampingan baru: Pel masjid pakai Wipol bareng Kang Hasan (pagi)
+  - Santri lebih sering belanja di warung
+  - +3 ulasan bintang 5 dari warga
+
+**HASIL - TOLAK:**
+
+  **Pop-up "Cerita Selesai"**
+
+  Kang Hasan mengepel masjid sendirian, tapi tetap mengajak Pak Misran membantu kapan-kapan.
+
+  - Kerja sampingan baru: Pel masjid pakai Wipol bareng Kang Hasan (pagi)
+
+**Sapaan warga setelah cerita selesai:**
+
+*Cabang bantu:*
+
+- **Warga:** Pak, jamaah pada nanya lantai masjid pakai apa. Wangi banget, katanya. / **Pak Misran:** Wipol, Kang. Ada di warung.
+
+---
+
+#### Baju Bola Ucup (`rinso_ucup`)
+
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 1 · **setelah** quest "Ucup Ingin Sekolah" selesai (hasil apa pun)
+
+#### Tahap 1 - Rumah Warga · Ucup & Nenek Sumi (15.00-18.00)
+
+  *Ucup pulang dari lapangan. Kaos merahnya belepotan lumpur dan noda rumput, Nenek Sumi geleng-geleng kepala.*
+  **Ucup:** Pak Misran! Tadi Ucup cetak dua gol! Tapi... jatuh di lumpur, hehe.
+  **Nenek Sumi:** Aduh, Cup. Itu kaos satu-satunya buat turnamen hari Minggu. Sudah Nenek kucek pakai sabun batangan, nodanya nggak mau hilang.
+  **Ucup:** Kalau kaosnya kotor, nanti Ucup malu, Pak. Kaos teman-teman bagus semua...
+  **Pak Misran:** Pakai Rinso, Nek. Noda lumpur dan rumput bisa hilang, wangi lagi.
+  **Nenek Sumi:** Rinso? Nenek belum pernah coba, Nak. Uang Nenek juga lagi pas buat beli tepung rengginang...
+
+**Pertanyaan:**
+
+  **Pak Misran:** (Bawakan Rinso dari warung dan bantu kucek kaos Ucup?)
+**Pilihan jawaban:**
+
+1. **"Bawakan Rinso & bantu kucek (Rp2.000)"**
+
+  **Pak Misran:** Tunggu sebentar, Nek. Bapak ambilkan Rinso di warung, kita kucek bareng.
+  *Pak Misran kembali membawa Rinso. Kaos merah Ucup direndam di baskom berbusa, lalu dikucek pelan-pelan.*
+  **Ucup:** Wah, merahnya terang lagi, Pak! Wangi juga!
+  **Nenek Sumi:** Masyaallah, bersih betul. Nak Misran, kalau sempat pagi-pagi, bantu Nenek nyuci, ya. Cucian Ucup tiap hari begini. Nanti Nenek kasih upah.
+  **Pak Misran:** Insyaallah, Nek. Hari Minggu Bapak nonton Ucup main, ya, Cup.
+  **Ucup:** Siap, Pak! Ucup cetak gol buat Bapak!
+
+2. **"Maaf, belum sempat"**
+
+  **Pak Misran:** Maaf, Nek, Bapak harus jaga warung. Coba direndam dulu semalaman.
+  **Nenek Sumi:** Iya, Nak. Kalau nanti sempat pagi-pagi, bantu Nenek nyuci, ya. Ada upahnya.
+
+3. **"Nanti saja"**
+
+  **Pak Misran:** Nek, Bapak ke warung dulu sebentar, ya.
+  **Nenek Sumi:** Iya, Nak. Nenek di sini sampai sore.
+
+**HASIL - BANTU:**
+
+- Biaya membantu: Rp2.000
+- Reputasi: +3
+- Pelanggan: Ucup 1,3x lebih sering, Nenek Sumi 1,3x lebih sering
+
+  **Pop-up "Kaos Juara Ucup"**
+
+  Kaos merah Ucup bersih dan wangi lagi. Nenek Sumi mengajak Pak Misran membantu mencuci pagi-pagi.
+
+  - Kerja sampingan baru: Kucek baju bareng Nenek Sumi (pagi)
+  - Ucup & Nenek Sumi lebih sering belanja
+  - +3 ulasan bintang 5 dari warga
+
+**HASIL - TOLAK:**
+
+  **Pop-up "Cerita Selesai"**
+
+  Nenek Sumi merendam kaos Ucup semalaman. Nodanya masih sedikit membekas.
+
+  - Kerja sampingan baru: Kucek baju bareng Nenek Sumi (pagi)
+
+**Sapaan warga setelah cerita selesai:**
+
+*Cabang bantu:*
+
+- **Pak Misran:** Cup, kaosmu bersih dan wangi sekali. Pakai apa? / **Warga:** Pakai Rinso, Pak! Kata Nenek, wanginya awet seharian walau Ucup main bola.
+- **Warga:** Pak! Hari Minggu Ucup cetak gol, kaos Ucup paling bersih di lapangan! / **Pak Misran:** Masyaallah, Cup. Bapak bangga.
+- **Pak Misran:** Nek, jemuran Nenek wangi sampai ke jalan. Pakai apa? / **Warga:** Rinso, Nak Misran. Bersih, wanginya juga tahan lama.
+
+---
+
+#### Piring Pengajian Haji Doni (`sunlight_haji_doni`)
+
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 1
+
+#### Tahap 1 - Masjid · Haji Doni (16.00-21.00)
+
+  *Sesudah pengajian, tumpukan piring, gelas, dan wajan bekas masak menggunung di dapur masjid. Minyaknya lengket semua.*
+  **Haji Doni:** Pak Misran, alhamdulillah jamaahnya ramai. Tapi lihat dapur ini... ibu-ibu sudah pulang, piringnya belum ada yang cuci.
+  **Haji Doni:** Dicuci pakai sabun colek, minyak wajannya malah licin ke mana-mana. Besok pagi mau dipakai masak sarapan santri.
+  **Pak Misran:** Pakai Sunlight jeruk nipis, Pak Haji. Sedikit saja, lemaknya langsung terangkat. Wanginya juga segar.
+  **Haji Doni:** Wah, boleh dicoba. Tapi tangan saya lagi pegal habis angkat karpet...
+
+**Pertanyaan:**
+
+  **Pak Misran:** (Bawakan Sunlight dari warung dan bantu cuci piring?)
+**Pilihan jawaban:**
+
+1. **"Bawakan Sunlight & bantu cuci (Rp2.000)"**
+
+  **Pak Misran:** Sebentar, Pak Haji. Saya ambilkan Sunlight di warung, kita cuci bareng.
+  *Pak Misran kembali membawa Sunlight. Satu per satu piring dan wajan berminyak dicuci sampai kinclong.*
+  **Haji Doni:** Masyaallah, wajannya kesat, wanginya segar jeruk nipis. Cepat sekali, Pak.
+  **Haji Doni:** Pak Misran, kalau pagi piring bekas pengajian semalam masih menumpuk, bantu saya cuci di sini, ya. Ada upah dari kas masjid.
+  **Pak Misran:** Insyaallah, Pak Haji. Kabari saja.
+
+2. **"Maaf, belum sempat"**
+
+  **Pak Misran:** Maaf, Pak Haji, warung belum ada yang jaga. Coba direndam air panas dulu.
+  **Haji Doni:** Iya, Pak. Kalau pagi-pagi sempat, bantu saya cuci piring di sini, ya. Ada upahnya.
+
+3. **"Nanti saja"**
+
+  **Pak Misran:** Pak Haji, saya ke warung dulu sebentar, ya.
+  **Haji Doni:** Silakan, Pak. Saya masih di sini sampai Isya.
+
+**HASIL - BANTU:**
+
+- Biaya membantu: Rp2.000
+- Reputasi: +3
+- Pelanggan: Haji Doni 1,3x lebih sering, Bu Ida 1,2x lebih sering
+
+  **Pop-up "Dapur Masjid Kinclong"**
+
+  Piring dan wajan pengajian bersih dan wangi jeruk nipis. Haji Doni mengajak Pak Misran membantu cuci piring pagi hari.
+
+  - Kerja sampingan baru: Cuci piring masjid bareng Haji Doni (pagi)
+  - Haji Doni & ibu-ibu lebih sering belanja
+  - +3 ulasan bintang 5 dari warga
+
+**HASIL - TOLAK:**
+
+  **Pop-up "Cerita Selesai"**
+
+  Haji Doni merendam piringnya semalaman. Minyak wajannya masih sedikit lengket.
+
+  - Kerja sampingan baru: Cuci piring masjid bareng Haji Doni (pagi)
+
+**Sapaan warga setelah cerita selesai:**
+
+*Cabang bantu:*
+
+- **Pak Misran:** Pak Haji, dapur masjid sekarang wangi jeruk nipis. Pakai apa? / **Warga:** Sunlight, Pak Misran. Minyak wajan sekali usap hilang, wanginya segar sampai pagi.
+- **Warga:** Santri pada bilang piring sarapannya kesat dan wangi. Alhamdulillah. / **Pak Misran:** Alhamdulillah, Pak Haji. Ikut senang.
+- **Pak Misran:** Bu, piring di dapur masjid tadi wangi jeruk nipis. Ibu-ibu pakai apa? / **Warga:** Sunlight, Pak! Kata Haji Doni, sedikit saja lemaknya langsung hilang. Saya juga beli satu, ah.
+
+---
+
+#### Laundry Wangi Mba Giska (`molto_giska`)
+
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 2 · **setelah** quest "Laundry Mba Giska" selesai (hasil apa pun)
+
+#### Tahap 1 - Rumah Warga · Mba Giska (09.00-18.00)
+
+  *Di teras rumah Mba Giska, tumpukan baju laundry menggunung. Dua mesin cuci berputar tanpa henti.*
+  **Mba Giska:** Pak Misran, laundry saya makin ramai. Tapi ada pelanggan yang protes, katanya bajunya bersih tapi baunya apek kalau dijemur pas mendung.
+  **Mba Giska:** Saya mau pelanggan saya pulang bawa baju yang wanginya beda. Yang bikin orang nanya, 'pakai apa sih?'
+  **Pak Misran:** Coba Molto Luxury Parfum yang Red Diamond Rose, Mba. Wangi mawarnya mewah, kayak parfum. Awet sampai sore.
+  **Mba Giska:** Wah, boleh! Tapi saya kewalahan, Pak. Baju putih sama baju warna harus dipisah dulu, salah sedikit bisa luntur.
+
+**Pertanyaan:**
+
+  **Pak Misran:** (Bawakan Molto dari warung dan bantu Mba Giska mencuci?)
+**Pilihan jawaban:**
+
+1. **"Bawakan Molto & bantu cuci (Rp500)"**
+
+  **Pak Misran:** Sebentar, Mba. Saya ambilkan Molto di warung, kita cuci bareng.
+  *Pak Misran memilah baju putih dan baju warna ke dua mesin, lalu menuang Molto ke laci pewangi. Teras jadi wangi mawar.*
+  **Mba Giska:** Ya ampun, wanginya mewah banget, Pak! Kayak baru keluar dari toko baju.
+  **Mba Giska:** Pak Misran, kalau pagi-pagi sempat, bantu saya cuci, ya. Nanti saya kasih upah. Deal?
+  **Pak Misran:** Deal, Mba. Kabari saja.
+
+2. **"Maaf, warung lagi ramai"**
+
+  **Pak Misran:** Maaf, Mba, warung lagi ramai. Molto-nya nanti dibeli di warung saja, ya.
+  **Mba Giska:** Oke, Pak. Kalau pagi-pagi sempat, bantu saya cuci, ya. Ada upahnya.
+
+3. **"Nanti saja"**
+
+  **Pak Misran:** Mba, saya ke warung dulu sebentar, ya.
+  **Mba Giska:** Siap, Pak. Mesinnya masih muter kok.
+
+**HASIL - BANTU:**
+
+- Biaya membantu: Rp500
+- Reputasi: +3
+- Pelanggan: Mba Giska 1,3x lebih sering, Kang Fadil 1,1x lebih sering, Pak Rudi 1,1x lebih sering
+
+  **Pop-up "Laundry Wangi Mawar"**
+
+  Baju dari laundry Mba Giska sekarang wangi mawar Molto. Mba Giska mengajak Pak Misran membantu mencuci pagi-pagi.
+
+  - Kerja sampingan baru: Bantu laundry Mba Giska (pagi)
+  - Mba Giska, santri & pekerja kantoran lebih sering belanja
+  - +3 ulasan bintang 5 dari warga
+
+**HASIL - TOLAK:**
+
+  **Pop-up "Cerita Selesai"**
+
+  Mba Giska mencuci sendiri sampai sore. Bajunya bersih, tapi belum wangi.
+
+  - Kerja sampingan baru: Bantu laundry Mba Giska (pagi)
+
+**Sapaan warga setelah cerita selesai:**
+
+*Cabang bantu:*
+
+- **Pak Misran:** Kang, baju kokonya wangi mawar. Pakai apa? / **Warga:** Dari laundry Mba Giska, Pak. Katanya pakai Molto. Teman sekamar sampai pinjam baju saya, hehe.
+- **Pak Misran:** Mas, kemejanya wangi sekali. Pakai apa? / **Warga:** Molto, Pak, dari laundry Mba Giska. Wanginya mewah, awet dari pagi sampai pulang kantor. Teman kantor pada nanya.
+- **Warga:** Pak, pelanggan laundry saya nambah terus. Katanya wangi mawarnya bikin nagih, hehe. / **Pak Misran:** Alhamdulillah, Mba. Stok Molto saya siapkan terus.
+
+---
+
+Catatan: `laundry_giska` (cerita lama "Laundry Mba Giska") sekarang terbuka **Level 1** (dulu Level 6) dan dialognya memakai Rinso & Sunlight, bukan "sabun & deterjen" (detailnya di 4.23).
 
 ## 6. Daftar Kejadian Acak
 
@@ -3911,7 +4319,7 @@ Mulai v1.0 lebih mudah dibaca: HP pembeli **diperbesar 1,45×** saat mengambil k
 - **Pasar (lapak Bu Ida)**: buka **05.00-21.00** (juga saat Ramadan; sejak v1.3 ikut jam bangun Pak Misran), **libur Selasa & Kamis**. Ikan dan buah dari Tas bisa dijual ke Bu Ida hanya saat pasar buka. Angkot dari pos ronda Rp2.000 sekali jalan, ±30 menit, jalan 05.00-21.00.
 - **Malam**: pukul 21.00 boleh pulang tidur (hari berganti); sesudah 21.00 energi turun lebih cepat. Ronda malam Jumat (malam Kamis) kumpul di pos ronda mulai 21.00.
 - **Ramadan**: selama Ramadan, beberapa event tidak muncul; warung boleh buka sampai 19.00, buka puasa sekali sehari sesudah Maghrib (18.00), tarawih 19.30-21.00.
-- **Hari besar berulang (v1.4)**: **Ramadan, Lebaran, dan 17 Agustus** sekarang datang **setiap tahun game**, bukan sekali di bab awal. Jadi pemain yang sudah naik kios tetap dapat suasana puasa, takbiran, dan lomba 17an tiap tahun.
+- **Hari besar berulang (v1.4)**: **Ramadan, Lebaran, 17 Agustus, malam tahun baru (31 Des), dan tahun baru (1 Jan)** sekarang datang **setiap tahun game**, bukan sekali di bab awal. Jadi pemain yang sudah naik kios tetap dapat suasana puasa, takbiran, dan lomba 17an tiap tahun.
 - **Gajian (tanggal muda)**: tanggal 25 s.d. 3 (hari gajian pabrik). Warung lebih ramai.
 - **Warung baru masih sepi**: keramaian hari pertama cuma **40%**, naik **6% per hari**, penuh di **hari ke-11**.
 - **Jam ramai**: 09.00-10.00 dan 15.30-17.00. **Jam sepi**: 13.00-15.30.
@@ -4548,7 +4956,7 @@ Dua aplikasi baru di HP Pak Misran:
 - Ikuti perjalanan haji Pak Misran **25 hari**: asrama haji, Madinah (Nabawi, Raudhah, Quba), miqat Bir Ali, umrah (tawaf, sa'i, tahallul), Masjidil Haram, Arafah, Muzdalifah, Mina, Idul Adha, tawaf ifadah, tawaf wada', lalu pulang.
 - **Pak Misran menabung 70% dulu (Rp175.000.000)**; begitu uang mencapai angka itu di Level 6 ke atas, **Agus datang menanggung 30% sisanya (Rp75.000.000)**. Jadi yang dibayar Pak Misran Rp175.000.000, bukan Rp75.000.000. (Koreksi: `HAJI_PERSEN_AGUS = 0.7` adalah porsi yang **harus ditabung pemain**; `bantuan_agus_haji() = harga - harga x 0,7` = Rp75.000.000.)
 - Setelah pulang: warga memanggil **Pak Haji Misran**, dan **baju koko putih** terbuka di lemari baju kamar.
-- Ramadan, Lebaran, dan 17 Agustus kini datang **setiap tahun** (bukan sekali di bab awal), jadi perjalanan panjang tetap punya hari besar.
+- Ramadan, Lebaran, 17 Agustus, malam tahun baru, dan tahun baru kini datang **setiap tahun** (bukan sekali di bab awal), jadi perjalanan panjang tetap punya hari besar.
 
 ### 14.4 Lemari Baju & Kostum
 
