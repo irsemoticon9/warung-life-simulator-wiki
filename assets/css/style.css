@@ -385,3 +385,18 @@ body{overflow-x:hidden}
  .nav-direct{display:flex;margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce){.nav-caret{transition:none}}
+
+/* Versi di samping logo (header kiri); tetap tampil di layar kecil */
+.sidebar .version-pill{flex:none}
+@media(max-width:390px){.version-pill{display:block}}
+
+/* Hero tablet menumpuk: polaroid di bawah teks mulai 1100px ke bawah */
+@media(max-width:1100px){
+ .hero{flex-direction:column;align-items:flex-start;padding-right:42px}
+ .hero-copy{width:100%;min-width:0}
+ .hero-art{position:relative;right:auto;bottom:auto;margin-top:20px}
+ .hero-art.polaroid-hero{width:min(300px,100%)}
+}
+
+/* Nav tablet membungkus: grup dropdown turun baris kedua, tidak keluar layar */
+@media(max-width:1100px){.side-nav{flex-wrap:wrap}}

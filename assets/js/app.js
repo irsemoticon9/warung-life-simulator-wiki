@@ -53,6 +53,9 @@ if (sideNavTop) {
     });
     lightQuery.addEventListener("change", () => { if (!storedTheme()) applyTheme(systemTheme()); });
     applyTheme(storedTheme() || "light");
+const versionPill = document.querySelector(".version-pill");
+const brandEl = document.querySelector(".brand");
+if (versionPill && brandEl) brandEl.after(versionPill);
   }
 
   const slugify = (text) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -720,10 +723,10 @@ if (sideNavTop) {
     const byKey = Object.fromEntries(items.map((it) => [it.key, it]));
     const cur = currentPageKey();
     const groups = [
-      { label: "Panduan", keys: ["beranda", "daftar-npc-pelanggan", "quest-level", "cerita-utama", "epilog"] },
+      { label: "Panduan", keys: ["beranda", "daftar-npc-pelanggan", "quest-level", "cerita-utama", "epilog", "panduan-mini-game"] },
       { label: "Cerita & Warga", keys: ["quest-warga", "daftar-kejadian-acak", "karakter-kasbon"] },
       { label: "Warung", keys: ["daftar-harga", "daftar-upgrade", "kalender"] },
-      { label: "Main", keys: ["panduan-mini-game", "lemari-baju", "tips-trik"] },
+      { label: "Ekstra", keys: ["lemari-baju", "tips-trik"] },
       { label: "Versi", keys: ["fitur-1-4", "change-log"] }
     ];
     const linkItem = (k) => `<a class="nav-link${k === cur ? " active" : ""}" href="${pageFile(k)}"><span></span>${escapeHtml(byKey[k].label)}</a>`;
