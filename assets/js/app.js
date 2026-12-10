@@ -13,6 +13,14 @@ if (searchInput && searchResults && topActions) {
   wrapCari.appendChild(searchInput.closest(".search-box") || searchInput);
   wrapCari.appendChild(searchResults);
 }
+const sideNavTop = document.querySelector(".side-nav");
+if (sideNavTop) { sideNavTop.tabIndex = 0; sideNavTop.setAttribute("aria-label", "Navigasi panduan"); }
+if (sideNavTop) {
+  let dragX = 0, dragL = 0, dragging = false;
+  sideNavTop.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse") { dragging = true; dragX = e.clientX; dragL = sideNavTop.scrollLeft; } });
+  sideNavTop.addEventListener("pointermove", (e) => { if (dragging) sideNavTop.scrollLeft = dragL - (e.clientX - dragX); });
+  window.addEventListener("pointerup", () => { dragging = false; });
+}
   const crumb = document.getElementById("crumbCurrent");
   const sidebar = document.getElementById("sidebar");
   const backdrop = document.getElementById("backdrop");
