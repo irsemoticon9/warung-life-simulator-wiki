@@ -3,6 +3,7 @@
   const sideNav = document.getElementById("sideNav");
   const toc = document.getElementById("toc");
   const searchInput = document.getElementById("searchInput");
+if (searchInput) searchInput.setAttribute("aria-label", "Cari di panduan");
   const searchResults = document.getElementById("searchResults");
   const crumb = document.getElementById("crumbCurrent");
   const sidebar = document.getElementById("sidebar");
@@ -35,7 +36,7 @@
       applyTheme(next);
     });
     lightQuery.addEventListener("change", () => { if (!storedTheme()) applyTheme(systemTheme()); });
-    applyTheme(storedTheme() || systemTheme());
+    applyTheme(storedTheme() || "light");
   }
 
   const slugify = (text) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -266,7 +267,7 @@
       initPapanWidget();
       goToHash();
     } catch (e) {
-      content.innerHTML = `<p>Error loading guide: ${e.message}</p>`;
+      console.error(e); content.innerHTML = `<p>Panduan gagal dimuat. Periksa koneksi internet, lalu muat ulang halaman.</p>`;
     }
   }
 
@@ -682,23 +683,23 @@
     const headings = [...content.querySelectorAll("h2")];
     headings.forEach((heading, index) => { heading.id = slugify(plain(heading)) || `section-${index}`; });
     const items = [
-      { key: "beranda", icon: "⌂", label: "Beranda" },
-      { key: "daftar-npc-pelanggan", icon: "👤", label: "Daftar NPC & Pelanggan" },
-      { key: "quest-level", icon: "🏆", label: "Quest Level" },
-      { key: "cerita-utama", icon: "📖", label: "Cerita Utama" },
-      { key: "epilog", icon: "🎬", label: "Epilog: Tiga Tahun Kemudian" },
-      { key: "quest-warga", icon: "👥", label: "Quest Warga" },
-      { key: "daftar-kejadian-acak", icon: "⚡", label: "Daftar Kejadian Acak" },
-      { key: "karakter-kasbon", icon: "🧾", label: "Karakter Kasbon (Hutang)" },
-      { key: "daftar-harga", icon: "💰", label: "Daftar Harga" },
-      { key: "daftar-upgrade", icon: "⚙️", label: "Daftar Upgrade" },
-      { key: "panduan-mini-game", icon: "🎮", label: "Panduan Mini-Game" },
-      { key: "kalender", icon: "📅", label: "Kalender" },
-      { key: "lemari-baju", icon: "👕", label: "Lemari Baju & Kostum" },
-      { key: "tips-trik", icon: "💡", label: "Tips & Trik" },
-      { key: "papan-peringkat", icon: "🏅", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
-      { key: "fitur-1-4", icon: "*", label: "Fitur Baru v1.4.1", sep: "VERSI 1.4" },
-      { key: "change-log", icon: "🗒️", label: "Change Log", sep: "LOG VERSI" }
+      { key: "beranda", icon: "", label: "Beranda" },
+      { key: "daftar-npc-pelanggan", icon: "", label: "Daftar NPC & Pelanggan" },
+      { key: "quest-level", icon: "", label: "Quest Level" },
+      { key: "cerita-utama", icon: "", label: "Cerita Utama" },
+      { key: "epilog", icon: "", label: "Epilog: Tiga Tahun Kemudian" },
+      { key: "quest-warga", icon: "", label: "Quest Warga" },
+      { key: "daftar-kejadian-acak", icon: "", label: "Daftar Kejadian Acak" },
+      { key: "karakter-kasbon", icon: "", label: "Karakter Kasbon (Hutang)" },
+      { key: "daftar-harga", icon: "", label: "Daftar Harga" },
+      { key: "daftar-upgrade", icon: "", label: "Daftar Upgrade" },
+      { key: "panduan-mini-game", icon: "", label: "Panduan Mini-Game" },
+      { key: "kalender", icon: "", label: "Kalender" },
+      { key: "lemari-baju", icon: "", label: "Lemari Baju & Kostum" },
+      { key: "tips-trik", icon: "", label: "Tips & Trik" },
+      { key: "papan-peringkat", icon: "", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
+      { key: "fitur-1-4", icon: "", label: "Fitur Baru v1.4.1", sep: "VERSI 1.4" },
+      { key: "change-log", icon: "", label: "Change Log", sep: "LOG VERSI" }
     ];
     const cur = currentPageKey();
     sideNav.innerHTML = items.map((it) =>

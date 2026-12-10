@@ -225,3 +225,81 @@
 .guide-content .galeri figcaption { margin-top: 6px; font-size: 10px; line-height: 1.35; color: var(--muted); }
 .papan-subtabs { margin: 2px 0 8px; }
 .papan-scroll-hint { margin: 6px 0 0; font-size: 11px; }
+
+/* Rebrand cerah (10 Des 2026): token terakhir menang. Arah & alasan di DESIGN.md.
+   Default sekarang terang (cerah); gelap jadi varian hijau hutan yang senada. */
+:root, :root[data-theme="light"]{
+ --bg:#fff6e3;--panel:#fffdf5;--panel2:#fdf3dc;--line:#d8c9a3;--line-strong:#b7a06d;--hairline:#14532d14;--side:#f7ecd2;--wash:#f3e5c3;--wash-strong:#ecd9ac;
+ --tint-coral:#f3d9c8;--tint-green:#e0ecd0;--tint-blue:#dae8f2;--tint-purple:#e6daf0;
+ --text:#2e2415;--muted:#6b5b45;--muted2:#6b5b45;--tiny:#6b5b45;--soft:#6b5b45;--nav:#4d4030;--nav-icon:#75634a;--nav-active:#14532d;--side-label:#6b5b45;
+ --strong:#2d2113;--h3:#14532d;--em:#6b5b45;--li:#4d4030;--accent:#8a580e;--accent2:#14532d;--accent-dim:#d9b465;--accent-hover:#14532d;
+ --gold:#9c6410;--coral:#bb492e;--blue:#4a6d8a;--purple:#7a5a8a;--green:#3f7a2a;
+ --card:#fffdf5;--field:#fffdf5;--toc:#6b5b45;--bc-i:#8a7a5e;--bc-b:#4d4030;--rail-b:#14532d;--footer-a:#8a580e;
+ --th-bg:#14532d;--th-fg:#fff8ec;--th-text:#fff8ec;--polaroid:#fffdf5;--hard-shadow:#14532d2e;
+ --hero-line:#d8c9a3;--hero-glow:#f3d9a0;--hero-g1:#fffdf5;--hero-g2:#fdf3dc;--hero-g3:#fff6e3;--hero-p:#5a4a35;--hero-tag:#2e2415;--hero-meta:#6b5b45;
+ --bq-bg:#efe3cc;--bq-text:#5a4a35;--code-text:#7d5210;--pre-bg:#14532d;--pre-code:#fff8ec;
+ --dlg-who:#8a580e;--dlg-say:#3a2d1a;--dlg-note:#6b5b45;--dlg-label:#6b5b45;
+ --accept:#3f7a2a;--accept-g1:#eef5e4;--accept-g2:#e3efd4;--reject:#a84028;--reject-g1:#f8e8e0;--reject-g2:#f3ddd2;--reject-badge:#d9b3a5;
+ --tile:#efe3cc;--tile-hover:#e9d9b8;--dot-glow:#9c641033;--search-color:#6b5b45;--tiny2:#6b5b45;--result:#4d4030;--result-small:#6b5b45;--stat-small:#6b5b45;--arrow:#7d6e55;
+ color-scheme:light;
+}
+:root[data-theme="dark"]{
+ --bg:#0f1a13;--panel:#182419;--panel2:#1e2e20;--line:#2e4634;--line-strong:#3d5a44;--hairline:#ffffff0f;--side:#132017;--wash:#22392a;--wash-strong:#2a4633;
+ --text:#f2e9d8;--muted:#b5a68e;--muted2:#9db09e;--tiny:#a5967e;--soft:#9a8f78;--nav:#c3b49c;--nav-icon:#8fa58f;--nav-active:#f6dfae;--side-label:#a3907a;
+ --strong:#f5ecda;--h3:#ecdfc6;--em:#c6b79e;--li:#d8cab2;--accent:#e9a84c;--accent2:#d9b465;--accent-dim:#e9a84c40;--accent-hover:#f6d78e;
+ --gold:#f2c879;--coral:#ec8f66;--blue:#d3a05f;--purple:#b98d63;--green:#7cb87a;
+ --card:#182419;--field:#142016;--toc:#b3a48b;--bc-i:#6e5c44;--bc-b:#e5d8c0;--rail-b:#e0d3ba;--footer-a:#d9b465;
+ --th-bg:#1d4d2b;--th-fg:#f6ead2;--th-text:#f6ead2;--polaroid:#fffdf5;--hard-shadow:#00000066;
+ --hero-line:#2e4634;--hero-glow:#14532d66;--hero-g1:#1a2b1e;--hero-g2:#121f16;--hero-g3:#1a2b1e;--hero-p:#c9b89f;--hero-tag:#e8d9bc;--hero-meta:#a89a82;
+ --bq-bg:#22392a;--bq-text:#d3c4a8;--code-text:#ecc06b;--pre-bg:#0b120c;--pre-code:#f0d9a8;
+ --dlg-who:#e0af62;--dlg-say:#ddd0b8;--dlg-note:#a5967e;--dlg-label:#97866c;
+ --accept:#f0cf87;--accept-g1:#1d3320;--accept-g2:#16281a;--reject:#eda173;--reject-g1:#2c2016;--reject-g2:#231a12;--reject-badge:#503326;
+ --tile:#2a4633;--tile-hover:#35543f;--dot-glow:#e9a84c66;--search-color:#a08e77;--tiny2:#9d8767;--result:#ece0c8;--result-small:#a5967e;--stat-small:#ab9c85;--arrow:#96866d;
+ color-scheme:dark;
+}
+/* Komponen rebrand: fokus seragam, tap target, nav tanpa emoji, polaroid, hero mobile */
+.section-kicker{display:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a,button,summary{cursor:pointer}
+.papan-tab,.papan-refresh{min-height:44px;display:inline-flex;align-items:center}
+.install-dialog button{min-height:44px}
+.store-link{min-height:44px}
+.nav-link{padding:12px}
+.nav-link>span:empty{display:none}
+.nav-link::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--line-strong);flex:none}
+.nav-link.active::before{background:var(--accent)}
+.stat-card,.nav-card{box-shadow:0 3px 0 var(--hard-shadow)}
+.guide-content th{background:var(--th-bg);color:var(--th-fg)}
+.guide-content .galeri figure{background:var(--polaroid);padding:8px 8px 4px;border-radius:8px;box-shadow:0 10px 24px #00000026}
+.guide-content .galeri figure:nth-child(odd){transform:rotate(-1.2deg)}
+.guide-content .galeri figure:nth-child(even){transform:rotate(1.2deg)}
+.guide-content .galeri figcaption{padding:4px 0 6px}
+.hero-art.polaroid-hero{display:block;width:300px;height:auto}
+.hero-polaroid-img{display:block;width:100%;height:auto;background:var(--polaroid);padding:10px 10px 36px;border-radius:8px;transform:rotate(-2deg);box-shadow:0 14px 30px #00000040}
+.polaroid-cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:10px;letter-spacing:2.5px;color:#7c4a1e;font-weight:700}
+.toc a{padding:8px 10px;font-size:11px}
+.stat-card small{font-size:11px}
+.footer{font-size:11px}
+.version-pill{font-size:10px}
+.rail-heading{font-size:10px}
+.breadcrumb{font-size:11px}
+.hero-meta{font-size:11px}
+@media(max-width:760px){
+ .hero{flex-direction:column;align-items:flex-start}
+ .hero-copy{min-width:0}
+ .hero-art{position:relative;right:auto;bottom:auto;margin-top:20px}
+ .hero-art.polaroid-hero{width:min(300px,100%)}
+ .mobile-menu{display:grid;place-items:center;width:44px;height:44px}
+ .guide-content .galeri figure:nth-child(odd),.guide-content .galeri figure:nth-child(even){transform:none}
+}
+@media(max-width:390px){.stat-card small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.spinner{animation-duration:2.4s}.stat-card,.store-link,.papan-tab,.papan-refresh{transition:none}.guide-content .galeri figure{transform:none}}
+
+/* Anti-overflow mobile: flex items boleh mengecil, topbar tidak mendorong layout */
+body{overflow-x:hidden}
+@media(max-width:760px){
+ .hero-copy{width:100%;min-width:0}
+ .breadcrumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .top-actions{gap:8px}
+ .main-area{min-width:0}
+}
