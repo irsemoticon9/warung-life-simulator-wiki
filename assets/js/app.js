@@ -1233,6 +1233,7 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       return `
         <h2 id="installDialogTitle">Pasang wiki ini?</h2>
         <p>Buka panduan seperti aplikasi dari layar utama, juga saat tanpa internet.</p>
+        <p class="install-hint">Kalau tombol Pasang tidak merespons, buka menu browser (titik tiga) lalu pilih \u201cInstal aplikasi\u201d atau \u201cTambahkan ke Layar Utama\u201d.</p>
         <div class="install-dialog-actions">
           <button class="install-dismiss" type="button">Nanti</button>
           <button class="install-primary" type="button">Pasang</button>
@@ -1278,7 +1279,6 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     actions.appendChild(button);
 
     function showButton() {
-      if (!button.hidden) return;
       button.hidden = false;
       if (!seen()) {
         setTimeout(() => openDialog(button), 500);
@@ -1286,16 +1286,17 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     }
 
     if (isIOS) {
-      showButton();
+      if (!window.navigator.standalone) showButton();
       button.addEventListener("click", () => openDialog(button));
     } else {
+      if (!window.matchMedia("(display-mode: standalone)").matches) button.hidden = false;
       window.addEventListener("beforeinstallprompt", (e) => {
         e.preventDefault();
         deferredPrompt = e;
         showButton();
       });
       button.addEventListener("click", async () => {
-        if (!deferredPrompt) return;
+        if (!deferredPrompt) { openDialog(button); return; }
         const promptEvent = deferredPrompt;
         deferredPrompt = null;
         try { await promptEvent.prompt(); } catch (_) {}
