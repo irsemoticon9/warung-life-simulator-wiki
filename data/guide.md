@@ -37,6 +37,9 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 <figure><img src="assets/img/game/warga/haji-doni.webp" alt="Haji Doni" loading="lazy"><figcaption>Haji Doni</figcaption></figure>
 <figure><img src="assets/img/game/warga/preman.webp" alt="Preman" loading="lazy"><figcaption>Preman</figcaption></figure>
 <figure><img src="assets/img/game/warga/kucing.webp" alt="Neo" loading="lazy"><figcaption>Neo (kucing)</figcaption></figure>
+<figure><img src="assets/img/game/potret/agus.webp" alt="Agus" loading="lazy"><figcaption>Agus (anak Pak Misran)</figcaption></figure>
+<figure><img src="assets/img/game/potret/fariz.webp" alt="Mas Fariz" loading="lazy"><figcaption>Mas Fariz</figcaption></figure>
+<figure><img src="assets/img/game/potret/misran.webp" alt="Pak Misran" loading="lazy"><figcaption>Pak Misran (penjaga)</figcaption></figure>
 </div>
 
 **Peta desa** (warung, sawah, masjid, pasar, sekolah):
@@ -48,19 +51,19 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 ### Pelanggan (Tipe)
 
 **Preferensi pelanggan (barang yang disukai):**
-- **Pelajar**: es krim, ciki, teh botol, data 2gb
-- **Pekerja kantoran**: kopi susu, danda
-- **Ojek online**: sachet, kopi susu, air mineral, danda
-- **Ibu rumah tangga**: gula, sabun, deterjen, token listrik, beras, telur, lpg, galon, minyak goreng
+- **Pelajar**: es krim, ciki, Granita Teh Tarik, data 2gb
+- **Pekerja kantoran**: Granita Cappucino, top-up DANA
+- **Ojek online**: sachet, Granita Cappucino, air mineral, top-up DANA
+- **Ibu rumah tangga**: gula, Sunlight, Rinso, token listrik, beras, telur, lpg, galon, minyak goreng, Molto, Wipol
 - **Anak kecil**: es krim, susu kotak, permen, ciki, biskuit
-- **Nenek**: gula, biskuit, beras, telur
-- **Siswi SMP**: es krim, susu kotak, ciki, permen, teh botol, data 2gb
-- **Santri (peci putih)**: sabun, mi rebus, mi goreng, teh botol
-- **Santri (peci hitam)**: sabun, mi rebus, mi goreng, teh botol
-- **Tukang bangunan**: kopi bubuk, sachet, kopi susu, air mineral
-- **Petani**: kopi bubuk, sachet, air mineral, teh botol
-- **Mba Giska**: token listrik, teh botol, air mineral, kopi susu, danda, data 5gb
-- **Pak RT**: sachet, kopi susu, kerupuk
+- **Nenek**: gula, biskuit, beras, telur, Sunlight, Wipol, Garam
+- **Siswi SMP**: es krim, susu kotak, ciki, permen, Granita Teh Tarik, data 2gb
+- **Santri (peci putih)**: Sunlight, mi rebus, mi goreng, Granita Teh Tarik, Molto, Rinso
+- **Santri (peci hitam)**: Sunlight, mi rebus, mi goreng, Granita Teh Tarik, Molto, Rinso
+- **Tukang bangunan**: sachet, Granita Cappucino, air mineral
+- **Petani**: sachet, air mineral, Granita Teh Tarik
+- **Mba Giska**: token listrik, Granita Teh Tarik, air mineral, Granita Cappucino, top-up DANA, data 5gb, Molto
+- **Pak RT**: sachet, Granita Cappucino, Wipol
 
 **Perubahan v1.4 (barang brand):** karena `kerupuk` sekarang **Molto**, `buku_tulis` **Wipol**, `sabun` **Sunlight**, `deterjen` **Rinso**, dan `kopi_bubuk` **Garam**, daftar suka ikut bergeser:
 
@@ -76,19 +79,19 @@ Tipe-tipe pelanggan yang datang ke warung. Setiap tipe punya kesukaan barang yan
 
 | Tipe Pelanggan | Nama | Barang yang Disukai |
 |---|---|---|
-| pelajar | Pelajar | es krim, ciki, teh botol |
-| kantoran | Pekerja kantoran | kopi susu, danda, token listrik |
-| ojek | Ojek online | sachet, danda, kopi susu |
+| pelajar | Pelajar | es krim, ciki, Granita Teh Tarik |
+| kantoran | Pekerja kantoran | Granita Cappucino, top-up DANA, token listrik |
+| ojek | Ojek online | sachet, top-up DANA, Granita Cappucino |
 | ibu_rumah_tangga | Ibu rumah tangga | beras, telur, lpg |
 | anak | Anak kecil | es krim, permen, ciki |
 | nenek | Nenek | biskuit, gula, beras |
 | siswi | Siswi SMP | data 2gb, es krim, susu kotak |
-| santri_putih | Santri (peci putih) | sabun, mi rebus, mi goreng |
-| santri_hitam | Santri (peci hitam) | sabun, mi rebus, mi goreng |
-| tukang | Tukang bangunan | sachet, kopi susu, air mineral |
-| petani | Petani | sachet, kopi bubuk, air mineral |
-| giska | Mba Giska | teh botol, danda, token listrik |
-| pak_rt | Pak RT | sachet, kopi susu, kerupuk |
+| santri_putih | Santri (peci putih) | Sunlight, mi rebus, mi goreng |
+| santri_hitam | Santri (peci hitam) | Sunlight, mi rebus, mi goreng |
+| tukang | Tukang bangunan | sachet, Granita Cappucino, air mineral |
+| petani | Petani | sachet, Granita Teh Tarik, air mineral |
+| giska | Mba Giska | Granita Teh Tarik, top-up DANA, token listrik |
+| pak_rt | Pak RT | sachet, Granita Cappucino, Wipol |
 
 ### Varian NPC
 
@@ -612,14 +615,14 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 **HASIL - BANTU:**
 
 - Ulasan bintang 5: +1
-- Barang baru terbuka: buku tulis
+- Barang baru terbuka: **Wipol** (pembersih lantai; dulu buku tulis)
 - Pelanggan: Ucup 1,3x lebih sering, Nenek Sumi 1,3x lebih sering
 
   **Pop-up "Barang Baru Terbuka!"**
 
-  Ucup bisa sekolah lagi. Anak-anak sekolah mulai membeli buku tulis di warung Pak Misran.
+  Ucup bisa sekolah lagi. Nenek Sumi berterima kasih dan jadi langganan setia, rutin membeli Wipol untuk mengepel rumah.
 
-  - Buku tulis sekarang bisa dijual
+  - Wipol sekarang bisa dijual
   - Reputasi warung naik 1 bintang
   - Ucup dan Nenek Sumi jadi langganan setia
 
@@ -1113,7 +1116,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 - **Warga:** Pak, adik-adik SD masih ngomongin hadiah lomba kemarin. Bukunya dipakai buat sekolah, katanya! / **Pak Misran:** Alhamdulillah, Neng. Bapak ikut senang.
 - **Warga:** Bu Guru titip salam, Pak. Katanya tahun depan minta tolong jadi sponsor lagi, hehe. / **Pak Misran:** Insyaallah, Neng. Kalau rezekinya ada.
-- **Warga:** Pak Misran! Aku menang balap karung, hadiahnya buku tulis dari warung Bapak! / **Pak Misran:** Wah, hebat! Dipakai buat belajar, ya.
+- **Warga:** Pak Misran! Aku menang balap karung, hadiahnya buku tulis dari Bapak! / **Pak Misran:** Wah, hebat! Dipakai buat belajar, ya.
 
 *Cabang menolak:*
 
@@ -2071,22 +2074,22 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.23 Laundry Mba Giska
 
-- **Syarat muncul:** Level ≥ 6 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 1 · **JANJI** (hanya hari libur warung) *(v1.4: dulu Level ≥ 6)*
 #### Tahap 1 - Rumah Warga · Mba Giska (pukul 09.00-18.00)
 
   **Mba Giska:** Pak Misran! Saya mau buka usaha laundry kiloan di rumah. Banyak santri sama pekerja yang butuh.
-  **Mba Giska:** Saya butuh sabun dan deterjen rutin tiap minggu. Bapak mau jadi pemasok saya?
-  **Pak Misran:** Wah, boleh sekali, Mba. Tapi warung saya belum jual sabun dan deterjen.
+  **Mba Giska:** Saya butuh Rinso buat nyuci dan Sunlight buat cuci piring, rutin tiap minggu. Bapak mau jadi pemasok saya?
+  **Pak Misran:** Wah, boleh sekali, Mba. Tapi warung saya belum jual Rinso dan Sunlight.
   **Mba Giska:** Stok pertamanya kira-kira Rp120.000, Pak. Nanti pesanan pertama saya bayar Rp170.000 di muka.
 
 **Pertanyaan:**
 
-  **Pak Misran:** (Sediakan sabun & deterjen dengan modal Rp120.000? Mba Giska membayar pesanan pertama Rp170.000.)
+  **Pak Misran:** (Sediakan Rinso & Sunlight dengan modal Rp120.000? Mba Giska membayar pesanan pertama Rp170.000.)
 **Pilihan jawaban:**
 
 1. **"Jadi pemasok (modal Rp120.000)"**
 
-  **Pak Misran:** Siap, Mba. Besok sabun dan deterjennya sudah ada.
+  **Pak Misran:** Siap, Mba. Besok Rinso dan Sunlight sudah ada.
   **Mba Giska:** Deal! Ini Rp170.000 buat pesanan pertama. Nanti pelanggan laundry saya suruh belanja ke warung Bapak juga.
 
 2. **"Nanti dulu"**
@@ -2097,14 +2100,14 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 - Uang masuk: Rp170.000
 - Keramaian warung: +2%
-- Barang baru terbuka: sabun, deterjen
+- Barang baru terbuka: **Sunlight** (dulu sabun) & **Rinso** (dulu deterjen)
 - Pelanggan: Mba Giska 1,3x lebih sering, Kang Fadil 1,1x lebih sering, Kang Hasan 1,1x lebih sering
 
   **Pop-up "Barang Baru Terbuka!"**
 
-  Laundry Mba Giska ramai. Warung Pak Misran jadi pemasok sabun dan deterjennya.
+  Laundry Mba Giska ramai. Warung Pak Misran jadi pemasok Rinso dan Sunlight.
 
-  - Sabun mandi & deterjen sekarang bisa dijual
+  - Rinso & Sunlight sekarang bisa dijual
   - Pesanan pertama Rp170.000 (untung Rp50.000)
   - Warung 2% lebih ramai
 
@@ -2112,7 +2115,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 *Cabang bantu:*
 
-- **Warga:** Laundry saya sudah 20 kilo sehari, Pak! Deterjennya cepat habis, hehe. / **Pak Misran:** Alhamdulillah, Mba. Stoknya saya siapkan terus.
+- **Warga:** Laundry saya sudah 20 kilo sehari, Pak! Rinso-nya cepat habis, hehe. / **Pak Misran:** Alhamdulillah, Mba. Stoknya saya siapkan terus.
 
 ---
 
@@ -3294,16 +3297,16 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 | Borongan | Hari 2 | 2.5 | Pesanan 2-3 jenis, 3-8 unit, reputasi +2 | - |
 | Gajian (tanggal muda) | Hari 2 | 4 | Pelanggan datang lebih sering, belanja lebih banyak | - |
 | Arisan | Hari 2 | 2 | Pesanan 2-4 jenis, 3-6 unit, tip Rp5.000-15.000, reputasi +1 | - |
-| Preman nongkrong | Hari 2 | - | Sangat sepi, 3-4 menit | Beli CCTV |
+| Preman nongkrong | Hari 2 | - | Sangat sepi, 3-4 jam | Beli CCTV |
 | Pencurian | 5 | - | Kehilangan barang (maks Rp40.000) | Beli CCTV |
 | Uang palsu | 8 | - | Ketahuan saat tutup, hanya uang tunai | Beli QRIS |
-| Tikus | 6 | - | Makan barang (beras, gula, kerupuk, rengginang, biskuit, roti) | Neo minimal Tetangga akrab |
+| Tikus | 6 | - | Makan barang (beras, gula, rengginang, biskuit, roti) | Neo minimal Tetangga akrab |
 
 **Catatan undian:** Gajian paling sering muncul (bobot 4). Sejak v1.4 bobot palak preman **naik dari 1.5 ke 2.6**, kira-kira **10% per hari buka biasa** (dulu 6,4%), **7,5%** di tanggal muda, **12%** di awal game sebelum arisan, dan **3,5%** kalau punya CCTV. Kejadian bertanda "-" (preman nongkrong, pencurian, uang palsu, tikus) tidak ikut undian bobot; mereka dicek terpisah tiap hari dengan peluang sendiri: pencurian 8%, tikus 7%, uang palsu 5%.
 
 **Angka pelengkap:**
 
-- Palak preman: bobot turun jadi 0,45 kalau punya CCTV (×0,3). Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
+- Palak preman: bobot turun jadi 0,78 kalau punya CCTV (2,6 × 0,3). Selama preman kapok 14 hari sesudah kalah duel, bobot palak jadi **0** — preman sama sekali tidak datang memalak. Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
 - Pencurian: dengan CCTV turun dari 8% jadi 2% per hari (×0,25). Paling banyak 2 jenis, 3 unit, nilai maksimal Rp40.000.
 - Uang palsu: hanya dicek kalau uang tunai hari itu minimal Rp50.000. Dengan QRIS turun dari 5% jadi 3,5% (×0,7). Yang hilang Rp20.000, atau Rp50.000 kalau uang tunai hari itu Rp150.000 ke atas (peluang 50%).
 - Tikus: kalau Neo sudah akrab minimal Tetangga, turun dari 7% jadi 1,4% per hari (×0,2). Paling banyak 2 jenis, 2 unit.
@@ -3323,7 +3326,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 **Arisan:** Pesanan arisan (ciki, biskuit, rengginang, teh botol, permen, roti). 2-4 jenis, 3-6 unit. Tip Rp5.000-15.000 (peluang 50%). Reputasi +1. *(v1.4: daftar barang dipangkas: "kerupuk" diganti rengginang, "kopi bubuk" diganti roti.)*
 
-**Preman nongkrong:** Preman nongkrong di warung. Jeda 8x (sangat sepi). Durasi 3-4 menit. CCTV membantu.
+**Preman nongkrong:** Preman nongkrong di warung. Jeda 8x (sangat sepi). Durasi 3-4 jam (180-240 menit game). CCTV membantu.
 
 **Pencurian:** Kehilangan barang. Mulai hari 5. CCTV membantu. Maks 2 jenis, 3 unit, Rp40.000.
 
@@ -3505,19 +3508,19 @@ Ikan hasil mini-game memancing di area sawah. Disimpan di Tas dan dijual di Pasa
 
 | Ikan | Harga jual (Rp) | Zona lemparan | Jendela ketuk (detik) | Keterangan |
 |---|---|---|---|---|
-| <img class="ikon" src="assets/img/game/ikan/wader.webp" alt=""> Ikan wader | 500 | Dekat | 0,95 | Biasa |
-| <img class="ikon" src="assets/img/game/ikan/sepat.webp" alt=""> Ikan sepat | 700 | Dekat | 0,93 | **Baru v1.4** |
-| <img class="ikon" src="assets/img/game/ikan/betok.webp" alt=""> Ikan betok | 1200 | Dekat, Tengah | 0,9 | **Baru v1.4** |
-| <img class="ikon" src="assets/img/game/ikan/mujair.webp" alt=""> Ikan mujair | 1500 | Dekat, Tengah | 0,9 | Biasa |
-| <img class="ikon" src="assets/img/game/ikan/nila.webp" alt=""> Ikan nila | 2000 | Dekat, Tengah, Jauh | 0,85 | Biasa |
-| <img class="ikon" src="assets/img/game/ikan/lele.webp" alt=""> Ikan lele | **2100** (dulu 3000) | Tengah, Jauh | 0,8 | Biasa |
-| <img class="ikon" src="assets/img/game/ikan/tawes.webp" alt=""> Ikan tawes | 2500 | Tengah, Jauh | 0,84 | **Baru v1.4** |
-| <img class="ikon" src="assets/img/game/ikan/gabus.webp" alt=""> Ikan gabus | **3500** (dulu 5000) | Tengah, Jauh | 0,75 | Langka |
-| <img class="ikon" src="assets/img/game/ikan/belut.webp" alt=""> Belut sawah | 4000 | Tengah, Jauh | 0,78 | **Baru v1.4** |
-| <img class="ikon" src="assets/img/game/ikan/baung.webp" alt=""> Ikan baung | **7000** (dulu 10000) | Jauh | 0,7 | Langka |
-| <img class="ikon" src="assets/img/game/ikan/gurame.webp" alt=""> Ikan gurame | 7500 | Jauh | 0,72 | **Baru v1.4** |
+| <img class="ikon" src="assets/img/game/ikan/wader.webp" alt=""> Ikan wader | 500 | Dekat | 0,95 | Biasa, tenang |
+| <img class="ikon" src="assets/img/game/ikan/sepat.webp" alt=""> Ikan sepat | 700 | Dekat | 0,93 | **Baru v1.4**, tenang |
+| <img class="ikon" src="assets/img/game/ikan/betok.webp" alt=""> Ikan betok | 1200 | Dekat, Tengah | 0,9 | **Baru v1.4**, sentak |
+| <img class="ikon" src="assets/img/game/ikan/mujair.webp" alt=""> Ikan mujair | 1500 | Dekat, Tengah | 0,9 | Biasa, tenang |
+| <img class="ikon" src="assets/img/game/ikan/nila.webp" alt=""> Ikan nila | 2000 | Dekat, Tengah, Jauh | 0,85 | Biasa, sentak |
+| <img class="ikon" src="assets/img/game/ikan/lele.webp" alt=""> Ikan lele | **2100** (dulu 3000) | Tengah, Jauh | 0,8 | Biasa, berat |
+| <img class="ikon" src="assets/img/game/ikan/tawes.webp" alt=""> Ikan tawes | 2500 | Tengah, Jauh | 0,84 | **Baru v1.4**, campur |
+| <img class="ikon" src="assets/img/game/ikan/gabus.webp" alt=""> Ikan gabus | **3500** (dulu 5000) | Tengah, Jauh | 0,75 | Langka, sentak |
+| <img class="ikon" src="assets/img/game/ikan/belut.webp" alt=""> Belut sawah | 4000 | Tengah, Jauh | 0,78 | **Baru v1.4**, berat |
+| <img class="ikon" src="assets/img/game/ikan/baung.webp" alt=""> Ikan baung | **7000** (dulu 10000) | Jauh | 0,7 | Langka, campur |
+| <img class="ikon" src="assets/img/game/ikan/gurame.webp" alt=""> Ikan gurame | 7500 | Jauh | 0,72 | **Baru v1.4**, campur |
 | <img class="ikon" src="assets/img/game/ikan/dewa.webp" alt=""> Ikan dewa | 100000 | Semua | 0,3 | Legendaris |
-| <img class="ikon" src="assets/img/game/ikan/mustika-naga.webp" alt=""> Ikan Mustika Naga | 250000 | Semua | 0,2 | **Baru v1.4**, hanya 18.00-20.00, maks 1/hari |
+| <img class="ikon" src="assets/img/game/ikan/mustika-naga.webp" alt=""> Ikan Mustika Naga | 250000 | Semua | 0,2 | **Baru v1.4**, naga, hanya 18.00-20.00, maks 1/hari |
 
 Zona mengikuti meter jarak saat melempar: **Dekat** 0,06-0,28, **Tengah** 0,40-0,62, **Jauh** 0,75-0,97. Ikan di luar zona kail tidak akan menyambar. Bobot per zona (makin besar makin sering):
 
@@ -3527,7 +3530,7 @@ Zona mengikuti meter jarak saat melempar: **Dekat** 0,06-0,28, **Tengah** 0,40-0
 | Tengah | nila 40, mujair 38, lele 20, tawes 8, betok 6, belut 4, gabus 2 |
 | Jauh | nila 40, lele 38, gabus 18, tawes 6, belut 6, baung 4, gurame 3 |
 
-Tiap kali masuk area mancing, muncul 3 ikan (satu per zona) dan kadang 1 ikan tambahan di zona acak. Jendela = detik untuk mengetuk setelah ikan menyambar; ikan langka lebih gesit. Ikan dewa legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2.
+Tiap kali masuk area mancing, muncul 3 ikan (satu per zona) dan kadang 1 ikan tambahan di zona acak. Jendela = detik untuk mengetuk setelah ikan menyambar; ikan langka lebih gesit. Ikan dewa legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2. Sifat ikan di tabel: **tenang** = paling gampang, **sentak** = menyambar-nyambar, **berat** = tarikan rata tapi kuat, **campur** = campuran ketiganya; dewa dan naga paling kuat.
 
 **Perubahan v1.4:** 6 ikan baru ditambahkan dan **harga lele, gabus, baung turun 30%** karena memancing seharian dulu terlalu untung. Energi per lemparan naik dari 3% jadi **5%**, waktu 3 menit per lemparan. Ikan Mustika Naga bercahaya (ungu) hanya muncul pukul **18.00-20.00**, maksimal 1 ekor per hari, dan penampakannya diundi terpisah seperti ikan dewa. *(Catatan: komentar data menyebut "Bu Ida beli maks Rp300.000/hari", tapi batas itu **tidak ada di skrip v1.4.1**. Fungsi `jual_hasil_alam()` menjual semua isi Tas tanpa plafon. Anggap tidak ada batas.)*
 
@@ -3538,19 +3541,19 @@ Buah hasil mini-game petik buah di area sawah. Disimpan di Tas dan dijual di Pas
 
 | Buah | Harga jual (Rp) | Kemungkinan muncul | Keterangan |
 |---|---|---|---|
-| Jambu air | 500 | 45 | Biasa |
-| Sawo | 700 | 25 | Biasa |
-| Mangga | 1000 | 20 | Biasa |
-| Alpukat | 2000 | 10 | Langka |
-| Kelapa | 1500 | 0 | Tidak muncul acak (dapat dari pohon) |
+| <img class="ikon" src="assets/img/game/buah/jambu.webp" alt=""> Jambu air | 500 | 45 | Biasa |
+| <img class="ikon" src="assets/img/game/buah/sawo.webp" alt=""> Sawo | 700 | 25 | **Tidak bisa dipetik lagi** — pohon sawo dihapus di v1.4 (diganti kelapa); hanya sisa stok Tas lama yang masih bisa dijual |
+| <img class="ikon" src="assets/img/game/buah/mangga.webp" alt=""> Mangga | 1000 | 20 | Biasa |
+| <img class="ikon" src="assets/img/game/buah/alpukat.webp" alt=""> Alpukat | 2000 | 10 | Langka |
+| <img class="ikon" src="assets/img/game/buah/kelapa.webp" alt=""> Kelapa | 1500 | 0 | Tidak muncul acak (dapat dari pohon) |
 
-Catatan: makin kecil angka = makin langka. Kelapa tidak muncul acak di mini-game petik; didapat dari pohon kelapa yang tumbuh di area sawah.
+Catatan: makin kecil angka = makin langka. Kelapa tidak muncul acak di mini-game petik; didapat dari pohon kelapa yang tumbuh di area sawah. Jumlah buah di tiap pohon dan hari tumbuhnya ada di **Detail Pohon Buah** (bab 10) — buah matang menunggu dipanen, tidak busuk.
 
 ### 8.4 Harga Beli: Belanja Online vs Grosir
 
 Dua cara mengisi stok warung: **Belanja Online** (aplikasi HP, lewat agen) dan **Grosir** (kios Haji Maman di pasar). Harga keduanya berubah setiap hari, tapi mekanismenya berbeda.
 
-**Belanja Online**
+<img class="ikon" src="assets/img/game/potret/agen.webp" alt=""> **Belanja Online**
 
 - Harga dasarnya = harga beli (kolom Modal di 8.1).
 - Setiap pagi, 1-3 barang kebagian **promo harian** dengan diskon acak **10%, 15%, atau 20%**. Diumumkan lewat chat "Sales Grosir" (mis. *Promo khusus hari ini: beras 15%, telur 10%*).
@@ -3655,18 +3658,18 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 
 | Nama | Level | Harga | Biaya/hari |
 |---|---|---|---|
-| Etalase kaca | 1 | Rp425.000 | - |
-| Kipas angin | 2 | Rp520.000 | Rp1.000 |
-| Lampu LED terang | 2 | Rp620.000 | Rp1.000 |
-| Spanduk baru | 3 | Rp830.000 | - |
-| Bangku tunggu | 3 | Rp940.000 | - |
-| Langganan kurir cepat | 4 | Rp1.040.000 | - |
-| Radio | 5 | Rp1.245.000 | Rp500 |
-| Pembayaran QRIS DANA | 6 | Rp1.455.000 | Rp500 |
-| CCTV | 7 | Rp2.490.000 | Rp1.000 |
-| Genset | 8 | Rp2.075.000 | Rp1.500 |
+| <img class="ikon" src="assets/img/game/upgrade/etalase.webp" alt=""> Etalase kaca | 1 | Rp425.000 | - |
+| <img class="ikon" src="assets/img/game/upgrade/kipas.webp" alt=""> Kipas angin | 2 | Rp520.000 | Rp1.000 |
+| <img class="ikon" src="assets/img/game/upgrade/lampu.webp" alt=""> Lampu LED terang | 2 | Rp620.000 | Rp1.000 |
+| <img class="ikon" src="assets/img/game/upgrade/spanduk.webp" alt=""> Spanduk baru | 3 | Rp830.000 | - |
+| <img class="ikon" src="assets/img/game/upgrade/bangku.webp" alt=""> Bangku tunggu | 3 | Rp940.000 | - |
+| <img class="ikon" src="assets/img/game/upgrade/kurir-cepat.webp" alt=""> Langganan kurir cepat | 4 | Rp1.040.000 | - |
+| <img class="ikon" src="assets/img/game/upgrade/radio.webp" alt=""> Radio | 5 | Rp1.245.000 | Rp500 |
+| <img class="ikon" src="assets/img/game/upgrade/qris.webp" alt=""> Pembayaran QRIS DANA | 6 | Rp1.455.000 | Rp500 |
+| <img class="ikon" src="assets/img/game/upgrade/cctv.webp" alt=""> CCTV | 7 | Rp2.490.000 | Rp1.000 |
+| <img class="ikon" src="assets/img/game/upgrade/genset.webp" alt=""> Genset | 8 | Rp2.075.000 | Rp1.500 |
 | TV warung | 9 | Rp3.190.000 | Rp2.000 |
-| WiFi gratis | 10 | Rp1.105.000 | Rp3.000 |
+| <img class="ikon" src="assets/img/game/upgrade/wifi.webp" alt=""> WiFi gratis | 10 | Rp1.105.000 | Rp3.000 |
 | Motor (Wishlist) | - | Cicilan | Rp5.000/hari |
 
 
@@ -3714,7 +3717,7 @@ Cara main (sesuai panduan di layar):
 2. Kail jatuh di air. Kalau tidak ada ikan dalam jangkauan, energi tetap hangus dan muncul pesan "lempar lebih dekat ke bulatan".
 3. Ikan mengintip ditandai riak kecil dan getaran. **Jangan ketuk saat ini**, karena ikan kabur dan hilang sampai kamu keluar dari area mancing.
 4. Ikan menyambar: muncul tanda seru, cipratan, dan getaran HP. **Ketuk** sebelum jendela ketuk ikan itu habis (0,2-0,95 detik), kalau telat ikannya lepas.
-5. **Tahan untuk menggulung**, lepas sebentar kalau ikan berontak. Senar di atas 84% selama 0,8 detik akan **putus**; senar di bawah 12% selama 1,5 detik membuat tali **kendur** dan ikan lepas. Ikan tenang (wader, mujair) paling gampang, ikan sentak (nila, gabus) menyambar-nyambar, ikan berat (lele, belut) tarikannya rata tapi kuat.
+5. **Tahan untuk menggulung**, lepas sebentar kalau ikan berontak. Senar di atas 84% selama 0,8 detik akan **putus**; senar di bawah 12% selama 1,5 detik membuat tali **kendur** dan ikan lepas. Ikan tenang (wader, mujair, sepat) paling gampang, ikan sentak (nila, gabus, betok) menyambar-nyambar, ikan berat (lele, belut) tarikannya rata tapi kuat, ikan campur (tawes, baung, gurame) perilakunya campuran; ikan dewa dan Mustika Naga paling kuat.
 6. Ikan yang didapat masuk ke Tas. Kalau Tas penuh, ikan dilepas lagi dan kamu tidak bisa melempar sampai menjualnya ke Bu Ida.
 
 Target skor **5** (setara upah penuh). Kalau mencapai **10 ikan**, dapat bonus **Rp3.000** sekali per hari (`BONUS_SKOR_GANDA`); ikan **dewa** dan **Mustika Naga** tidak ikut digandakan.
@@ -3723,7 +3726,7 @@ Jendela ketuk (detik): ikan langka lebih gesit (waktu lebih pendek).
 
 Bonus:
 - Lemparkan jauh = peluang ikan langka lebih tinggi
-- Iklan x2 = menggandakan jumlah ikan (kecuali ikan dewa)
+- Iklan x2 = menggandakan jumlah ikan (kecuali ikan dewa dan Mustika Naga)
 - Ikan dewa: legendaris, peluang 0,6% per ikan yang menyambar, diundi terpisah
 - Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, peluang 0,3%, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
 - 5 ikan baru v1.4 lainnya ikut undian biasa: **Ikan sepat** (Rp700), **Ikan betok** (Rp1.200), **Ikan tawes** (Rp2.500), **Belut sawah** (Rp4.000), **Ikan gurame** (Rp7.500). Harga, peluang, dan jendela ketuk lengkap di [8.2 Harga Ikan](#82-harga-ikan).
@@ -3737,7 +3740,7 @@ Cara main:
 2. Ketuk buah yang matang
 3. Buah yang didapat masuk ke Tas
 
-Buah yang bisa didapat: jambu air, sawo, mangga, alpukat, kelapa.
+Buah yang bisa didapat: jambu air, mangga, alpukat, kelapa. (Sawo tidak bisa dipetik lagi sejak v1.4 — pohonnya diganti kelapa; sawo hanya tersisa dari Tas versi lama.)
 Kelapa tidak muncul acak; didapat dari pohon kelapa yang tumbuh di area sawah.
 
 
@@ -3989,7 +3992,7 @@ Saat banjir:
 
 Semua transaksi ini lewat aplikasi **Warga Bank** di HP. Sejak v1.4.1 aplikasinya bernama **Neobank**.
 
-- **Infak masjid**: Rp20.000 / Rp50.000 / Rp100.000, sekali sehari. Efeknya +1 ulasan bintang 5 dari Haji Doni.
+- **Infak masjid**: Rp20.000 / Rp50.000 / Rp100.000, sekali sehari. Efeknya +1 ulasan bintang 5 dari Haji Doni, plus **berkah**: selama hari itu dan besoknya, kejadian sial (palak preman dan listrik padam) **5% / 10% / 15%** lebih jarang muncul sesuai nominal infak.
 - **Zakat fitrah**: Rp45.000, bisa dibayar mulai hari ke-81 sampai hari ke-84 (Lebaran hari ke-85). Membayar lebih awal memberi +1 ulasan bintang 5 dari Haji Doni; kalau terlewat sampai hari Lebaran, muncul ulasan bintang 2.
 - **THR untuk Agus**: Rp100.000 / Rp200.000 / Rp300.000, sekali, hanya hari ke-78 s.d. 84. Kalau dikirim, Agus membantu warung lebih lama saat mudik (2 hari tambahan).
 
@@ -4020,7 +4023,7 @@ Selain berjualan, Pak Misran bisa mengambil kerja sampingan dari warga (ada tand
 | Kerjaan | Pemberi | Jam | Durasi | Upah |
 |---|---|---|---|---|
 | Bantu panen | Abah Karta (sawah) | 07.00-09.00 | 75 menit | Dasar |
-| Bikin rengginang | Nenek Sumi | 07.00-09.00 | 75 menit | Dasar |
+| Bikin rengginang | Nenek Sumi (Jumat) | 10.00-12.00 | 75 menit | Dasar |
 | Angkut material | Mang Ujang | 07.00-09.00 | 75 menit | Dasar |
 | Antar pesanan | Kang Asep | 19.00-21.30 | 90 menit | Dasar |
 | Bersih-bersih masjid | Kang Fadil | 19.00-21.30 | 90 menit | Dasar |
@@ -4064,7 +4067,7 @@ Pak Misran bisa tertabrak saat menyeberang. Kali pertama, warga patungan **Rp100
 
 - Energi mulai 100% tiap hari. Berjalan biasa tidak memakai energi; berlari memakai 0,42% per detik (v1.0; sebelumnya 0,5%).
 - Energi juga turun sendiri seiring waktu: sekitar 0,039% per menit sebelum pukul 21.00, dan 0,099% per menit sesudahnya (v1.0 lebih hemat ±17%; sebelumnya 0,047% dan 0,119%). Ramai atau sepinya warung tidak berpengaruh. **Sejak v1.3 energi tidak berkurang sebelum pukul 07.00**, jadi waktu 05.00-07.00 gratis.
-- Mancing: −3% per lemparan (v1.0; sebelumnya −5%; tiap lemparan = 3 menit game). Petik buah: tanpa biaya energi. Kerja sampingan: −10%.
+- Mancing: −5% per lemparan (v1.4; sebelumnya −3% di v1.0; tiap lemparan = 3 menit game). Petik buah: tanpa biaya energi. Kerja sampingan: −10%.
 - **Ngopi**: +30% (v1.0; sebelumnya +50%), 1 kali sehari, butuh stok sachet / kopi susu / minuman energi, dan memakan 10 menit. Harus jeda 2 jam sebelum istirahat lagi.
 - **Makan mi rebus** (baru di v1.0): +30%, 1 kali sehari, butuh stok mi rebus, dan memakan 20 menit. Terpisah dari ngopi, jadi keduanya bisa dipakai di hari yang sama.
 - Saat Ramadan, ngopi dan makan mi rebus diganti opsi **buka puasa** (sekali sehari, sesudah Maghrib 18.00). Semua isi energi ditolak kalau energi sudah ≥99%.
@@ -4322,6 +4325,15 @@ Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan 
 - Pilihan penjaga sekarang berlabel **Season 1** (Pak Misran, Level 1-10) dan **Season 2** (Bu Eni, Level 11-20).
 - Simpanan dari game versi lama tidak bisa dibuka (harus update game dulu)
 
+### Penjaga Ibu (Season 2)
+
+Season 2 memakai penjaga **Bu Eni** sebagai pengganti tokoh utama (label Season 1 = Pak Misran Level 1-10, Season 2 = Bu Eni Level 11-20, tampil di akhir epilog).
+
+- **Latar ceritanya berbeda**: suami Bu Eni sudah meninggal dunia; Bu Eni membesarkan Agus, anak satu-satunya, seorang diri, dan semua biaya sekolah/kuliah Agus ia tanggung sendiri. Agus tinggal di kos di kota.
+- Karena itu dialog versi Ibu diganti di banyak tempat (31 teks pengganti di data game): misalnya tidak ada lagi latar "bercerai" atau ibu Agus ikut turun dari kendaraan — yang ada oleh-oleh dari kota untuk Agus.
+- **Tanpa Jumatan dan ronda**: momen itu tidak ada di versi Ibu.
+- **Kerja sampingan versi Ibu**: tiga kerja memakai mini-game lain — angkut material menjadi "masak sarapan tukang", antar pesanan menjadi "siapkan pesanan", dan bersih-bersih masjid memakai mode ibu (sajadah saf perempuan). Detailnya di bab 10.
+
 ### Pindah HP
 - Buat kode di HP lama (Pengaturan > Pindah HP)
 - Ketik kode di HP baru dalam 7 hari
@@ -4468,8 +4480,10 @@ Tombol **Bagikan (+Rp100.000)** di kartu capaian memberi Rp100.000 sekali per si
 Sejak v0.40 papan peringkat menandai warung milik supporter. Panel di atas ikut menampilkan tanda itu, dengan warna yang sama seperti di dalam game.
 
 - **★ Pendukung Awal**: nama **emas** untuk siapa pun yang sudah mendukung developer.
-- **★ Warga Baik Hati**: pembeli Tanpa Iklan atau dukungan besar, nama tetap **emas**.
-- **★ Warga Peduli**: dukungan Rp100.000, nama **platinum**.
+- **★ Warga Baik Hati**: pembeli Tanpa Iklan (Rp29.000) atau dukungan besar, nama tetap **emas**.
+- **★ Warga Peduli**: dukungan besar Rp99.000 (`dukung_game_100`; di iOS Rp129.000), nama **platinum**.
+
+Tingkatan dukungan di game: **Segelas kopi** Rp15.000 (`dukung_esteh`), **Makan siang tim** Rp35.000 (`dukung_nasipadang`), **Dukung update berikutnya** Rp60.000 (`dukung_game_45`, bonus bebas iklan), **Dukungan besar** Rp99.000 (`dukung_game_100`, bonus bebas iklan). Harga iOS bisa berbeda (esteh Rp19.000, nasipadang Rp49.000, game_45 Rp79.000).
 
 Hadiah lain: ucapan terima kasih dari developer di genteng warungmu.
 
@@ -4519,13 +4533,14 @@ Dua aplikasi baru di HP Pak Misran:
 
 | Hal | Nilai |
 |---|---|
-| Bunga DANA+ | **0,08%-0,12% per hari** (mulai 0,1%; bergeser pelan +/-0,004% tiap hari) |
+| Bunga DANA+ | **0,08%-0,12% per hari** (mulai 0,1%; bergeser pelan +/-0,004% tiap hari; game sendiri menyebut penambahannya hanya simulasi) |
 | Batas saldo yang ditumbuhkan | **Rp50.000.000** (kelebihannya tidak berbunga) |
 | Pencairan DANA+ | Cair sebagian, modal ikut dipotong proporsional, jadi untung tetap terhitung benar |
 | Limit DANA CICIL | **Rp500.000 + Rp100.000 x (level-1)**, maksimal **Rp2.000.000** |
 | Tenor DANA CICIL | **4 angsuran**, jatuh tempo tiap **14 hari**; minimal belanja grosir **Rp50.000** |
 | Telat cicilan | Sisa ditandai telat; tiap pagi dipotong otomatis **paling banyak setengah** dari (uang laci + saldo DANA) |
 | Riwayat DANA | 40 entri terakhir |
+| Tidak bisa DANA CICIL | Petani, tukang, semua varian Nenek (Nini Onah, Nini Eha, Nini Cucu), Haji Maman (krem), Kang Wawan (pemuda kuning), dan Kang Oding (sales jamu) — pembeli lain bisa |
 
 ### 14.3 Naik Haji Plus (endgame baru)
 
@@ -4559,6 +4574,25 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** j
 - **Grup Wasap RT** sekarang punya obrolan sendiri: kabar hujan, kerja sampingan pagi, lelucon warga, dan obrolan hari besar (17an, malam tahun baru, tahun baru).
 - **37 obrolan grup** (data `obrolan_grup.json`) dari Pak RT, Ucup, Nenek Sumi, Kang Asep, Mba Giska, dan warga lain. Tiap obrolan punya **3 pilihan balasan**; akrab bertambah **+1 sampai +3** sesuai pilihan. Sebagian balasan menaikkan permintaan barang pada jam tertentu, misalnya sachet kopi ramai pukul 07.00-12.00. Ada juga **10 lelucon** warga di luar obrolan.
 - Pilihan balasan terbaik biasanya yang menawarkan dagangan warung, bukan yang menjawab seadanya.
+
+Sebagian balasan punya efek langsung ke warung hari itu (sisanya hanya menambah akrab +1 sampai +3). Obrolan yang punya efek:
+
+| Obrolan | Pengirim | Efek pilihan tertentu |
+|---|---|---|
+| ronda_kopi | Pak RT | Kopi sachet ×2,5 (07.00-12.00) |
+| ucup_pr | Ucup | Anak ×2,5 lebih sering (13.00-15.00) |
+| hujan_jemuran | Nenek Sumi | Mie rebus ×2,5 (10.00-16.00) |
+| pengajian_konsumsi | Pak Slamet | Warung lebih ramai (jeda ×0,75) + minuman ×1,5 (16.00-17.00) |
+| mang_ujang_proyek | Mang Ujang | Minuman ×1,5 (11.00-13.30) |
+| hasan_bola | Kang Hasan | Minuman ×1,6 (16.00-17.00) |
+| bu_yati_resep | Bu Yati | Minyak Segitiga Emas ×2,5 (08.00-12.00) |
+| ningsih_arisan | Bu Ningsih | Ciki, biskuit, rengginang ×2,0 (14.00-17.00) |
+| ucup_layangan | Ucup | Anak ×2,5 lebih sering (13.00-17.00) |
+| garam_ikan_asin | Bu Ida | Garam Segitiga Emas ×2,5 (14.00-17.00) |
+| garam_dapur_pesantren | Kang Hasan | Garam Segitiga Emas ×3,0 (12.00-14.00) |
+| minyak_keruh | Bu Halimah | Minyak Segitiga Emas ×2,5 (08.00-12.00) |
+| topup_dana_gratis | Mas Fajar | Top-up DANA ×2,5 (09.00-15.00) |
+| granita_habis_kerja | Mang Ujang | Granita Teh Tarik ×3,0 + Granita Cappucino ×1,5 (15.00-17.00) |
 - **Warga juga mengobrol saat disapa** (v1.4.1): mulai hari ke-3, peluang **70%** tiap sapaan memicu obrolan tambahan; game mengingat **15 obrolan** dan **6 lelucon** terakhir supaya tidak diulang (`PELUANG_OBROLAN`, `OBROLAN_INGAT`, `LELUCON_INGAT`).
 - **Grup Warga RT bisa dibalas** (dulu hanya bisa dibaca), dan ada **Kotak Pesan baru di HP** untuk pesan penting. Kotak Pesan menampung maksimal **20 pesan**, mengambil pesan baru tiap **3 jam** (`JEDA_AMBIL`, `BATAS_PESAN`).
 - Notifikasi kerja sampingan hari ini selalu diumumkan lewat grup tiap pagi.
@@ -4569,8 +4603,14 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** j
 - **Cara duel:** preman memunculkan titik pukulan (badan, dua tangan, dua kaki). Ketuk titik itu sebelum lingkarannya habis. Ronde 1/2/3 minta **10/11/12 pukulan**, minimal **8/9/10** harus kena, jeda makin rapat (**0,85 / 0,7 / 0,58 detik**), jendela ketuk makin sempit (**0,13 / 0,12 / 0,105 detik**). Ketukan paling pas (selisih di bawah **0,05 detik**) dapat tanda **PAS**.
 - Kamu punya **3 nyawa**. Tiga kali meleset = kalah duel. Menang duel cukup **2 ronde** dari 3.
 - **Butuh energi minimal 40** untuk melawan. Menang: energi terkuras **separuh**, preman **kapok 14 hari** (`PREMAN_KAPOK_HARI`). Kalah: setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit** (`PREMAN_DENDA_KALAH`, `PREMAN_NONGKRONG_KALAH`).
+<div class="galeri">
+<figure><img src="assets/img/game/preman-duel/preman-diam.webp" alt="Preman diam" loading="lazy"><figcaption>Preman diam</figcaption></figure>
+<figure><img src="assets/img/game/preman-duel/preman-marah.webp" alt="Preman marah" loading="lazy"><figcaption>Preman marah</figcaption></figure>
+<figure><img src="assets/img/game/preman-duel/preman-kena.webp" alt="Preman kena pukul" loading="lazy"><figcaption>Preman kena pukul</figcaption></figure>
+</div>
+
 - Peluang preman datang **naik**: bobot undian 1,5 → **2,6** (kira-kira 10% per hari buka biasa, 7,5% tanggal muda, 12% sebelum arisan, 3,5% kalau punya CCTV).
-- Preman nongkrong tetap ada dan tetap paling efektif ditangkal CCTV (`PREMAN_NEKAT_CCTV` = 1/3).
+- CCTV tidak sepenuhnya menahan palak: bobot undiannya dipotong ×0,3, tapi kalau palak terpilih saat kamu punya CCTV, ada peluang 1/3 (`PREMAN_NEKAT_CCTV`) preman tetap nekat datang. Preman nongkrong adalah kejadian terpisah yang juga bisa terjadi sesudah kalah duel (nongkrong 120 menit).
 
 ### 14.8 Harga, Ikan & Keseimbangan
 
@@ -4700,7 +4740,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 
 <div class="galeri">
 <figure><img src="assets/img/game/kostum/baju-bawaan.webp" alt="Baju bawaan Pak Misran" loading="lazy"><figcaption>Baju bawaan</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-sarung.webp" alt="Sarung" loading="lazy"><figcaption>Sarung</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-sarung.webp" alt="Kaos & sarung" loading="lazy"><figcaption>Kaos & sarung</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-koko.webp" alt="Baju koko putih" loading="lazy"><figcaption>Baju koko putih</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy"><figcaption>Batik Mega Mendung</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy"><figcaption>Kemeja Discord</figcaption></figure>
@@ -4710,11 +4750,10 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 | Kostum | Cara membuka |
 |---|---|
 | Baju bawaan | Otomatis (bawaan Pak Misran) |
-| Sarung | Otomatis, versi "tanpa sandal" juga ada |
-| Kaos & sarung | **Hadiah tester**, untuk pemain yang ikut uji coba sebelum rilis |
-| Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka final dikirim server |
+| Kaos & sarung | **Hadiah tester**, untuk pemain yang ikut uji coba sebelum rilis (versi "tanpa sandal" juga ada di rumah) |
+| Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka finalnya dikirim server dan bisa berbeda |
 | Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
-| Baju Juragan Emas | **Baju event** (capaian) |
+| Baju Juragan Emas | **Baju event mingguan**: masuk **Top 10.000** papan mingguan (dari 7 Des 2026; dicek server) |
 | Baju koko putih | **Sesudah naik haji** |
 
 Catatan:

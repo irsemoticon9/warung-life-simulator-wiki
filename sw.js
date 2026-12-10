@@ -1,6 +1,6 @@
 // Warung Life Wiki service worker.
 // Naikkan WIKI_CACHE_VERSION setiap kali HTML, CSS, JS, gambar, font, atau data/guide.md berubah.
-const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209w";
+const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209x";
 
 const PRECACHE = [
   "./",
@@ -65,6 +65,11 @@ const PRECACHE = [
   "./assets/img/game/barang/telur.webp",
   "./assets/img/game/barang/token-listrik.webp",
   "./assets/img/game/barang/wipol.webp",
+  "./assets/img/game/buah/alpukat.webp",
+  "./assets/img/game/buah/jambu.webp",
+  "./assets/img/game/buah/kelapa.webp",
+  "./assets/img/game/buah/mangga.webp",
+  "./assets/img/game/buah/sawo.webp",
   "./assets/img/game/ikan/baung.webp",
   "./assets/img/game/ikan/belut.webp",
   "./assets/img/game/ikan/betok.webp",
@@ -97,6 +102,24 @@ const PRECACHE = [
   "./assets/img/game/piala/piala-emas.webp",
   "./assets/img/game/piala/piala-perak.webp",
   "./assets/img/game/piala/piala-perunggu.webp",
+  "./assets/img/game/potret/agen.webp",
+  "./assets/img/game/potret/agus.webp",
+  "./assets/img/game/potret/fariz.webp",
+  "./assets/img/game/potret/misran.webp",
+  "./assets/img/game/preman-duel/preman-diam.webp",
+  "./assets/img/game/preman-duel/preman-kena.webp",
+  "./assets/img/game/preman-duel/preman-marah.webp",
+  "./assets/img/game/upgrade/bangku.webp",
+  "./assets/img/game/upgrade/cctv.webp",
+  "./assets/img/game/upgrade/etalase.webp",
+  "./assets/img/game/upgrade/genset.webp",
+  "./assets/img/game/upgrade/kipas.webp",
+  "./assets/img/game/upgrade/kurir-cepat.webp",
+  "./assets/img/game/upgrade/lampu.webp",
+  "./assets/img/game/upgrade/qris.webp",
+  "./assets/img/game/upgrade/radio.webp",
+  "./assets/img/game/upgrade/spanduk.webp",
+  "./assets/img/game/upgrade/wifi.webp",
   "./assets/img/game/warga/anak.webp",
   "./assets/img/game/warga/giska.webp",
   "./assets/img/game/warga/haji-doni.webp",
