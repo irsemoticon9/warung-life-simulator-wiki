@@ -418,3 +418,15 @@ body{overflow-x:hidden}
 .nav-group::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
 @media(max-width:760px){.nav-group::after{display:none}}
 @media(max-width:1180px){.side-nav{flex-wrap:wrap}}
+
+/* Penanda halaman aktif dibedakan dari hover: aktif = garis emas tipis / teks aksen tanpa isian,
+   hover = isian mengikuti kursor. Dulu keduanya isian, jadi highlight terasa tidak pernah pindah. */
+.nav-group.has-active .nav-btn{background:transparent;border-color:transparent;box-shadow:inset 0 -3px 0 var(--gold)}
+.nav-group.has-active .nav-btn:hover{background:#ffffff26}
+.nav-menu .nav-link.active{background:transparent;color:var(--accent);font-weight:700;box-shadow:inset 3px 0 0 var(--accent)}
+.nav-menu .nav-link.active:hover{background:var(--wash)}
+@media(max-width:760px){
+ .nav-group.has-active .nav-btn{box-shadow:none}
+ .nav-menu .nav-link.active{background:#ffffff26;color:var(--brand-bar-fg);font-weight:400;box-shadow:none}
+ .nav-menu .nav-link.active:hover{background:#ffffff26}
+}
