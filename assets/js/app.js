@@ -582,7 +582,7 @@ if (versionPill && brandEl) brandEl.after(versionPill);
       const text = plain(h);
       // Match: Bab X, quest sections (X.Y ID), and quest warga headings
       const isBab = /^Bab\s+\d+/i.test(text);
-      const isQuest = /^\d+\.\d+\s/i.test(text);
+      const isQuest = /^4\.\d+\s/i.test(text);
       if (!isBab && !isQuest) return;
       // Wrap from this heading until the next h2 or h3
       const group = [];
