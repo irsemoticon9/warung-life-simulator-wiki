@@ -27,9 +27,9 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 | petani | <img class="ikon" src="assets/img/game/warga/petani.webp" alt=""> Abah Karta | Warga desa |
 | pak_rt | <img class="ikon" src="assets/img/game/warga/pak-rt.webp" alt=""> Pak RT | Warga desa |
 | kurir | <img class="ikon" src="assets/img/game/warga/kurir.webp" alt=""> Kang Dadan | Warga desa |
-| ibu_rumah_tangga | <img class="ikon" src="assets/img/game/warga/ibu-rumah-tangga.webp" alt=""> Bu Eni | Warga desa (pengganti Pak Misran di warung setelah epilog) |
-| anak | <img class="ikon" src="assets/img/game/warga/anak.webp" alt=""> Raka | Warga desa (kasir baru di warung) |
-| kantoran | <img class="ikon" src="assets/img/game/warga/kantoran.webp" alt=""> Kang Dedi | Warga desa (istirahat di rumah) |
+| ibu_rumah_tangga | Bu Eni | Warga desa (pengganti Pak Misran di warung setelah epilog) |
+| anak | Raka | Warga desa (kasir baru di warung) |
+| kantoran | Kang Dedi | Warga desa (istirahat di rumah) |
 
 **Warga lain yang muncul di jalan:**
 
@@ -215,7 +215,7 @@ Balasan ini muncul sebelum obrolan utama, dan tidak muncul kalau obrolannya send
 
 ### Obrolan Saat Hujan
 
-Saat hujan turun dan kamu mengobrol dengan warga di jalan, obrolan biasanya diganti obrolan hujan khas tipe warga itu (peluang **60%**; kalau warga itu sedang tidak punya obrolan biasa, selalu muncul). Obrolan cerita sesudah quest dan obrolan hari besar tetap lebih diutamakan dari yang ini. Tiap tipe punya 2 percakapan:
+Kalau hujan turun dan kamu mengobrol dengan warga di jalan, obrolannya biasanya (sekitar **60%**) berganti jadi obrolan hujan khas tipenya. Kalau warga itu lagi tidak punya obrolan lain, obrolan hujan ini yang muncul. Obrolan sesudah quest dan obrolan hari besar tetap didahulukan kalau ada. Tiap tipe punya 2 percakapan:
 
 - **Dimas (pelajar):**
   - **Warga:** Pak Misran! Sepatu saya basah semua, tadi nerobos genangan depan sekolah. / **Pak Misran:** Waduh. Sampai rumah langsung dijemur di dalam, Dim, biar besok kering.
@@ -259,7 +259,7 @@ Saat hujan turun dan kamu mengobrol dengan warga di jalan, obrolan biasanya diga
 
 ### Obrolan Hari Besar
 
-Pada tiga tanggal ini, obrolan warga diganti obrolan hari besar (peluang **85%** menggantikan obrolan biasa; Mba Giska tidak ikut): **17 Agustus**, **malam tahun baru (31 Desember)**, dan **tahun baru (1 Januari)**. Dialognya dibagi dua: **umum** (berlaku untuk semua tipe) dan **khusus** per tipe. Karena permainan mulai 6 Januari 2025, hari besar pertama dalam simpanan baru muncul di hari ke-224 (17an), ke-360 (malam tahun baru), dan ke-361 (tahun baru), lalu berulang tiap tahun.
+Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan **tahun baru (1 Januari)** — obrolan warga hampir selalu berganti jadi obrolan hari besar (sekitar **85%**; Mba Giska tidak ikut). Ada yang umum, berlaku untuk semua warga, dan ada yang khusus per tipe. Permainan mulai 6 Januari 2025, jadi di simpanan baru hari-hari ini pertama muncul di hari ke-224, ke-360, dan ke-361, lalu berulang tiap tahun.
 
 **17 Agustus (17an) — umum:**
 
@@ -336,7 +336,7 @@ Progres dihitung sejak level itu dimulai (boleh lewat beberapa hari). Semua syar
 
 Mode Casual tidak pernah meminta angka penuh selamanya. Ada dua keringanan otomatis (Hard tidak mendapat keduanya):
 
-- **Setelah misi utama selesai**: mulai hari ke-5 setelahnya, target tugas khusus turun **10% per hari**, sampai lantai **40%**. Syarat bintang juga turun 1 tiap 4 hari, sampai minimal 2 bintang.
+- **Setelah misi utama selesai**: mulai hari ke-5 setelahnya, target tugas khusus turun **10% per hari**, sampai lantai **40%**.
 - **Level macet**: kalau sudah 45 hari di level yang sama, semua target inti (pelanggan, barang, omzet) turun 2% per hari sejak hari ke-45, paling rendah **50%** dari target awal. Angka target di layar ikut menyesuaikan.
 
 Keringanan ini juga menggeser bias harga pasaran ke arah harga naik, lihat **8.9 Kondisi Pasaran**.
@@ -2499,7 +2499,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 #### Tahap 1 - Masjid · Haji Doni (pukul 09.00-17.00)
 
   **Haji Doni:** Assalamualaikum, Pak Misran. Setiap sore selama Ramadan, masjid menyiapkan takjil gratis untuk jamaah dan musafir yang lewat.
-  **Haji Doni:** Kas masjid sedang menipis. Kalau warung Bapak berkenan menyumbang teh botol dan kurma untuk buka bersama, insyaallah berkah.
+  **Haji Doni:** Kas masjid sedang menipis. Kalau warung Bapak berkenan menyumbang Granita Teh Tarik dan kurma untuk buka bersama, insyaallah berkah.
   *Sumbangan takjil untuk sisa Ramadan kira-kira Rp100.000.*
 
 **Pertanyaan:**
@@ -2509,7 +2509,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 1. **"Sumbang (Rp100.000)"**
 
-  **Pak Misran:** Insyaallah, Haji Doni. Nanti sore Bapak antar ke masjid.
+  **Pak Misran:** Insyaallah, Haji Doni. Nanti sore saya antar ke masjid.
   **Haji Doni:** Jazakallah khair, Pak Misran. Nanti saya umumkan, takjilnya dari warung Bapak.
 
 2. **"Maaf, belum bisa"**
@@ -3705,7 +3705,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 | Borongan | Hari 2 | 2.5 | Pesanan 2-3 jenis, 3-8 unit, reputasi +2 | - |
 | Gajian (tanggal muda) | Hari 2 | 4 | Pelanggan datang lebih sering, belanja lebih banyak | - |
 | Arisan | Hari 2 | 2 | Pesanan 2-4 jenis, 3-6 unit, tip Rp5.000-15.000, reputasi +1 | - |
-| Preman nongkrong | Hari 2 | - | Sangat sepi, 3-4 jam | Beli CCTV |
+| Preman nongkrong | Sesudah menolak palak / kalah duel | - | Warung sangat sepi, dia betah 3-4 jam (2 jam sesudah kalah duel) | Dibantu warga, dia bisa lebih cepat pergi |
 | Pencurian | 5 | - | Kehilangan barang (maks Rp40.000) | Beli CCTV |
 | Uang palsu | 8 | - | Ketahuan saat tutup, hanya uang tunai | Beli QRIS |
 | Tikus | 6 | - | Makan barang (beras, gula, rengginang, biskuit, roti) | Neo minimal Tetangga akrab |
@@ -3716,7 +3716,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 - Palak preman: bobot turun jadi 0,78 kalau punya CCTV (2,6 × 0,3). Selama preman kapok 14 hari sesudah kalah duel, bobot palak jadi **0** — preman sama sekali tidak datang memalak. Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
 - Pencurian: dengan CCTV turun dari 8% jadi 2% per hari (×0,25). Paling banyak 2 jenis, 3 unit, nilai maksimal Rp40.000.
-- Uang palsu: hanya dicek kalau uang tunai hari itu minimal Rp50.000. Dengan QRIS turun dari 5% jadi 3,5% (×0,7). Yang hilang Rp20.000, atau Rp50.000 kalau uang tunai hari itu Rp150.000 ke atas (peluang 50%).
+- Uang palsu: hanya dicek kalau uang tunai hari itu minimal Rp50.000. Dengan QRIS turun dari 5% jadi 3,5% (×0,7). Yang hilang Rp20.000, atau Rp50.000 kalau uang tunai hari itu Rp150.000 ke atas (peluang 50%). Peluangnya juga bisa mengecil kalau kamu baru saja berinfak atau memilih doa supaya dijauhkan dari musibah.
 - Tikus: kalau Neo sudah akrab minimal Tetangga, turun dari 7% jadi 1,4% per hari (×0,2). Paling banyak 2 jenis, 2 unit.
 - Jam mulai kejadian siang: listrik padam 09.00-15.00, rombongan 09.00-12.00, palak 10.00-16.00, borongan 09.00-15.00, gajian 09.00-09.30, arisan 16.00-17.00. Kalau jatuh Jumat jam 11.00-13.00, digeser 2 jam.
 
@@ -3734,7 +3734,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 **Arisan:** Pesanan arisan (ciki, biskuit, rengginang, teh botol, permen, roti). 2-4 jenis, 3-6 unit. Tip Rp5.000-15.000 (peluang 50%). Reputasi +1. *(v1.4: daftar barang dipangkas: "kerupuk" diganti rengginang, "kopi bubuk" diganti roti.)*
 
-**Preman nongkrong:** Preman nongkrong di warung. Jeda 8x (sangat sepi). Durasi 3-4 jam (180-240 menit game). CCTV membantu.
+**Preman nongkrong:** Dia tidak muncul karena undian harian. Preman nongkrong di depan warung kalau kamu **menolak setoran palak** (biasanya 3-4 jam) atau sesudah **kalah duel** melawannya (2 jam). Selama dia masih di situ, warung sepi sekali dan pembeli pada kabur. Kalau warga datang membantu mengusirnya, dia bisa lebih cepat pergi, paling sebentar 40 menit. CCTV berpengaruh tidak langsung saja: palak lebih jarang datang, jadi kesempatan nongkrongnya ikut berkurang.
 
 **Pencurian:** Kehilangan barang. Mulai hari 5. CCTV membantu. Maks 2 jenis, 3 unit, Rp40.000.
 
@@ -3969,7 +3969,7 @@ Harga jual tiap barang bisa diubah sendiri lewat aplikasi **Harga Jual** di HP, 
 - Batas atas: **130%** dari harga disarankan (dibulatkan ke langkah harga), atau minimal harga pasaran kalau pasaran sedang lebih tinggi.
 - Angka berhenti tepat di harga disarankan dan harga pasaran, jadi tidak ada harga yang "nyangkut" di antaranya.
 - Mulai v1.2, harga jual yang terlalu mahal **lebih sering ditolak pembeli**.
-- Di atas pasaran: untung per barang lebih besar, tapi pembeli mulai mengeluh. Peluang mengeluh naik dari 0% (harga = pasaran) sampai 90% di batas atas 130%. Dari yang mengeluh, separuhnya tetap membeli (ulasan bintang 2), separuhnya batal dan menulis ulasan bintang 1.
+- Di atas pasaran: untung per barang lebih besar, tapi pembeli mulai mengeluh. Peluang mengeluh naik dari 0% (harga = pasaran) sampai 90% di batas atas 130%. Dari yang mengeluh, seperempatnya tetap membeli (ulasan bintang 2), tiga perempatnya batal dan menulis ulasan bintang 1.
 - Di bawah pasaran: untung lebih kecil, tapi warung lebih ramai dan pembeli lebih sabar. Efeknya dihitung dari rata-rata selisih semua barang: maksimal 20% lebih murah = sekitar 30% lebih ramai dan 20% lebih sabar.
 - Harga pasaran mulai dilaporkan di **Level 2** lewat chat "Info Harga Pasaran" tiap Senin. Nilainya bergerak 80%-125% dari harga disarankan, 3-5 barang berubah tiap minggu, dan selisihnya menyusut separuh tiap minggu kalau tidak berubah lagi.
 - Kalau harga terlalu mahal, pembeli bisa mengeluh lewat pop-up dan game menawarkan langsung membuka aplikasi Harga Jual di barang yang dimaksud.
@@ -4048,7 +4048,7 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 | <img class="ikon" src="assets/img/game/upgrade/genset.webp" alt=""> Genset | 8 | Rp2.075.000 | Rp1.500 |
 | TV warung | 9 | Rp3.190.000 | Rp2.000 |
 | <img class="ikon" src="assets/img/game/upgrade/wifi.webp" alt=""> WiFi gratis | 10 | Rp1.105.000 | Rp3.000 |
-| Motor (Wishlist) | - | Cicilan | Rp5.000/hari |
+| Motor (Wishlist) | - | Cicilan | Bensin Rp12.000 sekali tangki penuh (cukup untuk 10 order) |
 
 
 **Detail tiap upgrade:**
@@ -4500,7 +4500,7 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 - Sesuaikan stok dengan jam laris: Granita Cappucino, susu kotak, dan jamu di pagi hari (06.00-09.00; susu kotak juga 12.00-15.00); air mineral dan Granita Teh Tarik di siang hari (11.00-16.00); soda di sore-malam (16.00-21.00).
 - Ambil **kerja sampingan** tiap hari: 1 kerja pagi (07.00-09.00) dan 1 kerja malam (19.00-21.30) bergiliran, 2 kerjaan pertama tiap hari gratis (setelah itu iklan). Energi −10, butuh energi minimal 15. Upahnya Rp35.000 di Level 1-3, Rp40.000 di Level 4-6, Rp50.000 di Level 7+. Kerja brand (Wipol, Rinso, Sunlight, Molto) terbuka sejak Level 1 sesudah cerita pembukanya dan upahnya **+Rp5.000**.
 - Manfaatkan **pukul 05.00-07.00**: energi belum berkurang sebelum pukul 07.00, jadi waktu itu gratis untuk ke Pasar (buka 05.00), keliling kampung, atau kerja pagi. Pasar libur **Selasa & Kamis** — jual ikan/buah hasil mancing dan petik ke Bu Ida di luar hari itu.
-- Stok barang brand v1.4 untuk yang tepat: Molto, Wipol, Sunlight, Rinso, dan Garam disukai ibu rumah tangga, nenek, santri, dan Mba Giska. Pelajar, anak kecil, dan siswi **tidak** menyukai Molto & Wipol sama sekali (nilai 0 — dulu kerupuk/buku tulis memang untuk mereka).
+- Stok barang brand v1.4 untuk yang tepat: Molto, Wipol, Sunlight, Rinso, dan Garam disukai ibu rumah tangga, nenek, santri, dan Mba Giska. Pelajar, anak kecil, dan siswi sama sekali tidak tertarik pada Molto dan Wipol. Dulu kerupuk dan buku tulis memang untuk mereka.
 
 **Hindari dulu**
 
@@ -4707,7 +4707,7 @@ Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan 
 Season 2 memakai penjaga **Bu Eni** sebagai pengganti tokoh utama (label Season 1 = Pak Misran Level 1-10, Season 2 = Bu Eni Level 11-20, tampil di akhir epilog).
 
 - **Latar ceritanya berbeda**: suami Bu Eni sudah meninggal dunia; Bu Eni membesarkan Agus, anak satu-satunya, seorang diri, dan semua biaya sekolah/kuliah Agus ia tanggung sendiri. Agus tinggal di kos di kota.
-- Karena itu dialog versi Ibu diganti di banyak tempat (31 teks pengganti di data game): misalnya tidak ada lagi latar "bercerai" atau ibu Agus ikut turun dari kendaraan — yang ada oleh-oleh dari kota untuk Agus.
+- Karena itu dialog versi Ibu diganti di banyak tempat (ada 31 bagian dialog yang khusus diganti untuk versi Ibu): misalnya tidak ada lagi latar "bercerai" atau ibu Agus ikut turun dari kendaraan — yang ada oleh-oleh dari kota untuk Agus.
 - **Tanpa Jumatan dan ronda**: momen itu tidak ada di versi Ibu.
 - **Kerja sampingan versi Ibu**: tiga kerja memakai mini-game lain — angkut material menjadi "masak sarapan tukang", antar pesanan menjadi "siapkan pesanan", dan bersih-bersih masjid memakai mode ibu (sajadah saf perempuan). Detailnya di bab 10.
 
@@ -5028,7 +5028,7 @@ Bagian ini diambil langsung dari skrip game (`.gdc` yang didekompilasi), jadi an
 | Kiriman warga | tiap 5 hari |
 | Promosi ramai | +20% pembeli selama 2 hari, jeda 2 hari |
 | Stok menipis (peringatan) | 5 |
-| Preman minimal | 40 menit main |
+| Preman paling sebentar nongkrong | 40 menit, walau warga sudah membantu mengusirnya |
 | Tas per kotak | 15 barang sejenis (v1.4.1; dulu 10) |
 | Plafon Ngojol per malam | Rp120.000-Rp160.000 (Jumat x2), maks 8 order |
 | Tip hitung kembalian | maks Rp12.000 |
