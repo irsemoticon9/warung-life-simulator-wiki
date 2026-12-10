@@ -713,15 +713,39 @@ if (sideNavTop) {
       { key: "kalender", icon: "", label: "Kalender" },
       { key: "lemari-baju", icon: "", label: "Lemari Baju & Kostum" },
       { key: "tips-trik", icon: "", label: "Tips & Trik" },
-      { key: "papan-peringkat", icon: "", label: "Papan Peringkat", sep: "PAPAN PERINGKAT" },
-      { key: "fitur-1-4", icon: "", label: "Fitur Baru v1.4.1", sep: "VERSI 1.4" },
-      { key: "change-log", icon: "", label: "Change Log", sep: "LOG VERSI" }
+      { key: "papan-peringkat", icon: "", label: "Papan Peringkat" },
+      { key: "fitur-1-4", icon: "", label: "Fitur Baru v1.4.1" },
+      { key: "change-log", icon: "", label: "Change Log" }
     ];
+    const byKey = Object.fromEntries(items.map((it) => [it.key, it]));
     const cur = currentPageKey();
-    sideNav.innerHTML = items.map((it) =>
-      (it.sep ? `<div class="nav-sep">${it.sep}</div>` : "") +
-      `<a class="nav-link${it.key === cur ? " active" : ""}" href="${pageFile(it.key)}"><span>${it.icon}</span>${escapeHtml(it.label)}</a>`
-    ).join("");
+    const groups = [
+      { label: "Panduan", keys: ["beranda", "daftar-npc-pelanggan", "quest-level", "cerita-utama", "epilog"] },
+      { label: "Cerita & Warga", keys: ["quest-warga", "daftar-kejadian-acak", "karakter-kasbon"] },
+      { label: "Warung", keys: ["daftar-harga", "daftar-upgrade", "kalender"] },
+      { label: "Main", keys: ["panduan-mini-game", "lemari-baju", "tips-trik"] },
+      { label: "Versi", keys: ["fitur-1-4", "change-log"] }
+    ];
+    const linkItem = (k) => `<a class="nav-link${k === cur ? " active" : ""}" href="${pageFile(k)}"><span></span>${escapeHtml(byKey[k].label)}</a>`;
+    sideNav.innerHTML = groups.map((g) =>
+      `<div class="nav-group${g.keys.includes(cur) ? " has-active" : ""}">` +
+      `<button type="button" class="nav-btn" aria-expanded="false" aria-haspopup="true">${escapeHtml(g.label)}<span class="nav-caret" aria-hidden="true">▾</span></button>` +
+      `<div class="nav-menu">${g.keys.map(linkItem).join("")}</div></div>`
+    ).join("") + `<a class="nav-link nav-direct${cur === "papan-peringkat" ? " active" : ""}" href="${pageFile("papan-peringkat")}"><span></span>Papan Peringkat</a>`;
+    sideNav.querySelectorAll(".nav-group").forEach((grp) => {
+      const btn = grp.querySelector(".nav-btn");
+      btn.addEventListener("click", () => {
+        const open = grp.classList.contains("open");
+        sideNav.querySelectorAll(".nav-group.open").forEach((g) => { g.classList.remove("open"); g.querySelector(".nav-btn").setAttribute("aria-expanded", "false"); });
+        if (!open) { grp.classList.add("open"); btn.setAttribute("aria-expanded", "true"); }
+      });
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".nav-group")) sideNav.querySelectorAll(".nav-group.open").forEach((g) => { g.classList.remove("open"); g.querySelector(".nav-btn").setAttribute("aria-expanded", "false"); });
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") sideNav.querySelectorAll(".nav-group.open").forEach((g) => { g.classList.remove("open"); g.querySelector(".nav-btn").setAttribute("aria-expanded", "false"); });
+    });
 
     const currentH2 = headings.find((h) => PAGE_MATCH[cur] && PAGE_MATCH[cur](h));
     const h3s = [];
@@ -868,6 +892,7 @@ if (sideNavTop) {
   }
 
   function setupMobileNav() {
+    if (sidebar && menuBtn && menuBtn.parentElement !== sidebar) sidebar.appendChild(menuBtn);
     if (!menuBtn || !sidebar || !backdrop) return;
     menuBtn.addEventListener("click", () => {
       sidebar.classList.toggle("open");
