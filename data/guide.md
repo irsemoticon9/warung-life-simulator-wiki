@@ -3808,39 +3808,9 @@ Mayoritas bayar sendiri tanpa perlu ditagih.
 
 ### Buku Hutang
 
-Catatan kuning di kamar Pak Misran. Isinya kolom Nama, Jumlah, Tgl, dan Keterangan.
+- Cara kerja kasbon, jatuh tempo, penagihan, dan isi Buku Hutang lengkapnya ada di **bab 7 (Karakter Kasbon)**.
 
-- Janji bayar 12 Nov: belum jatuh tempo.
-- Mau datang bayar: sudah janji datang setelah ditagih.
-- Telat 3 hari!: lewat janji dan belum ditagih.
-- Lunas 13 Nov: sudah dibayar penuh.
-- Diikhlaskan: utang dihapus, uang tidak kembali.
-- Pindah rumah, hilang: pembeli tanpa nama kabur, utang hangus permanen.
-
-### Efek ke hubungan
-
-- Kasih kasbon: akrab +4 dan dapat ulasan bintang 5.
-- Tolak kasbon: akrab -6, dan tipe pembeli itu 65% lebih jarang datang selama 7 hari.
-- Tagih tegas: akrab -3 untuk warga bernama, dan 30% peluang dapat ulasan jelek ("ditagih kayak debt collector").
-- Lunasi penuh setelah ditagih: akrab -2. Cicil: +2. Ikhlaskan: +6.
-
-### Tips kasbon
-
-- Kasbon bagus untuk menarik pelanggan, bukan untuk menambal kas. Uang keluar dulu, baru kembali 1-2 hari kemudian.
-- Jangan biarkan 4 slot utang aktif penuh. Selama penuh, permintaan kasbon lain otomatis tidak muncul.
-- Pembeli tanpa nama dengan belanja Rp50.000 ke atas adalah risiko terbesar. Kalau mau aman, tolak yang nominalnya besar.
-- Tagih di hari telat pertama, jangan menunggu. Tagihan ketiga pasti berhasil, dan gaya tegas paling cepat.
-- Warga bernama tidak bisa "pindah rumah", jadi utang mereka selalu bisa dikejar sampai lunas.
-
-## 8. Daftar Harga
-
-Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jual = harga jual ke pelanggan.
-
-### 8.1 Harga Barang
-
-
-| Nama Barang | Modal | Jual | Keuntungan | Peluang |
-|---|---|---|---|---|
+---|---|---|---|---|
 | <img class="ikon" src="assets/img/game/barang/mi-goreng.webp" alt=""> Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
 | <img class="ikon" src="assets/img/game/barang/mi-rebus.webp" alt=""> Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
 | <img class="ikon" src="assets/img/game/barang/minyak-goreng.webp" alt=""> Minyak goreng 1 L → **Minyak Segitiga Emas 1L** | Rp18.750 | Rp20.000 | Rp1.250 | 6 |
@@ -4565,11 +4535,16 @@ Tips dari komunitas, dikumpulkan dari [posting Threads](https://www.threads.com/
 ### Tips Umum
 
 - **Fokus upgrade**: beli etalase (level 1) dan kipas (level 2) dulu untuk meningkatkan pelanggan.
-- **Stok**: selalu isi stok barang yang laris (mie goreng, teh botol, air mineral, ciki).
+- **Stok**: selalu isi stok barang yang laris (mie goreng, Granita Teh Tarik, air mineral, ciki).
 - **Reputasi**: bantu warga untuk meningkatkan reputasi dan mendapat ulasan bintang 5.
 - **Iklan**: aktifkan iklan untuk mendapat bonus (x2 ikan, dll). Mode pengembang bisa dimatikan dengan kode khusus.
 - **Pindah HP**: progress bisa dipindah ke HP baru lewat kode transfer. Pembelian "Tanpa Iklan" ikut pindah (diverifikasi ke toko). Kalau belum ikut, buka game sekali di HP lama (versi terbaru, dengan internet) lalu buat kode lagi, atau tekan "Pulihkan Pembelian" kalau memakai akun Google yang sama.
 - **Hemat energi**: jangan mancing tiap hari (tiap lempar **−5%** sejak v1.4.1); petik buah tidak memakai energi, jadi aman diulang. Ngopi (+30%) dan makan mi rebus (+30%) bisa dipakai di hari yang sama.
+- **Pak Misran nyangkut?** Di luar warung Pak Misran bisa nyangkut saat jalan-jalan. Menu jeda > Pengaturan > **"Pak Misran nyangkut? Pindahkan"**.
+- **Tombol uang selalu konfirmasi**: semua tombol yang mengeluarkan uang bertanya dulu (**Batal / Ya, bayar**), jadi uang tidak hilang karena kepencet.
+- **Suara terpisah**: atur Musik, Efek Suara, dan Suara Sekitar sendiri-sendiri di Pengaturan.
+- **Isi Tas bisa dibuang**: pilih barangnya, tentukan jumlahnya, lalu ketuk **Buang**.
+- **Mini-game bisa dijeda**: semua mini-game punya tombol **Jeda**.
 
 ### Iklan Harian
 
@@ -4583,7 +4558,7 @@ Iklan dipakai di beberapa tempat. Kalau sudah punya **Tanpa Iklan**, semua aksi 
 | Kurir Instan | 1 iklan | Gratis 2 hari: hari ini dan besok |
 | Upgrade | Maksimal 6 iklan per upgrade, tidak untuk etalase | Diskon 10% per iklan |
 | Promosi warung | Bisa tiap 2 hari (jeda 2 hari) | Pembeli **+20%** selama 2 hari |
-| Hasil mini-game | 1 iklan di layar hasil | Hasil tangkapan ×2 |
+| Hasil mini-game | 1 iklan di layar hasil | Hasil tangkapan ×2 (kecuali ikan dewa & Mustika Naga) |
 | Ganti nama warung | Gratis untuk pertama kali, setelah itu iklan | Nama warung berubah |
 
 Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon naik jadi 30% setelah 30 hari di satu level, dan 40% saat level sudah macet. Mulai v1.2, potongan harga upgrade dari iklan dibatasi **paling banyak 60%**.
@@ -4593,7 +4568,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - **Level 1-3**: fokus jual barang warung, jangan terlalu banyak upgrade.
 - **Level 4-6**: tambah upgrade (spanduk, bangku, QRIS), mulai jual hasil alam.
 - **Level 7-9**: upgrade mahal (CCTV, genset, TV), fokus reputasi tinggi.
-- **Level 10**: WiFi gratis, maksimalkan semua.
+- **Level 10**: WiFi terbuka di level ini. Sesudahnya Level 11 masih "Coming Soon" — kejar endgame-nya: kios milik sendiri (bab 3) dan Naik Haji Plus di Wishlist (mulai Level 6).
 
 ### Tips Quest Warga
 
@@ -4650,13 +4625,6 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - Piala tampil di **lemari piala** di kamar dan di papan peringkat.
 - Lemari baju berisi **6 kostum**: bawaan, kaos & sarung, batik Mega Mendung, Kemeja Discord, Juragan Emas, koko putih. Cara buka tiap kostum ada di bab 15.
 
-### Tips Save & Akun
-- Tautkan akun Google untuk simpanan aman di cloud (bonus Rp100.000). Di iPhone bisa juga Masuk dengan Apple.
-- Cloud tidak akan menimpa simpanan di HP yang lebih maju. Ada kartu perbandingan sebelum memilih.
-- Jangan hapus game untuk update, cukup tekan Update di toko.
-- Simpanan cadangan otomatis, tidak hilang walau tertutup paksa.
-- Pulihkan simpanan lama dari Load Save jika simpanan rusak.
-
 ### Tips Pembayaran (v1.3.1)
 - Pembayaran yang belum lunas kini membuka panduan bayar di game. Pilih **QRIS**, **Transfer bank (VA)**, atau **Indomaret / Alfamart** untuk melihat langkahnya.
 - Paling aman dan langsung aktif: **DANA, GoPay, OVO, ShopeePay, pulsa, kartu**.
@@ -4669,11 +4637,8 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 ### Tips Supporter
 - Dukung developer untuk dapat Lencana ★ Pendukung Awal dan nama emas di papan peringkat.
 - Pembeli Tanpa Iklan dapat Gelar ★ Warga Baik Hati.
-- Dukungan Rp100.000 dapat Gelar ★ Warga Peduli (platinum).
+- Dukungan besar Rp99.000 dapat Gelar ★ Warga Peduli (platinum).
 
-- **Mancing**: lemparkan jauh untuk peluang ikan langka lebih tinggi. Iklan x2 menggandakan jumlah.
-- **Petik buah**: pilih pohon yang matang. Kelapa dari pohon kelapa, bukan dari mini-game.
-- **Energi**: mancing **−5%** per lempar, petik buah gratis. Selang-seling agar tidak kehabisan energi.
 
 ### Belanja Grosir (Haji Maman)
 
@@ -4693,6 +4658,8 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 ### Save & Akun (Cloud)
 
 Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan di HP baru. Di v1.0 fiturnya diperluas: akun Apple/Google di iPhone, proteksi simpanan yang lebih maju, dan menu utama yang lebih jelas.
+
+- Jangan hapus game untuk update, cukup tekan Update di toko aplikasi.
 
 ### Kode Warung & Cadangan Otomatis (v1.2)
 
@@ -4715,7 +4682,7 @@ Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan 
 
 ### Pulihkan Simpanan Lama
 - Load Save > Pulihkan simpanan lama: kembalikan warung dari cadangan yang masih ada di HP
-- Slot-based: Slot %d, simpanan rusak bisa dipulihkan dari slot lain
+- Slot-based: simpanan yang rusak di satu slot bisa dipulihkan dari slot lain
 
 ### Akun di iPhone (v1.0)
 
@@ -4733,7 +4700,6 @@ Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan 
 - Tombol **MULAI** hanya muncul untuk pemain yang belum punya simpanan; kalau sudah pernah main, tombolnya **LANJUTKAN**.
 - Mau main baru di slot lain: lewat **Load Save**, pilih slot kosong bertanda **"+ Main baru di sini"**.
 - Slot yang rusak tidak lagi tampil kosong saja: muncul dialog dengan pilihan **pulihkan dari cloud** atau kirim laporan lewat form bantuan.
-- Pilihan penjaga sekarang berlabel **Season 1** (Pak Misran, Level 1-10) dan **Season 2** (Bu Eni, Level 11-20).
 - Simpanan dari game versi lama tidak bisa dibuka (harus update game dulu)
 
 ### Penjaga Ibu (Season 2)
@@ -4751,58 +4717,6 @@ Season 2 memakai penjaga **Bu Eni** sebagai pengganti tokoh utama (label Season 
 - Data di HP lama tidak dihapus
 - Simpanan di HP lama tetap dicadangkan
 - "Tanpa Iklan" ikut pindah (diperiksa ke toko)
-
-### Tips
-- Jangan hapus game untuk update, cukup tekan Update di toko aplikasi
-- Simpanan aman dengan cadangan otomatis
-- Kalau simpanan rusak, coba slot lain di Load Save
-
-### Kalkulator di HP (v1.0)
-
-Aplikasi baru di HP: **Kalkulator**. Berguna untuk menghitung kembalian, total belanja, atau bagi hasil tanpa keluar game.
-
-- Operasi dasar: tambah, kurang, kali, bagi, dan persen.
-- Angka sampai 15 digit, dengan tombol **00** dan **000** supaya cepat mengetik nominal besar.
-- Layar menampilkan rumus yang sedang diketik, jadi tidak mudah lupa urutan hitungannya.
-
-### Kemudahan Lain v1.0
-
-- **Peringkat di HP** langsung membuka papan lebar (tidak perlu langkah tambahan).
-- **Nota pesanan** tidak lagi bergetar/bergeser saat disentuh. Posisinya dikunci supaya barang di bawahnya tetap bisa diklik.
-- **Kurir yang macet** otomatis diterima setelah 12 detik, jadi kiriman tidak tertahan lama.
-- Keluhan "kemahalan" bisa dimatikan sehari (lihat bagian Ulasan & Bintang).
-
-### Kemudahan Lain v1.2
-
-- **Lemari baju** di kamar: dekati lemari, lalu ketuk **Lemari baju**. Isinya terbagi **Baju bawaan**, **Hadiah tester**, dan **Segera hadir**. Pilih baju lalu ketuk **Pakai**; yang sedang dipakai bertanda **Dipakai**. Enam kostum bisa dipakai (baju bawaan, kaos & sarung, batik Mega Mendung, Kemeja Discord, baju Juragan Emas, koko putih) dan piala mingguan tampil di lemari yang sama. Cara buka tiap kostum ada di bab 15 (Lemari Baju).
-- **Pak Misran nyangkut** saat jalan-jalan? Menu jeda > Pengaturan > **"Pak Misran nyangkut? Pindahkan"**.
-- **Semua tombol yang mengeluarkan uang** bertanya dulu (**Batal / Ya, bayar**), jadi uang tidak hilang karena kepencet.
-- **Pengaturan suara terpisah**: Musik, Efek Suara, dan Suara Sekitar.
-- **Isi Tas bisa dibuang**: pilih barangnya, tentukan jumlahnya, lalu ketuk **Buang**.
-- **Mini-game bisa dijeda** dengan tombol **Jeda**.
-- **Tampilan emas** untuk pop up, naik level, hasil misi, dan menu utama. Ikon aplikasi di HP tampil baru: lebih cerah, mengilap, berbayang.
-- **Saldo QRIS** tampil di layar warung dan layar utama HP.
-- **Belanja Online** lebih lega; panel Stok dengan daftar panjang tidak lagi terpotong di layar HP.
-- **Barang pesanan sesudah warung tutup**, atau dari HP saat jalan-jalan, tetap diantar kurir.
-- **Motor cicilan** tidak langsung disita kalau matel belum sempat menagih karena hujan atau Pak Misran sakit.
-- **Ikan dan buah** yang sudah didapat tetap masuk Tas walau game tertutup di tengah mini-game.
-- Cerita **Takjil Masjid** dan **Agus Pulang** tetap bisa diselesaikan walau tanggalnya sudah lewat; kalau uang belum cukup, selalu ada pilihan **Nanti dulu**.
-- **Misi di panel kiri bisa diketuk** untuk melihat lokasi warga: gambar tempatnya, hari, jam, dan apakah orangnya bisa ditemui sekarang.
-- **Panel Misi** tidak lagi menutupi Belanja Online, warga tidak membeli dagangannya sendiri, dan tanda "!" tidak muncul di tempat kosong.
-- Game tidak lagi keluar sendiri di beberapa HP (Infinix Note 40 Pro 5G, Redmi Note 14 5G, POCO M7 Pro 5G) dan saat berpindah tempat.
-
-### Kemudahan Lain v1.3
-
-- **Pagi lebih panjang**: Pak Misran bangun **05.00**, Pasar buka **05.00**, dan energi baru berkurang **07.00**. Waktu 05.00-07.00 bisa dipakai ke pasar, keliling kampung, atau kerja sampingan tanpa biaya energi.
-- **Sholat tahajud & Doa Malam Ini**: seminggu sekali Pak Misran bangun pukul 03.00 dan memilih satu doa (lihat bagian Kalender).
-- **Motor ke Pasar**: gratis, ±15 menit, motor diparkir di depan lapak Bu Ida dan bisa dinaiki pulang.
-- **Titipan roti dan jamu** yang habis diantar sales lebih cepat, jadi pembeli tidak menunggu lama.
-- **Obrolan baru** dari tetangga dan **Grup Warga RT 05**.
-- **Adu Laris** tampil baru: duel melawan pemain asli, bisa kapan saja, **10 kali sehari**.
-- **Kios milik sendiri bisa dibuka lagi** sesudah ditutup, sampai pukul 24.00.
-- **Papan Peringkat lebih adil**: warung dengan data tidak wajar atau hasil suntik uang dikeluarkan; Kode Warung dan Kode Pindah HP tampil tersamar.
-- **Tanpa Iklan dan Dukung Kami** lebih jarang gagal. Kalau pembayaran ditolak Google Play, game menyarankan mencoba metode pembayaran lain.
-- **Kalender Hadiah** tidak terkunci lagi; layar hitam sesudah menonton iklan dan game yang keluar sendiri di beberapa HP diperbaiki.
 
 ---
 
