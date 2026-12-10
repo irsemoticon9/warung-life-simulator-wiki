@@ -323,6 +323,248 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
   - **Warga:** Tahun baru lagi. Semoga Nenek masih sehat lihat tahun depan, Nak. / **Pak Misran:** Aamiin, Nek. Sehat terus, ya.
 
 
+### Obrolan Warga Sehari-hari
+
+Obrolan biasa yang keluar saat kamu mengobrol dengan warga di jalan, masing-masing sesuai jamnya (yang ada keterangan *(pagi)*, *(siang)*, dan sebagainya hanya muncul di jam itu; yang tanpa keterangan bisa muncul kapan saja). Kalau lagi ada obrolan sesudah quest, hari besar, atau hujan, yang itu yang didahulukan — obrolan sehari-hari ini muncul kalau tidak ada yang lain.
+
+- **Dimas (pelajar):**
+  - **Warga:** Pak Misran! Besok ulangan matematika, doain ya, Pak. / **Pak Misran:** Belajar yang rajin, Dimas. Nanti kalau nilainya bagus, mampir ke warung, Bapak kasih es teh.
+  - **Warga:** Wah, Pak, kemarin saya lihat foto Agus di media sosial. Katanya kuliahnya lancar ya? / **Pak Misran:** Alhamdulillah. Kamu juga nanti harus kuliah, ya.
+  - **Warga:** Pak, mi instan rasa soto masih ada stoknya? Nanti sore saya mau beli. / **Pak Misran:** Insyaallah ada. Datang saja ke warung. *(pagi, siang)*
+  - **Warga:** Malam, Pak. Disuruh Ibu beli telur, habis ini langsung belajar buat ulangan. / **Pak Misran:** Pintar. Jangan begadang, ya, Dimas. *(malam)*
+  - **Warga:** Pagi, Pak Misran! Berangkat sekolah dulu, nanti telat dimarahi Bu Guru. / **Pak Misran:** Hati-hati di jalan, Dim. Belajar yang rajin. *(pagi)*
+  - **Warga:** Pak, tadi di kelas Bu Guru nanya cita-cita. Saya jawab mau jadi programmer game! / **Pak Misran:** Wah, hebat, Dimas. Nanti bikin game warung, ya. *(siang, sore, malam)*
+  - **Warga:** Habis latihan futsal, Pak. Haus banget, es teh di warung masih ada? / **Pak Misran:** Masih, Dim. Mampir saja, Bapak bikinkan. *(sore)*
+  - **Warga:** Pak Misran, kata Ibu warung Bapak paling murah sekampung. Bener nggak, Pak? / **Pak Misran:** Hehe, Bapak usahakan harganya tetap ramah, Dim.
+  - **Warga:** Pak, saya lagi cari sinyal. Di rumah susah buat ngerjain tugas online. / **Pak Misran:** Di depan masjid biasanya bagus, Dim. Jangan lama-lama, ya. *(malam)*
+  - **Warga:** Pak, di sekolah ada pemilihan ketua OSIS. Saya jadi tim sukses, hehe. / **Pak Misran:** Kampanye yang jujur, ya, Dim. Jangan bagi-bagi permen buat suara. *(siang, sore, malam)*
+  - **Warga:** Pak, kata guru PR matematikanya gampang. Saya kerjakan dari maghrib sampai ketiduran. / **Pak Misran:** Hahaha, semangat, Dimas.
+- **Pak Rudi (kantoran):**
+  - **Warga:** Wah, Pak Misran jalan-jalan juga. Saya baru pulang kantor, macet sekali di jalan raya. / **Pak Misran:** Istirahat dulu, Pak Rudi. Jangan lupa ngopi. *(sore, malam)*
+  - **Warga:** Pak, warungnya sudah bisa bayar pakai QRIS belum? Saya jarang pegang uang tunai. / **Pak Misran:** Lagi saya usahakan, Pak. Doakan warungnya makin maju.
+  - **Warga:** Kerja di kota itu capek, Pak. Kadang iri lihat Bapak, kerjanya dekat rumah. / **Pak Misran:** Ah, sama saja, Pak. Yang penting halal dan disyukuri.
+  - **Warga:** Pagi, Pak! Mau berangkat kerja, buru-buru nih, takut kesiangan. / **Pak Misran:** Hati-hati di jalan, Pak Rudi. Semoga lancar. *(pagi)*
+  - **Warga:** Pak Misran, bos saya di kantor suka kerupuk kampung. Di sini masih jual? / **Pak Misran:** Sekarang sudah tidak, Pak Rudi. Coba ke warung Bu Ida, kerupuknya renyah.
+  - **Warga:** Lembur lagi hari ini, Pak. Untung besok libur. / **Pak Misran:** Istirahat yang cukup, Pak Rudi. Kesehatan nomor satu. *(malam)*
+  - **Warga:** Anak saya minta dibelikan sepeda, Pak. Harus nabung dulu nih. / **Pak Misran:** Sedikit-sedikit lama-lama jadi bukit, Pak.
+  - **Warga:** Pak, titip pesan ke Kang Asep, besok saya mau diantar ke stasiun pagi-pagi. / **Pak Misran:** Siap, nanti saya sampaikan, Pak Rudi. *(pagi)*
+  - **Warga:** Di kantor lagi ramai bahas berita politik, Pak. Saya mah pusing, mending mikirin cicilan. / **Pak Misran:** Hehe, yang penting kita rukun, Pak Rudi. Beda pilihan biasa. *(sore, malam)*
+  - **Warga:** Pak, rapat kantor tadi dua jam. Kesimpulannya: rapat lagi minggu depan. / **Pak Misran:** Hahaha, kerja keras, ya, Pak Rudi.
+- **Kang Asep (ojek):**
+  - **Warga:** Punten, Pak Misran! Lagi nunggu orderan nih, sepi dari tadi. / **Pak Misran:** Sabar, Kang Asep. Rezeki mah sudah ada yang ngatur.
+  - **Warga:** Pak, kalau ada yang mau pesan antar dari warung, kabari saya saja ya. / **Pak Misran:** Siap, Kang. Nanti saya simpan nomornya.
+  - **Warga:** Bensin naik lagi, Pak. Pusing saya. / **Pak Misran:** Iya, Kang. Semua serba naik. Kita sama-sama berhemat saja.
+  - **Warga:** Malam-malam begini orderan malah ramai, Pak. Orang pada malas keluar rumah. / **Pak Misran:** Alhamdulillah, Kang. Tapi jangan lupa istirahat. *(malam)*
+  - **Warga:** Pak, tadi ada penumpang turis, nanya jalan ke Kebun Raya. Saya jawab pakai bahasa Inggris campur Sunda, hehe. / **Pak Misran:** Hahaha, yang penting sampai, Kang Asep. *(siang, sore, malam)*
+  - **Warga:** Cuaca cerah begini orderan biasanya ramai, Pak. Doakan, ya. / **Pak Misran:** Aamiin. Hati-hati di jalan, Kang. *(pagi, siang, sore)*
+  - **Warga:** Pagi, Pak! Sudah sarapan belum? Saya baru beli nasi kuning. / **Pak Misran:** Sudah, Kang. Selamat makan. *(pagi)*
+  - **Warga:** Motor saya sudah sepuluh tahun, Pak. Masih kuat, kayak Bapak, hehe. / **Pak Misran:** Hahaha, bisa saja Kang Asep.
+  - **Warga:** Katanya harga BBM mau naik lagi, Pak. Kalau jadi, tarif ojek terpaksa naik juga. / **Pak Misran:** Semoga pemerintah ingat orang kecil, Kang Asep.
+  - **Warga:** Pak, tadi penumpang minta ngebut. Pas sampai, dompetnya ketinggalan di rumah. Balik lagi, deh. / **Pak Misran:** Hahaha, ongkosnya jadi dobel, Kang.
+- **Bu Ida (ibu_rumah_tangga):**
+  - **Warga:** Baru pulang dari pasar, Pak. Kaki pegal, dari subuh berdiri jaga lapak buah. / **Pak Misran:** Istirahat, Bu Ida. Besok pasar lagi, kan? *(malam)*
+  - **Warga:** Tadi di pasar mangga laku keras, Pak. Alhamdulillah, ada lebihnya buat jajan anak. / **Pak Misran:** Alhamdulillah, Bu. Rezeki anak soleh. *(malam)*
+  - **Warga:** Hari ini pasar libur, Pak. Selasa sama Kamis saya di rumah, beres-beres sama nyuci. / **Pak Misran:** Pantas ketemu di kampung, Bu Ida. Biasanya di pasar terus. *(pagi, siang, sore)*
+  - **Warga:** Saya jualan buah di pasar sudah dua puluh tahun, Pak. Dari zaman masih gendong anak sulung. / **Pak Misran:** Wah, lama sekali, Bu. Pantas langganannya banyak.
+  - **Warga:** Pak Misran, kalau dapat ikan atau buah, jual ke saya saja di pasar. Harganya saya kasih yang pantas. / **Pak Misran:** Siap, Bu Ida. Nanti saya naik angkot ke sana.
+  - **Warga:** Angkot ke pasar sekarang dua ribu, Pak. Dulu masih lima ratus perak. / **Pak Misran:** Semua naik, Bu. Yang penting dagangannya laku.
+  - **Warga:** Pak, anak saya belum tidur, minta susu. Untung warung Bapak masih buka. / **Pak Misran:** Hehe, namanya juga anak-anak, Bu Ida. *(malam)*
+  - **Warga:** Di pasar banyak yang nanya, warung Pak Misran itu yang di depan masjid, ya? Saya bilang iya, orangnya baik. / **Pak Misran:** Wah, makasih promosinya, Bu Ida.
+  - **Warga:** Pak Misran, alpukat yang kemarin manis sekali. Pembeli di pasar sampai nanya kebunnya di mana. / **Pak Misran:** Alhamdulillah, Bu Ida. Nanti saya petik lagi kalau sudah matang.
+  - **Warga:** Pagi, Pak. Mau ke pasar dulu, angkot pertama sudah lewat belum? / **Pak Misran:** Sebentar lagi, Bu. Biasanya jam enam lewat sedikit. *(pagi)*
+  - **Warga:** Anak saya yang paling kecil mulai sekolah, Pak. Rumah jadi sepi kalau pagi. / **Pak Misran:** Nanti juga kangen ramainya, ya, Bu.
+  - **Warga:** Pak, tadi di pasar ada yang nawar mangga sampai lebih murah dari modal saya. Saya kasih saja, nawarnya serius banget. / **Pak Misran:** Hahaha, Bu Ida terlalu baik.
+- **Ucup (anak):**
+  - **Warga:** Pak Misran! Pak Misran! Ada permen yang bisa jadi peluit nggak? / **Pak Misran:** Hahaha, coba nanti cari di warung, Cup.
+  - **Warga:** Aku tadi main layangan di sawah, Pak. Layanganku putus... / **Pak Misran:** Wah, sayang sekali. Lain kali benangnya yang kuat, ya. *(siang, sore)*
+  - **Warga:** Pak, kalau sudah besar aku mau punya warung kayak Bapak! / **Pak Misran:** Bagus itu, Cup. Tapi sekolah dulu yang pintar.
+  - **Warga:** Ucup disuruh Nenek beli obat nyamuk, Pak. Nyamuknya banyak banget. / **Pak Misran:** Cepat pulang, Cup. Sudah malam. *(malam)*
+  - **Warga:** Pagi, Pak Misran! Ucup mau bantu Nenek jemur rengginang. / **Pak Misran:** Rajin sekali, Cup. Salam buat Nenek. *(pagi)*
+  - **Warga:** Pak Misran, Ucup bisa hitung sampai seratus! Mau dengar? / **Pak Misran:** Wah, pintar. Nanti di warung hitung permen, ya.
+  - **Warga:** Pak, Ucup lihat kupu-kupu kuning besar di kebun! Mau ditangkap tapi kabur. / **Pak Misran:** Biarkan terbang, Cup. Kasihan kupu-kupunya. *(siang, sore)*
+  - **Warga:** Pak, Neo kucingnya Mba Giska tadi tidur di atas motor Kang Asep, hihi. / **Pak Misran:** Hahaha, Neo memang suka tempat yang hangat.
+  - **Warga:** Ucup lapar, Pak. Uang jajannya tinggal seribu... / **Pak Misran:** Seribu bisa dapat permen dua, Cup. Mampir ke warung. *(siang, sore)*
+  - **Warga:** Pak Misran, tadi ayam Abah Karta ngejar Ucup sampai ke sekolah! / **Pak Misran:** Hahaha, makanya jangan godain ayamnya, Cup.
+- **Nenek Sumi (nenek):**
+  - **Warga:** Eh, Nak Misran. Nenek mau ke pengajian dulu, ini sudah telat sedikit. / **Pak Misran:** Hati-hati di jalan, Nek. Pelan-pelan saja. *(pagi, sore)*
+  - **Warga:** Sudah makan belum, Nak? Jangan kerja terus, nanti sakit. / **Pak Misran:** Sudah, Nek. Terima kasih sudah mengingatkan.
+  - **Warga:** Dulu waktu kamu kecil, kamu sering jajan di warung almarhum suami Nenek. Sekarang malah kamu yang punya warung. / **Pak Misran:** Hehe, iya, Nek. Waktu cepat sekali berlalu.
+  - **Warga:** Nenek nggak bisa tidur, Nak. Jalan-jalan sebentar cari angin. / **Pak Misran:** Jangan jauh-jauh, Nek. Anginnya dingin, lho. *(malam)*
+  - **Warga:** Nak Misran, rengginang buatan Nenek laku nggak di warung? / **Pak Misran:** Laku keras, Nek. Pembeli suka sekali.
+  - **Warga:** Pagi-pagi begini enaknya jemur kasur, Nak. Mataharinya bagus. / **Pak Misran:** Betul, Nek. Jangan angkat yang berat-berat, ya. *(pagi)*
+  - **Warga:** Ucup itu nakal tapi baik hatinya, Nak. Persis kamu waktu kecil. / **Pak Misran:** Hehe, Nenek masih ingat saja. *(pagi, siang, sore)*
+  - **Warga:** Agus apa kabar, Nak? Nenek doakan kuliahnya lancar terus. / **Pak Misran:** Alhamdulillah sehat, Nek. Terima kasih doanya.
+  - **Warga:** Nenek sudah ikut pemilu dari zaman dulu, Nak. Yang penting jangan sampai ribut sama tetangga. / **Pak Misran:** Betul, Nek. Pilihan boleh beda, tetangga tetap saudara.
+  - **Warga:** Misran, kemarin Nenek mau telepon cucu. Ternyata yang Nenek pegang remote TV. / **Pak Misran:** Hahaha, sama-sama kotak, Nek.
+- **Neng Shinta (siswi):**
+  - **Warga:** Pagi, Pak Misran. Eh, maksudnya... halo, Pak! Hehe. / **Pak Misran:** Halo, Neng Shinta. Mau berangkat les? *(siang, sore)*
+  - **Warga:** Pak, pulsa di warung bisa beli yang lima ribuan nggak? / **Pak Misran:** Bisa, Neng. Mampir saja ke warung.
+  - **Warga:** Tugas kelompok banyak banget, Pak. Ini mau ke rumah teman. / **Pak Misran:** Semangat, Neng. Jangan pulang kemalaman, ya. *(siang, sore)*
+  - **Warga:** Pak, saya disuruh Ibu beli gula. Habis ini langsung pulang kok, sudah malam. / **Pak Misran:** Iya, Neng. Hati-hati di jalan. *(malam)*
+  - **Warga:** Pagi, Pak Misran! Hari ini ada upacara, saya jadi petugas bendera. / **Pak Misran:** Wah, keren. Semangat, Neng Shinta! *(pagi)*
+  - **Warga:** Pak, saya lagi nabung buat beli buku novel. Sudah setengah jalan! / **Pak Misran:** Mantap, Neng. Rajin baca bikin pintar.
+  - **Warga:** Pak Misran, tadi lomba baca puisi saya juara dua! / **Pak Misran:** Masyaallah, selamat, Neng Shinta! Bapak ikut bangga. *(sore)*
+  - **Warga:** Pak, buku tulis yang sampulnya kucing ada nggak di warung? / **Pak Misran:** Nanti Bapak cek, Neng. Kalau belum ada, Bapak pesankan.
+  - **Warga:** Pak, kucing tetangga tidur di keranjang sepeda Shinta. Shinta jadi telat, nggak tega bangunin. / **Pak Misran:** Hahaha, baik hati sekali, Neng.
+- **Mba Giska (giska):**
+  - **Warga:** Pagi, Pak Misran! Saya mau berangkat kerja ke kota, naik angkot di depan warung. / **Pak Misran:** Pagi, Mba Giska. Hati-hati di jalan, ya. *(pagi)*
+  - **Warga:** Pak, top-up DANA di warung bisa, kan? Biar nggak usah ke minimarket. / **Pak Misran:** Bisa, Mba. Mampir saja.
+  - **Warga:** Saya belum lama pindah dari kota ke Cianjur, Pak. Ngontrak di gang sini. Orang-orangnya ramah, ya. / **Pak Misran:** Alhamdulillah. Betah-betah di sini, Mba Giska.
+  - **Warga:** Di kota semua serba cepat, Pak. Di sini jam tujuh malam sudah sepi, saya masih belajar menyesuaikan, hehe. / **Pak Misran:** Lama-lama juga terbiasa, Mba. Enak, kok, hidup di kampung.
+  - **Warga:** Capek banget hari ini, Pak. Pengennya minum Granita Teh Tarik dingin terus tidur. / **Pak Misran:** Hehe, ada di warung, Mba. Masih dingin. *(sore, malam)*
+  - **Warga:** Pak, Neo tadi pagi bawa daun ke kamar saya. Katanya hadiah, kali ya, hehe. / **Pak Misran:** Hahaha, Neo sayang sama Mba Giska. *(siang, sore, malam)*
+  - **Warga:** Pak, jam segini di kota pasti masih macet. Di sini adem, enak. / **Pak Misran:** Itulah enaknya kampung, Mba. *(malam)*
+  - **Warga:** Saya mulai belajar masak sayur asem, Pak. Bahannya beli di warung Bapak semua. / **Pak Misran:** Wah, nanti kalau enak, bagi resepnya, Mba.
+  - **Warga:** Pak, di kota banyak demo soal harga naik. Di sini tenang, ya. / **Pak Misran:** Alhamdulillah, Mba. Semoga semua dapat jalan tengah. *(sore, malam)*
+  - **Warga:** Pak Misran, Neo tadi nyolong ikan asin di dapur, terus pura-pura tidur. / **Pak Misran:** Hahaha, pintar juga si Neo.
+- **Kang Fadil (santri_putih):**
+  - **Warga:** Assalamualaikum, Pak Misran. Habis setoran hafalan, alhamdulillah lancar. / **Pak Misran:** Waalaikumsalam. Masyaallah, semoga berkah ilmunya, Kang Fadil.
+  - **Warga:** Pak, nanti malam ada pengajian di pesantren. Bapak datang ya. / **Pak Misran:** Insyaallah, kalau warung sudah tutup. *(pagi, siang, sore)*
+  - **Warga:** Kami santri sering jajan di warung Bapak. Harganya ramah di kantong. / **Pak Misran:** Alhamdulillah. Belajar yang sungguh-sungguh, ya.
+  - **Warga:** Pak, baru selesai pengajian. Ngantuk, tapi lapar, hehe. / **Pak Misran:** Hehe, warungnya sudah tutup, Kang. Besok pagi mampir, ada mi rebus. *(malam)*
+  - **Warga:** Pak Misran, kalau sore saya mengajar ngaji anak-anak di masjid. Ucup juga ikut. / **Pak Misran:** Masyaallah, mulia sekali, Kang Fadil. *(pagi, siang)*
+  - **Warga:** Assalamualaikum, Pak. Habis subuh tadi kami kerja bakti di halaman pesantren. / **Pak Misran:** Waalaikumsalam. Rajin sekali santri sekarang. *(pagi)*
+  - **Warga:** Doakan saya, Pak. Bulan depan ujian hafalan juz tiga puluh. / **Pak Misran:** Insyaallah lancar, Kang. Bapak doakan.
+  - **Warga:** Pak, tadi saya kesiangan adzan subuh semenit. Satu kampung yang bangunin saya. / **Pak Misran:** Hahaha, untung banyak yang peduli, Kang.
+- **Kang Hasan (santri_hitam):**
+  - **Warga:** Assalamualaikum, Pak. Disuruh ustaz beli kertas sama spidol, di warung ada? / **Pak Misran:** Waalaikumsalam. Wah, belum ada, Kang Hasan. Nanti saya catat dulu. *(pagi, siang, sore)*
+  - **Warga:** Kemarin hujan deras, Pak. Atap asrama bocor sedikit, jadi kami gotong royong. / **Pak Misran:** Wah, semoga cepat beres ya, Kang.
+  - **Warga:** Pak Misran, salam dari Kiai. Katanya terima kasih sudah sering sedekah ke pesantren. / **Pak Misran:** Waalaikumsalam. Sampaikan salam balik, ya, Kang.
+  - **Warga:** Pak Misran, habis muraja'ah hafalan sama Kang Fadil. Alhamdulillah lancar. / **Pak Misran:** Masyaallah. Istirahat yang cukup, Kang. *(malam)*
+  - **Warga:** Pak, sandal saya ketuker lagi di masjid. Sekarang pakai yang kebesaran, hehe. / **Pak Misran:** Hahaha, nanti tukar lagi, Kang Hasan. *(siang, sore, malam)*
+  - **Warga:** Pak, santri baru banyak yang kangen rumah. Kadang saya ajak jajan ke warung. / **Pak Misran:** Bagus itu, Kang. Bapak kasih bonus permen nanti. *(siang, sore)*
+  - **Warga:** Pak Misran, kata Kiai, berdagang yang jujur itu ibadah. / **Pak Misran:** Betul, Kang. Itu yang Bapak pegang.
+  - **Warga:** Pak, sandal saya akhirnya ketemu! Dipakai kucing masjid buat tidur. / **Pak Misran:** Hahaha, kucingnya juga butuh alas, Kang.
+- **Mang Ujang (tukang):**
+  - **Warga:** Wah, Pak Misran! Saya lagi ngerjain rumah Pak Haji Rasyid, nambah kamar. / **Pak Misran:** Mantap, Mang Ujang. Jangan lupa istirahat, panas begini. *(pagi, siang, sore)*
+  - **Warga:** Pak, kopi sachet sama air mineral buat anak buah, nanti saya ambil di warung ya. / **Pak Misran:** Siap, Mang. Saya siapkan. *(pagi, siang)*
+  - **Warga:** Kalau warung Bapak mau direnovasi, panggil saya saja. Harga tetangga! / **Pak Misran:** Hahaha, nanti kalau sudah ada rezekinya, Mang.
+  - **Warga:** Baru pulang kerja, Pak. Badan pegal semua. / **Pak Misran:** Istirahat, Mang Ujang. Jangan lupa makan. *(malam)*
+  - **Warga:** Pak, semen sekarang mahal. Untung warung Bapak jual, nggak usah ke toko bangunan jauh. / **Pak Misran:** Iya, Mang. Biar warga gampang. *(pagi, siang, sore)*
+  - **Warga:** Cuaca bagus, Pak. Pas buat ngecor. Kemarin hujan terus, kerjaan tertunda. / **Pak Misran:** Alhamdulillah, Mang. Semoga cepat beres. *(pagi, siang)*
+  - **Warga:** Anak saya mau jadi insinyur, Pak. Katanya biar bisa nyuruh bapaknya, hehe. / **Pak Misran:** Hahaha, cita-cita mulia itu, Mang.
+  - **Warga:** Jalan ke desa sebelah rusak terus, Pak. Tiap musim kampanye dijanjikan diperbaiki, hehe. / **Pak Misran:** Hahaha, semoga kali ini benar ditepati, Mang. *(pagi, siang, sore)*
+  - **Warga:** Pak, saya disuruh betulin genteng bocor. Pas naik, malah hujan. Jadi saya yang kebocoran. / **Pak Misran:** Hahaha, hati-hati, Mang.
+- **Abah Karta (petani):**
+  - **Warga:** Alhamdulillah, Pak Misran. Padinya bagus tahun ini, sebentar lagi panen. / **Pak Misran:** Alhamdulillah, Abah. Semoga hasilnya melimpah.
+  - **Warga:** Airnya lagi lancar, saluran irigasi baru dibersihkan kemarin. / **Pak Misran:** Wah, enak kalau begitu, Abah.
+  - **Warga:** Nanti kalau panen, saya titip beras di warung Bapak, ya. Buat dijual. / **Pak Misran:** Boleh sekali, Abah. Nanti kita atur.
+  - **Warga:** Malam, Pak Misran. Baru pulang jaga air di sawah, takut diserobot sawah sebelah. / **Pak Misran:** Wah, kerja keras, Abah. Istirahat dulu. *(malam)*
+  - **Warga:** Pagi, Pak! Subuh-subuh tadi saya sudah di sawah. Udaranya segar. / **Pak Misran:** Masyaallah, rajin sekali, Abah. *(pagi)*
+  - **Warga:** Pak Misran, burung pipit lagi banyak. Orang-orangan sawah saya sampai nggak ditakuti. / **Pak Misran:** Hehe, ganti bajunya, Abah, biar baru lagi. *(pagi, siang, sore)*
+  - **Warga:** Sore-sore begini enaknya ngopi di saung, Pak. Mampir kalau sempat. / **Pak Misran:** Insyaallah, Abah. Saya bawa kopi sachet. *(sore)*
+  - **Warga:** Zaman dulu, Pak, sawah di sini sampai ke jalan raya. Sekarang tinggal sedikit. / **Pak Misran:** Iya, Abah. Semoga sawah Abah tetap lestari.
+  - **Warga:** Pupuk subsidi susah dicari, Pak. Petani kecil kayak Abah jadi kewalahan. / **Pak Misran:** Semoga ada jalan keluarnya, Abah. Petani itu tulang punggung negeri.
+  - **Warga:** Misran, orang-orangan sawah Abah sekarang dipakai burung buat nongkrong. Kalah wibawa. / **Pak Misran:** Hahaha, ganti bajunya, Bah, biar seram.
+- **Pak RT (pak_rt):**
+  - **Warga:** Pak Misran, jangan lupa malam Jumat giliran ronda, ya. Bawa kopi dari warung, hehe. / **Pak Misran:** Siap, Pak RT. Kopinya saya bawakan satu termos.
+  - **Warga:** Minggu depan kerja bakti bersihin selokan. Warga diminta kumpul jam tujuh pagi. / **Pak Misran:** Insyaallah saya ikut, Pak RT. Warung saya buka agak siang.
+  - **Warga:** Alhamdulillah kampung kita aman. Warung Bapak juga makin ramai, saya ikut senang. / **Pak Misran:** Berkat doa warga juga, Pak RT. Terima kasih.
+  - **Warga:** Malam, Pak Misran. Lagi keliling cek lingkungan. Aman semua, kan? / **Pak Misran:** Aman, Pak RT. Terima kasih sudah keliling. *(malam)*
+  - **Warga:** Pak Misran, tujuh belasan nanti kita bikin lomba balap karung. Warung Bapak jadi sponsor, ya, hehe. / **Pak Misran:** Boleh, Pak RT. Saya sumbang hadiah snack.
+  - **Warga:** Pagi, Pak. Data warga baru sudah saya catat. Mba Giska sekarang resmi warga sini. / **Pak Misran:** Alhamdulillah, makin ramai kampung kita. *(pagi)*
+  - **Warga:** Lampu jalan dekat pos ronda mati, Pak. Sudah saya laporkan ke kelurahan. / **Pak Misran:** Terima kasih, Pak RT. Biar warga aman pulang malam.
+  - **Warga:** Pak Misran, tahun depan ada pemilihan kepala desa. Calonnya sudah mulai pasang spanduk. / **Pak Misran:** Siapa pun yang terpilih, semoga amanah, Pak RT.
+  - **Warga:** Bansos bulan ini sudah cair, Pak. Tolong kalau ada warga yang belum dapat, kabari saya. / **Pak Misran:** Siap, Pak RT. Nanti saya tanya-tanya di warung.
+  - **Warga:** Pak Misran, grup WA RT ramai lagi. Ada yang kirim gambar bunga "selamat pagi" empat puluh kali. / **Pak Misran:** Hahaha, rajin sekali, Pak RT.
+- **Kang Dadan (kurir):**
+  - **Warga:** Pak Misran! Hari ini paket banyak banget, dari pagi belum duduk. / **Pak Misran:** Semangat, Kang Dadan. Mampir ngopi di warung kalau sempat.
+  - **Warga:** Belanjaan warung Bapak selalu saya bawa duluan, Pak. Takut stoknya kosong. / **Pak Misran:** Hatur nuhun, Kang. Pantas cepat datangnya.
+  - **Warga:** Gang di kampung ini sempit, Pak. Mobil bak harus pelan-pelan lewatnya. / **Pak Misran:** Iya, Kang. Hati-hati, banyak anak kecil main.
+  - **Warga:** Malam, Pak. Baru beres antar paket terakhir. Pegal semua badan. / **Pak Misran:** Istirahat, Kang. Besok masih panjang. *(malam)*
+  - **Warga:** Pak, tadi ada paket buat Mba Giska, isinya makanan kucing satu karung. Neo pasti senang. / **Pak Misran:** Hahaha, Neo makin gendut nanti. *(siang, sore)*
+  - **Warga:** Alhamdulillah cerah, Pak. Kalau hujan, kardusnya basah, pembeli komplain. / **Pak Misran:** Semoga cerah terus, Kang Dadan. *(pagi, siang, sore)*
+  - **Warga:** Pagi, Pak! Hari ini rute saya sampai pesantren. Ada titipan? / **Pak Misran:** Nggak ada, Kang. Hati-hati di jalan. *(pagi)*
+  - **Warga:** Pak, tadi alamat paketnya "rumah cat hijau dekat pohon mangga". Di gang itu catnya hijau semua. / **Pak Misran:** Hahaha, keliling kampung, ya, Kang.
+
+### Obrolan Varian NPC
+
+Pembeli dan pejalan kaki varian (seragam pramuka, kaos kuning, jilbab biru, dan sebagainya — daftar lengkapnya di subbab Varian NPC di atas) punya obrolan sendiri. Begitu bertemu varian, obrolannya menggantikan obrolan tipe asalnya, dan saat hujan pun mereka punya versi hujannya sendiri (masing-masing 1 percakapan per tipe dasar, ditandai *(hujan)*).
+
+- **Dimas (pelajar):**
+  - **Warga:** Pagi, Pak. Mau berangkat sekolah, takut telat. / **Pak Misran:** Hati-hati di jalan, Jang. Belajar yang rajin. *(pagi)*
+  - **Warga:** Baru pulang sekolah, Pak. Panas pisan di jalan. / **Pak Misran:** Mampir ke warung kalau haus, ada es teh. *(siang, sore)*
+  - **Warga:** Mau main bola di lapangan, Pak. Ikut nonton? / **Pak Misran:** Wah, Bapak jaga warung dulu. Main yang sportif, ya. *(sore)*
+  - **Warga:** Habis kerja kelompok di rumah teman, Pak. / **Pak Misran:** Langsung pulang, ya. Sudah malam. *(malam)*
+  - **Warga:** Pak, besok ada ulangan. Doain ya, Pak. / **Pak Misran:** Aamiin. Jangan lupa belajar, jangan main HP terus.
+  - **Warga:** Pak, warung Bapak buka sampai jam berapa? Mau beli buku tulis nanti. / **Pak Misran:** Sampai sore, Jang. Jangan kemalaman.
+  - **Warga:** Hari ini pulang cepat, Pak. Gurunya rapat. / **Pak Misran:** Bantu orang tua di rumah, Jang. Pahalanya besar. *(siang)*
+  - **Warga:** Malam, Pak. Habis les, perut keroncongan. / **Pak Misran:** Pulang makan dulu, Jang. *(malam)*
+  - **Warga:** Pak, sepatu saya basah kena genangan. / **Pak Misran:** Hati-hati, jalannya licin. Cepat pulang ganti baju. *(hujan)*
+
+- **Ucup (anak):**
+  - **Warga:** Pak Misran! Mau main layangan di sawah! / **Pak Misran:** Jangan dekat-dekat kabel listrik, ya. *(pagi, siang, sore)*
+  - **Warga:** Pak, tadi aku dapat nilai seratus! / **Pak Misran:** Wah, pinter pisan! Pertahankan, ya. *(siang, sore)*
+  - **Warga:** Pak, kucingnya Mba Giska lucu, ya. Aku pengen pelihara kucing. / **Pak Misran:** Bilang dulu sama Ibu, ya.
+  - **Warga:** Disuruh Ibu pulang, Pak. Sudah mau magrib. / **Pak Misran:** Iya, pulang dulu. Besok main lagi. *(sore, malam)*
+  - **Warga:** Pak, boleh nggak aku bantu jaga warung? / **Pak Misran:** Hehe, nanti kalau sudah besar, ya.
+  - **Warga:** Pak, lihat! Gigiku copot satu! / **Pak Misran:** Wah, sudah besar, ya. Jangan banyak makan permen. *(pagi, siang, sore)*
+  - **Warga:** Pak, mau main petak umpet? Aku jago ngumpet! / **Pak Misran:** Hehe, Bapak lagi kerja, main sama teman, ya. *(siang, sore)*
+  - **Warga:** Disuruh Mamah pulang sebelum magrib, Pak. / **Pak Misran:** Pintar. Cepat pulang, ya. *(sore)*
+  - **Warga:** Pak! Main hujan-hujanan seru, lho! / **Pak Misran:** Jangan lama-lama, nanti masuk angin. *(hujan)*
+
+- **Neng Shinta (siswi):**
+  - **Warga:** Pagi, Pak Misran. Mau berangkat sekolah. / **Pak Misran:** Pagi, Neng. Hati-hati nyeberangnya. *(pagi)*
+  - **Warga:** Baru pulang, Pak. Tadi ada latihan pramuka. / **Pak Misran:** Wah, rajin. Istirahat dulu di rumah. *(siang, sore)*
+  - **Warga:** Mau ke rumah teman, Pak, belajar bareng. / **Pak Misran:** Bagus. Jangan pulang kemalaman, ya. *(sore)*
+  - **Warga:** Pak, warungnya sekarang makin lengkap, ya. / **Pak Misran:** Alhamdulillah, Neng. Mampir kalau butuh apa-apa.
+  - **Warga:** Pak, di warung ada jepit rambut nggak? Punyaku hilang. / **Pak Misran:** Belum ada, Neng. Nanti Bapak catat.
+  - **Warga:** Pak, temen-temen bilang warung Bapak paling enak buat nongkrong. / **Pak Misran:** Boleh, asal jangan lupa belajar, Neng.
+  - **Warga:** Pagi, Pak. Hari ini ulangan bahasa Inggris. Deg-degan. / **Pak Misran:** Good luck, Neng! Pasti bisa. *(pagi)*
+  - **Warga:** Untung bawa payung, Pak. Hujannya deras. / **Pak Misran:** Iya, Neng. Jalan di pinggir, ya. *(hujan)*
+
+- **Pak Rudi (kantoran):**
+  - **Warga:** Pagi, Pak. Berangkat kerja dulu, takut macet di jalan raya. / **Pak Misran:** Mangga, hati-hati di jalan. *(pagi)*
+  - **Warga:** Baru pulang kerja, Pak. Capek pisan hari ini. / **Pak Misran:** Istirahat yang cukup, ya. *(sore, malam)*
+  - **Warga:** Pak, warungnya ada pulsa juga, kan? Nanti saya mampir. / **Pak Misran:** Ada. Paket data juga ada.
+  - **Warga:** Lagi istirahat kantor, Pak. Cari angin sebentar. / **Pak Misran:** Panas, ya. Mampir beli minum dingin. *(siang)*
+  - **Warga:** Kampung ini enak, Pak. Tenang, nggak kayak kota. / **Pak Misran:** Alhamdulillah. Betah-betah di sini, ya.
+  - **Warga:** Pak, saya baru dipromosikan. Mau traktir orang rumah, beli es krim di warung Bapak. / **Pak Misran:** Selamat, Pak! Semoga berkah. *(sore, malam)*
+  - **Warga:** Meeting online terus, Pak. Mata sampai perih. / **Pak Misran:** Istirahatkan matanya, Pak. Lihat yang hijau-hijau. *(siang, sore)*
+  - **Warga:** Akhirnya pulang juga. Jalan raya macet sekali tadi. / **Pak Misran:** Alhamdulillah sampai, Pak. Istirahat dulu. *(sore)*
+  - **Warga:** Pak, katanya pajak mau naik. Gaji sudah kepotong macam-macam. / **Pak Misran:** Sabar, Pak. Semoga dipakai buat yang bermanfaat.
+  - **Warga:** Hujan begini jalan raya pasti macet, Pak. / **Pak Misran:** Sabar, yang penting selamat. *(hujan)*
+
+- **Bu Ida (ibu_rumah_tangga):**
+  - **Warga:** Pagi, Pak. Mau ke pasar dulu, belanja sayur. / **Pak Misran:** Mangga, Bu. Kalau ada yang kurang, mampir ke warung. *(pagi)*
+  - **Warga:** Mumpung panas, mau jemur cucian, Pak. / **Pak Misran:** Iya, Bu. Cuacanya bagus hari ini. *(pagi, siang)*
+  - **Warga:** Mau jemput anak di sekolah, Pak. / **Pak Misran:** Mangga, Bu. Hati-hati. *(sore)*
+  - **Warga:** Pak, harga cabai lagi naik, ya. Pusing ibu-ibu. / **Pak Misran:** Iya, Bu. Semoga cepat turun lagi.
+  - **Warga:** Habis pengajian di masjid, Pak. / **Pak Misran:** Alhamdulillah. Hati-hati pulangnya, Bu. *(malam)*
+  - **Warga:** Pak, harga cabai di pasar naik lagi. Pusing masaknya. / **Pak Misran:** Iya, Bu. Pakai sambal sachet dulu, hehe.
+  - **Warga:** Pak, anak saya suka sekali jajan di warung Bapak. Katanya Bapaknya baik. / **Pak Misran:** Alhamdulillah, Bu. Salam buat anak-anak.
+  - **Warga:** Pagi, Pak. Habis antar anak sekolah, mau belanja sayur. / **Pak Misran:** Pagi, Bu. Sayurnya masih segar di warung. *(pagi)*
+  - **Warga:** Pak, katanya ada bantuan beras dari pemerintah. Bapak sudah dengar? / **Pak Misran:** Coba tanya Pak RT, Bu. Biasanya beliau yang mendata.
+  - **Warga:** Aduh, jemuran saya belum diangkat, Pak! / **Pak Misran:** Cepat, Bu, mumpung belum deras. *(hujan)*
+
+- **Kang Dadan (kurir):**
+  - **Warga:** Punten, Pak. Lagi cari alamat, rumah Pak RT di mana, ya? / **Pak Misran:** Lurus saja, Kang, rumah yang ada pos rondanya. *(pagi, siang)*
+  - **Warga:** Pak, warungnya buka sampai jam berapa? / **Pak Misran:** Sampai jam lima sore, Kang.
+  - **Warga:** Mau ronda nanti malam, Pak. Giliran saya. / **Pak Misran:** Wah, mantap. Jangan lupa bawa senter. *(sore, malam)*
+  - **Warga:** Lagi nunggu teman, Pak. Mau main futsal. / **Pak Misran:** Main yang seru, tapi jangan sampai cedera.
+  - **Warga:** Pak, alamat di kampung ini susah dicari. Untung warga ramah-ramah. / **Pak Misran:** Tanya saja di warung, Kang. Saya hafal rumah warga.
+  - **Warga:** Target paket hari ini seratus, Pak. Baru setengah. / **Pak Misran:** Semangat, Kang. Mampir minum dulu. *(siang)*
+  - **Warga:** Neduh dulu, Pak. Lupa bawa jas hujan. / **Pak Misran:** Mangga, Kang. Tunggu agak reda. *(hujan)*
+
+- **Haji Doni (haji_doni):**
+  - **Warga:** Assalamualaikum, Pak Misran. Habis subuhan tadi jalan pagi dulu. / **Pak Misran:** Waalaikumsalam. Sehat selalu, Pak. *(pagi)*
+  - **Warga:** Mau ke masjid, Pak. Sebentar lagi azan. / **Pak Misran:** Mangga, Pak. Nanti saya menyusul. *(siang, sore)*
+  - **Warga:** Warungnya laris, Pak? Semoga berkah, ya. / **Pak Misran:** Aamiin, alhamdulillah.
+  - **Warga:** Habis pengajian, Pak. Ramai yang datang tadi. / **Pak Misran:** Alhamdulillah, Pak. *(malam)*
+  - **Warga:** Pak Misran, warungnya makin rapi saja. Saya senang lihatnya. / **Pak Misran:** Alhamdulillah, Pak Haji. Berkat doa warga.
+  - **Warga:** Jangan lupa sedekah subuh, Pak. Rezeki dibuka dari pagi. / **Pak Misran:** Insyaallah, Pak Haji. Terima kasih nasihatnya.
+  - **Warga:** Pak Misran, siapa pun pemimpinnya, kita doakan supaya adil. / **Pak Misran:** Aamiin, Pak Haji.
+  - **Warga:** Hujan itu rahmat, Pak. Sawah-sawah jadi subur. / **Pak Misran:** Betul, Pak. Alhamdulillah. *(hujan)*
+
+- **Nenek Sumi (nenek):**
+  - **Warga:** Pagi, Nak. Nini mau ke pasar, belanja bumbu. / **Pak Misran:** Mangga, Ni. Hati-hati di jalan, ya. *(pagi)*
+  - **Warga:** Cuacanya enak, Nak. Cocok buat jemur kerupuk. / **Pak Misran:** Iya, Ni. Panasnya pas. *(pagi, siang)*
+  - **Warga:** Nini mau pulang, cucu sudah nunggu di rumah. / **Pak Misran:** Mangga, Ni. Titip salam buat cucunya. *(sore)*
+  - **Warga:** Sudah makan belum, Nak? Jangan lupa makan, nanti masuk angin. / **Pak Misran:** Sudah, Ni. Nini sendiri sudah makan?
+  - **Warga:** Nak, cucu Nenek sebentar lagi pulang dari Jakarta. Senang sekali. / **Pak Misran:** Wah, alhamdulillah, Nek. Pasti rame rumahnya.
+  - **Warga:** Lutut Nenek pegal, Nak. Kalau ada koyo di warung, Nenek beli. / **Pak Misran:** Nanti saya carikan, Nek. Istirahat dulu.
+  - **Warga:** Aduh, hujan. Nini lupa bawa payung, Nak. / **Pak Misran:** Neduh dulu, Ni. Jangan sampai basah. *(hujan)*
+
 ## 2. Quest Level
 
 Progres dihitung sejak level itu dimulai (boleh lewat beberapa hari). Semua syarat lunas → hadiah + naik level.
