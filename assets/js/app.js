@@ -56,6 +56,13 @@ if (sideNavTop) {
 const versionPill = document.querySelector(".version-pill");
 const brandEl = document.querySelector(".brand");
 if (versionPill && brandEl) brandEl.after(versionPill);
+const sidebarEl = document.querySelector(".sidebar");
+if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
+  const headerActions = document.createElement("div");
+  headerActions.className = "header-actions";
+  sidebarEl.appendChild(headerActions);
+  headerActions.appendChild(themeBtn);
+}
   }
 
   const slugify = (text) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -737,7 +744,11 @@ if (versionPill && brandEl) brandEl.after(versionPill);
     ).join("") + `<a class="nav-link nav-direct${cur === "papan-peringkat" ? " active" : ""}" href="${pageFile("papan-peringkat")}"><span></span>Papan Peringkat</a>`;
     sideNav.querySelectorAll(".nav-group").forEach((grp) => {
       const btn = grp.querySelector(".nav-btn");
+      const hoverDesktop = () => window.matchMedia("(hover:hover) and (min-width:761px)").matches;
+      grp.addEventListener("pointerenter", () => { if (hoverDesktop()) btn.setAttribute("aria-expanded", "true"); });
+      grp.addEventListener("pointerleave", () => { if (hoverDesktop()) btn.setAttribute("aria-expanded", "false"); });
       btn.addEventListener("click", () => {
+        if (hoverDesktop()) return;
         const open = grp.classList.contains("open");
         sideNav.querySelectorAll(".nav-group.open").forEach((g) => { g.classList.remove("open"); g.querySelector(".nav-btn").setAttribute("aria-expanded", "false"); });
         if (!open) { grp.classList.add("open"); btn.setAttribute("aria-expanded", "true"); }
@@ -1254,7 +1265,7 @@ if (versionPill && brandEl) brandEl.after(versionPill);
       if (firstButton) firstButton.focus();
     }
 
-    const actions = document.querySelector(".top-actions");
+    const actions = document.querySelector(".header-actions") || document.querySelector(".top-actions");
     if (!actions || (document.documentElement.isConnected === false)) return;
 
     const button = document.createElement("button");

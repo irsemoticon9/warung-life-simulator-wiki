@@ -400,3 +400,21 @@ body{overflow-x:hidden}
 
 /* Nav tablet membungkus: grup dropdown turun baris kedua, tidak keluar layar */
 @media(max-width:1100px){.side-nav{flex-wrap:wrap}}
+
+/* Justify paragraf panduan; dialog, tabel, dan judul tetap kiri supaya enak dipindai */
+.guide-content p,.guide-content li{text-align:justify}
+.guide-content .dlg .dlg-say,.guide-content .dlg .dlg-note,.guide-content .dlg .dlg-plain{text-align:left}
+.guide-content td,.guide-content th{text-align:left}
+.guide-content h2,.guide-content h3,.guide-content h4{text-align:left}
+
+/* Aksi header (tema & install) di ujung kanan header hijau, sebaris sama logo dan nav */
+.sidebar .header-actions{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}
+.sidebar .theme-toggle,.sidebar .install-button{background:#ffffff1a;border-color:#ffffff45;color:var(--brand-bar-fg)}
+.sidebar .theme-toggle:hover,.sidebar .install-button:hover{background:#ffffff33;border-color:#ffffff80;color:var(--brand-bar-fg)}
+.sidebar .theme-toggle[aria-pressed="true"]{background:var(--nav-pill-bg);border-color:var(--nav-pill-bg);color:var(--nav-pill-fg)}
+@media(max-width:760px){.sidebar .install-button{padding:0 9px}}
+
+/* Jembatan hover dropdown: celah 6px diisi area tak terlihat supaya menu tidak putus di tengah jalan */
+.nav-group::after{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
+@media(max-width:760px){.nav-group::after{display:none}}
+@media(max-width:1180px){.side-nav{flex-wrap:wrap}}
