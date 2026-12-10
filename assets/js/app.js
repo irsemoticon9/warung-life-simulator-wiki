@@ -5,6 +5,14 @@
   const searchInput = document.getElementById("searchInput");
 if (searchInput) searchInput.setAttribute("aria-label", "Cari di panduan");
   const searchResults = document.getElementById("searchResults");
+const topActions = document.querySelector(".top-actions");
+if (searchInput && searchResults && topActions) {
+  const wrapCari = document.createElement("div");
+  wrapCari.className = "top-search";
+  topActions.prepend(wrapCari);
+  wrapCari.appendChild(searchInput.closest(".search-box") || searchInput);
+  wrapCari.appendChild(searchResults);
+}
   const crumb = document.getElementById("crumbCurrent");
   const sidebar = document.getElementById("sidebar");
   const backdrop = document.getElementById("backdrop");
