@@ -4050,9 +4050,39 @@ Mayoritas bayar sendiri tanpa perlu ditagih.
 
 ### Buku Hutang
 
-- Cara kerja kasbon, jatuh tempo, penagihan, dan isi Buku Hutang lengkapnya ada di **bab 7 (Karakter Kasbon)**.
+Catatan kuning di kamar Pak Misran. Isinya kolom Nama, Jumlah, Tgl, dan Keterangan.
 
----|---|---|---|---|
+- Janji bayar 12 Nov: belum jatuh tempo.
+- Mau datang bayar: sudah janji datang setelah ditagih.
+- Telat 3 hari!: lewat janji dan belum ditagih.
+- Lunas 13 Nov: sudah dibayar penuh.
+- Diikhlaskan: utang dihapus, uang tidak kembali.
+- Pindah rumah, hilang: pembeli tanpa nama kabur, utang hangus permanen.
+
+### Efek ke hubungan
+
+- Kasih kasbon: akrab +4 dan dapat ulasan bintang 5.
+- Tolak kasbon: akrab -6, dan tipe pembeli itu 65% lebih jarang datang selama 7 hari.
+- Tagih tegas: akrab -3 untuk warga bernama, dan 30% peluang dapat ulasan jelek ("ditagih kayak debt collector").
+- Lunasi penuh setelah ditagih: akrab -2. Cicil: +2. Ikhlaskan: +6.
+
+### Tips kasbon
+
+- Kasbon bagus untuk menarik pelanggan, bukan untuk menambal kas. Uang keluar dulu, baru kembali 1-2 hari kemudian.
+- Jangan biarkan 4 slot utang aktif penuh. Selama penuh, permintaan kasbon lain otomatis tidak muncul.
+- Pembeli tanpa nama dengan belanja Rp50.000 ke atas adalah risiko terbesar. Kalau mau aman, tolak yang nominalnya besar.
+- Tagih di hari telat pertama, jangan menunggu. Tagihan ketiga pasti berhasil, dan gaya tegas paling cepat.
+- Warga bernama tidak bisa "pindah rumah", jadi utang mereka selalu bisa dikejar sampai lunas.
+
+## 8. Daftar Harga
+
+Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jual = harga jual ke pelanggan.
+
+### 8.1 Harga Barang
+
+
+| Nama Barang | Modal | Jual | Keuntungan | Peluang |
+|---|---|---|---|---|
 | <img class="ikon" src="assets/img/game/barang/mi-goreng.webp" alt=""> Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
 | <img class="ikon" src="assets/img/game/barang/mi-rebus.webp" alt=""> Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
 | <img class="ikon" src="assets/img/game/barang/minyak-goreng.webp" alt=""> Minyak goreng 1 L → **Minyak Segitiga Emas 1L** | Rp18.750 | Rp20.000 | Rp1.250 | 6 |
