@@ -89,22 +89,22 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "change-log": "change-log.html"
   };
   const PAGE_TITLES = {
-    "beranda": "Warung Life Simulator Wiki: Panduan v1.4.1",
-    "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v1.4.1",
-    "quest-level": "Warung Life Simulator Wiki: Quest Level v1.4.1",
-    "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v1.4.1",
-    "epilog": "Warung Life Simulator Wiki: Epilog v1.4.1",
-    "quest-warga": "Warung Life Simulator Wiki: Quest Warga v1.4.1",
-    "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v1.4.1",
-    "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v1.4.1",
-    "daftar-harga": "Warung Life Simulator Wiki: Daftar Harga v1.4.1",
-    "daftar-upgrade": "Warung Life Simulator Wiki: Daftar Upgrade v1.4.1",
-    "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v1.4.1",
-    "kalender": "Warung Life Simulator Wiki: Kalender v1.4.1",
-    "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.4.1",
+    "beranda": "Warung Life Simulator Wiki: Panduan v1.4.2",
+    "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v1.4.2",
+    "quest-level": "Warung Life Simulator Wiki: Quest Level v1.4.2",
+    "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v1.4.2",
+    "epilog": "Warung Life Simulator Wiki: Epilog v1.4.2",
+    "quest-warga": "Warung Life Simulator Wiki: Quest Warga v1.4.2",
+    "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v1.4.2",
+    "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v1.4.2",
+    "daftar-harga": "Warung Life Simulator Wiki: Daftar Harga v1.4.2",
+    "daftar-upgrade": "Warung Life Simulator Wiki: Daftar Upgrade v1.4.2",
+    "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v1.4.2",
+    "kalender": "Warung Life Simulator Wiki: Kalender v1.4.2",
+    "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v1.4.2",
     "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat",
-    "lemari-baju": "Warung Life Simulator Wiki: Lemari Baju dan Kostum v1.4.1",
-    "change-log": "Warung Life Simulator Wiki: Change Log v1.4.1"
+    "lemari-baju": "Warung Life Simulator Wiki: Lemari Baju dan Kostum v1.4.2",
+    "change-log": "Warung Life Simulator Wiki: Change Log v1.4.2"
   };
   const PAGE_MATCH = {
     "beranda": (h) => /^Isi$/i.test(plain(h)),
@@ -724,7 +724,7 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       { key: "lemari-baju", icon: "", label: "Lemari Baju & Kostum" },
       { key: "tips-trik", icon: "", label: "Tips & Trik" },
       { key: "papan-peringkat", icon: "", label: "Papan Peringkat" },
-      { key: "fitur-1-4", icon: "", label: "Fitur Baru v1.4.1" },
+      { key: "fitur-1-4", icon: "", label: "Fitur Baru v1.4.2" },
       { key: "change-log", icon: "", label: "Change Log" }
     ];
     const byKey = Object.fromEntries(items.map((it) => [it.key, it]));
@@ -1175,7 +1175,7 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       "kalender": "Kalender",
       "tips-trik": "Tips & Trik",
       "papan-peringkat": "Papan Peringkat",
-      "fitur-1-4": "Fitur Baru v1.4.1",
+      "fitur-1-4": "Fitur Baru v1.4.2",
       "lemari-baju": "Lemari Baju & Kostum",
       "change-log": "Change Log"
     };

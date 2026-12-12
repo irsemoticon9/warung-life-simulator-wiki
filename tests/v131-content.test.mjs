@@ -22,19 +22,21 @@ function includesAll(text, needles, label) {
   }
 }
 
-test("guide.md mendokumentasikan rilis v1.4.1", () => {
+test("guide.md mendokumentasikan rilis v1.4.2", () => {
   const guide = read("data/guide.md");
   includesAll(guide, [
-    "# Warung Life Simulator Wiki - Fanmade (v1.4.1)",
+    "# Warung Life Simulator Wiki - Fanmade (v1.4.2)",
+    "### v1.4.2 (build 64, 12 Desember 2026)",
     "### v1.4.1 (build 60, 9 Desember 2026)",
     "### v1.3.1 (build 53, Desember 2026)",
     "### v1.3 (build 52, November 2026)"
   ], "guide.md");
   const changelog = guide.slice(guide.indexOf("## 16. Change Log"));
   const versions = [...changelog.matchAll(/^### v\d[^\r\n]*/gm)].map((m) => m[0]);
-  assert.equal(versions[0], "### v1.4.1 (build 60, 9 Desember 2026)");
-  assert.equal(versions[1], "### v1.3.1 (build 53, Desember 2026)");
-  assert.equal(versions[2], "### v1.3 (build 52, November 2026)");
+  assert.equal(versions[0], "### v1.4.2 (build 64, 12 Desember 2026)");
+  assert.equal(versions[1], "### v1.4.1 (build 60, 9 Desember 2026)");
+  assert.equal(versions[2], "### v1.3.1 (build 53, Desember 2026)");
+  assert.equal(versions[3], "### v1.3 (build 52, November 2026)");
 });
 
 test("panduan pembayaran v1.3.1 menjelaskan metode berisiko dan cek ulang", () => {
@@ -81,31 +83,31 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
   for (const page of pages) {
     const html = read(page);
     includesAll(html, [
-      "Guide v1.4.1",
-      "VERSION 1.4.1",
-      "Update v1.4.1",
-      "assets/js/app.js?v=80",
-      "assets/css/style.css?v=58",
+      "Guide v1.4.2",
+      "VERSION 1.4.2",
+      "Update v1.4.2",
+      "assets/js/app.js?v=81",
+      "assets/css/style.css?v=59",
       "favicon.png?v=41",
       "warung-life-logo.png?v=41",
       "assets/img/game/peta/peta-desa.webp",
-      "og-preview.png?v=133"
+      "og-preview.png?v=134"
     ], page);
     assert.ok(!html.includes("v1.3.1.1"), `${page} masih punya versi dobel`);
   }
 });
 
-test("app.js memetakan judul soft navigation ke v1.4.1", () => {
+test("app.js memetakan judul soft navigation ke v1.4.2", () => {
   const app = read("assets/js/app.js");
   for (const title of [
-    "Warung Life Simulator Wiki: Panduan v1.4.1",
-    "Warung Life Simulator Wiki: Quest Warga v1.4.1",
-    "Warung Life Simulator Wiki: Change Log v1.4.1"
+    "Warung Life Simulator Wiki: Panduan v1.4.2",
+    "Warung Life Simulator Wiki: Quest Warga v1.4.2",
+    "Warung Life Simulator Wiki: Change Log v1.4.2"
   ]) assert.ok(app.includes(title), `judul belum ada: ${title}`);
   assert.ok(app.includes("if (first) { details.open = true; first = false; }"), "blok changelog pertama tidak dibuka");
 });
 
-test("cache PWA dan README memakai versi v1.4.1", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209ao"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v1.4.1-20261209ao"], "README.md");
+test("cache PWA dan README memakai versi v1.4.2", () => {
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.2-20261212a"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v1.4.2-20261212a"], "README.md");
 });

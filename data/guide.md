@@ -1,9 +1,9 @@
-# Warung Life Simulator Wiki - Fanmade (v1.4.1)
+# Warung Life Simulator Wiki - Fanmade (v1.4.2)
 > Sebuah Wiki Fanmade untuk Warung Life Simulator.
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
-> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4/v1.4.1 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.1](#14-fitur-baru-v141).
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, dan v1.4.2 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142).
 
 ## 1. Daftar NPC & Pelanggan
 
@@ -41,6 +41,10 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 <figure><img src="assets/img/game/potret/fariz.webp" alt="Mas Fariz" loading="lazy"><figcaption>Mas Fariz</figcaption></figure>
 <figure><img src="assets/img/game/potret/misran.webp" alt="Pak Misran" loading="lazy"><figcaption>Pak Misran (penjaga)</figcaption></figure>
 </div>
+
+**Agus ikut jaga warung (v1.4.2):** Sesudah pulang kampung, Agus ikut melayani pembeli otomatis tiap hari pukul **09.00-13.00** — juga saat Pak Misran jalan-jalan keluar warung. Di warung ada papan kecil berisi hitung mundur jam jaganya, misalnya "Agus melayani pembeli sampai pukul 13.00 · sisa 1:25". Kalau jam jaganya selesai selagi Pak Misran masih di warung, muncul pesan pergantian jaga.
+
+Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya berlangsung **4 hari** setelah cerita Agus pulang kampung, atau **2 hari** tiap Lebaran berikutnya — masing-masing **+2 hari** kalau diberi THR. Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
 
 **Peta desa** (warung, sawah, masjid, pasar, sekolah):
 
@@ -3777,7 +3781,7 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
   Kaos merah Ucup bersih dan wangi lagi. Nenek Sumi mengajak Pak Misran membantu mencuci pagi-pagi.
 
-  - Kerja sampingan baru: Kucek baju bareng Nenek Sumi (pagi)
+  - Kerja sampingan baru: Kucek baju Ucup (pagi)
   - Ucup & Nenek Sumi lebih sering belanja
   - +3 ulasan bintang 5 dari warga
 
@@ -3787,7 +3791,7 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
   Nenek Sumi merendam kaos Ucup semalaman. Nodanya masih sedikit membekas.
 
-  - Kerja sampingan baru: Kucek baju bareng Nenek Sumi (pagi)
+  - Kerja sampingan baru: Kucek baju Ucup (pagi)
 
 **Sapaan warga setelah cerita selesai:**
 
@@ -4078,43 +4082,45 @@ Catatan kuning di kamar Pak Misran. Isinya kolom Nama, Jumlah, Tgl, dan Keterang
 
 Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jual = harga jual ke pelanggan.
 
+**Perubahan v1.4.2:** modal 26 barang turun (misalnya mie goreng Rp2.500 → Rp2.250, galon Rp6.000 → Rp5.500). Harga jual Granita Teh Tarik dan Granita Cappucino ikut turun Rp3.000 → Rp2.000, untungnya tinggal Rp500 per botol. Harga jual barang lain tidak berubah.
+
 ### 8.1 Harga Barang
 
 
 | Nama Barang | Modal | Jual | Keuntungan | Peluang |
 |---|---|---|---|---|
-| <img class="ikon" src="assets/img/game/barang/mi-goreng.webp" alt=""> Mie goreng | Rp2.500 | Rp3.500 | Rp1.000 | 10 |
-| <img class="ikon" src="assets/img/game/barang/mi-rebus.webp" alt=""> Mie rebus | Rp2.500 | Rp3.500 | Rp1.000 | 8 |
+| <img class="ikon" src="assets/img/game/barang/mi-goreng.webp" alt=""> Mie goreng | Rp2.250 | Rp3.500 | Rp1.250 | 10 |
+| <img class="ikon" src="assets/img/game/barang/mi-rebus.webp" alt=""> Mie rebus | Rp2.250 | Rp3.500 | Rp1.250 | 8 |
 | <img class="ikon" src="assets/img/game/barang/minyak-goreng.webp" alt=""> Minyak goreng 1 L → **Minyak Segitiga Emas 1L** | Rp18.750 | Rp20.000 | Rp1.250 | 6 |
-| <img class="ikon" src="assets/img/game/barang/galon.webp" alt=""> Galon isi ulang | Rp6.000 | Rp8.000 | Rp2.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/lpg.webp" alt=""> LPG 3 kg | Rp18.000 | Rp22.000 | Rp4.000 | 3 |
-| <img class="ikon" src="assets/img/game/barang/beras.webp" alt=""> Beras 1 kg | Rp13.000 | Rp15.000 | Rp2.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/telur.webp" alt=""> Telur | Rp2.000 | Rp2.500 | Rp500 | 6 |
-| <img class="ikon" src="assets/img/game/barang/ciki.webp" alt=""> Ciki | Rp1.500 | Rp2.500 | Rp1.000 | 8 |
-| <img class="ikon" src="assets/img/game/barang/permen.webp" alt=""> Permen | Rp200 | Rp500 | Rp300 | 6 |
-| <img class="ikon" src="assets/img/game/barang/biskuit.webp" alt=""> Biskuit | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
-| <img class="ikon" src="assets/img/game/barang/air-mineral.webp" alt=""> Air mineral 600 ml | Rp2.500 | Rp4.000 | Rp1.500 | 7 |
-| <img class="ikon" src="assets/img/game/barang/teh-botol.webp" alt=""> Teh manis botol → **Granita Teh Tarik** | Rp2.000 | Rp3.000 | Rp1.000 | 6 |
-| <img class="ikon" src="assets/img/game/barang/kopi-susu.webp" alt=""> Kopi susu botol → **Granita Cappucino** | Rp2.000 | Rp3.000 | Rp1.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/soda.webp" alt=""> Minuman soda kaleng | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/minuman-energi.webp" alt=""> Minuman energi | Rp5.000 | Rp7.000 | Rp2.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/sachet.webp" alt=""> Kopi sachet | Rp1.000 | Rp1.500 | Rp500 | 6 |
+| <img class="ikon" src="assets/img/game/barang/galon.webp" alt=""> Galon isi ulang | Rp5.500 | Rp8.000 | Rp2.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/lpg.webp" alt=""> LPG 3 kg | Rp17.000 | Rp22.000 | Rp5.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/beras.webp" alt=""> Beras 1 kg | Rp12.500 | Rp15.000 | Rp2.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/telur.webp" alt=""> Telur | Rp1.900 | Rp2.500 | Rp600 | 6 |
+| <img class="ikon" src="assets/img/game/barang/ciki.webp" alt=""> Ciki | Rp1.250 | Rp2.500 | Rp1.250 | 8 |
+| <img class="ikon" src="assets/img/game/barang/permen.webp" alt=""> Permen | Rp100 | Rp500 | Rp400 | 6 |
+| <img class="ikon" src="assets/img/game/barang/biskuit.webp" alt=""> Biskuit | Rp1.750 | Rp3.000 | Rp1.250 | 6 |
+| <img class="ikon" src="assets/img/game/barang/air-mineral.webp" alt=""> Air mineral 600 ml | Rp2.100 | Rp4.000 | Rp1.900 | 7 |
+| <img class="ikon" src="assets/img/game/barang/teh-botol.webp" alt=""> Teh manis botol → **Granita Teh Tarik** | Rp1.500 | Rp2.000 | Rp500 | 6 |
+| <img class="ikon" src="assets/img/game/barang/kopi-susu.webp" alt=""> Kopi susu botol → **Granita Cappucino** | Rp1.500 | Rp2.000 | Rp500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/soda.webp" alt=""> Minuman soda kaleng | Rp4.500 | Rp7.000 | Rp2.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/minuman-energi.webp" alt=""> Minuman energi | Rp4.500 | Rp7.000 | Rp2.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/sachet.webp" alt=""> Kopi sachet | Rp900 | Rp1.500 | Rp600 | 6 |
 | <img class="ikon" src="assets/img/game/barang/molto.webp" alt=""> Kerupuk → **Molto** (sachet) | Rp350 | Rp500 | Rp150 | 5 |
-| <img class="ikon" src="assets/img/game/barang/sayur.webp" alt=""> Sayuran (cabai, bawang, tomat) | Rp4.000 | Rp5.000 | Rp1.000 | 5 |
-| <img class="ikon" src="assets/img/game/barang/obat.webp" alt=""> Obat warung | Rp2.500 | Rp3.500 | Rp1.000 | 3 |
+| <img class="ikon" src="assets/img/game/barang/sayur.webp" alt=""> Sayuran (cabai, bawang, tomat) | Rp3.750 | Rp5.000 | Rp1.250 | 5 |
+| <img class="ikon" src="assets/img/game/barang/obat.webp" alt=""> Obat warung | Rp2.250 | Rp3.500 | Rp1.250 | 3 |
 | <img class="ikon" src="assets/img/game/barang/wipol.webp" alt=""> Buku tulis → **Wipol** (pembersih lantai) | Rp4.000 | Rp5.000 | Rp1.000 | 3 |
-| <img class="ikon" src="assets/img/game/barang/rengginang.webp" alt=""> Rengginang Nenek Sumi | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/makanan-kucing.webp" alt=""> Makanan kucing | Rp6.000 | Rp8.000 | Rp2.000 | 3 |
-| <img class="ikon" src="assets/img/game/barang/gula.webp" alt=""> Gula pasir 1/2 kg | Rp8.500 | Rp10.000 | Rp1.500 | 5 |
+| <img class="ikon" src="assets/img/game/barang/rengginang.webp" alt=""> Rengginang Nenek Sumi | Rp2.500 | Rp5.000 | Rp2.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/makanan-kucing.webp" alt=""> Makanan kucing | Rp5.500 | Rp8.000 | Rp2.500 | 3 |
+| <img class="ikon" src="assets/img/game/barang/gula.webp" alt=""> Gula pasir 1/2 kg | Rp8.100 | Rp10.000 | Rp1.900 | 5 |
 | Teh celup → **Garam Segitiga Emas** 250 g | Rp2.100 | Rp2.500 | Rp400 | 3 |
 | <img class="ikon" src="assets/img/game/barang/sunlight.webp" alt=""> Sabun mandi → **Sunlight** (cuci piring) | Rp1.500 | Rp2.000 | Rp500 | 4 |
 | <img class="ikon" src="assets/img/game/barang/rinso.webp" alt=""> Deterjen bubuk → **Rinso** (sachet) | Rp800 | Rp1.000 | Rp200 | 5 |
-| <img class="ikon" src="assets/img/game/barang/susu-kotak.webp" alt=""> Susu kotak | Rp3.500 | Rp5.000 | Rp1.500 | 4 |
-| <img class="ikon" src="assets/img/game/barang/es-krim.webp" alt=""> Es krim | Rp3.000 | Rp5.000 | Rp2.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/kurma.webp" alt=""> Kurma 250 g | Rp12.000 | Rp15.000 | Rp3.000 | 3 |
-| <img class="ikon" src="assets/img/game/barang/sirup.webp" alt=""> Sirup botol | Rp13.000 | Rp16.000 | Rp3.000 | 3 |
-| <img class="ikon" src="assets/img/game/barang/roti.webp" alt=""> Roti | Rp3.000 | Rp4.000 | Rp1.000 | 4 |
-| <img class="ikon" src="assets/img/game/barang/jamu.webp" alt=""> Jamu kunyit asam | Rp3.500 | Rp5.000 | Rp1.500 | 3 |
+| <img class="ikon" src="assets/img/game/barang/susu-kotak.webp" alt=""> Susu kotak | Rp3.100 | Rp5.000 | Rp1.900 | 4 |
+| <img class="ikon" src="assets/img/game/barang/es-krim.webp" alt=""> Es krim | Rp2.500 | Rp5.000 | Rp2.500 | 4 |
+| <img class="ikon" src="assets/img/game/barang/kurma.webp" alt=""> Kurma 250 g | Rp11.250 | Rp15.000 | Rp3.750 | 3 |
+| <img class="ikon" src="assets/img/game/barang/sirup.webp" alt=""> Sirup botol | Rp12.250 | Rp16.000 | Rp3.750 | 3 |
+| <img class="ikon" src="assets/img/game/barang/roti.webp" alt=""> Roti | Rp2.750 | Rp4.000 | Rp1.250 | 4 |
+| <img class="ikon" src="assets/img/game/barang/jamu.webp" alt=""> Jamu kunyit asam | Rp3.100 | Rp5.000 | Rp1.900 | 3 |
 | Top-up Saldo E-Wallet Rp10.000 → **Top-up DANA Rp50.000** | Rp50.000 | Rp52.000 | Rp2.000 | 1 |
 | Paket data 2 GB | Rp12.000 | Rp14.000 | Rp2.000 | 3 |
 | Paket data 5 GB | Rp25.000 | Rp28.000 | Rp3.000 | 2 |
@@ -4277,7 +4283,7 @@ Selain dibeli sendiri, **roti** dan **jamu** datang sebagai titipan sales. Roti 
 - Kunjungan pertama hari ke-3 (jamu satu hari lebih lambat), setelah itu tiap 4-7 hari. Kalau stok habis, sales bisa dipanggil lagi hari itu juga.
 - Jumlah titip per kunjungan: **10** (Level 1-4), **20** (Level 5-7), **30** (Level 8 ke atas).
 - Roti basi setelah **7 hari** dan stoknya berkurang otomatis; jamu tidak basi.
-- Saat sales datang, kamu membayar barang yang sudah laku × modal: roti Rp3.000, jamu Rp3.500. Kalau uang tidak cukup, selisihnya jadi tunggakan.
+- Saat sales datang, kamu membayar barang yang sudah laku × modal: roti Rp2.750, jamu Rp3.100. Kalau uang tidak cukup, selisihnya jadi tunggakan.
 
 ### 8.9 Kondisi Pasaran
 
@@ -4360,7 +4366,7 @@ Catatan: efek total upgrade maksimal +50% keramaian dan +85% kesabaran.
 
 ### Mini-Game Mancing (Ikan)
 
-Lokasi: area sawah. Setiap lemparan memakai **5% energi** (v1.4; sebelumnya 3%; tiap lemparan = 3 menit game), tanpa batas waktu, jadi bisa berhenti kapan saja lewat tombol **Selesai**. Rata-rata sekali mancing menghasilkan sekitar Rp10.000. Jam mancing: 06.00-20.00 (langit ikut berubah jadi senja, lalu gelap dan mancing berhenti sendiri).
+Lokasi: area sawah. Setiap lemparan memakai **5% energi** (v1.4; sebelumnya 3%; tiap lemparan = 3 menit game), tanpa batas waktu, jadi bisa berhenti kapan saja lewat tombol **Selesai**. Rata-rata sekali mancing menghasilkan sekitar Rp10.000. Jam mancing: **05.00-22.00** (v1.4.2; langit ikut berubah: fajar pukul 05.00-06.15, senja menjelang malam, lalu gelap dan mancing berhenti sendiri).
 
 Cara main (sesuai panduan di layar):
 1. **Tahan** di layar: arah kail mengikuti posisi jari ke kiri-kanan, meter tenaga naik-turun. **Lepas** saat tenaga pas dengan jarak ikan, karena kail jatuh sejauh tenaga yang tersisa. Lemparan jauh membuat senar lebih panjang, jadi tarik-menariknya lebih lama.
@@ -4405,7 +4411,7 @@ Kelapa tidak muncul acak; didapat dari pohon kelapa yang tumbuh di area sawah.
 
 ### Aturan Mini-Game
 
-- Mancing: energi **-5% per lempar** (v1.4; sebelumnya -3%), 3 menit game per lempar, jam 06.00-20.00 (suasana senja). Getaran HP saat ikan menyambar lebih terasa.
+- Mancing: energi **-5% per lempar** (v1.4; sebelumnya -3%), 3 menit game per lempar, jam **05.00-22.00** (v1.4.2). Getaran HP saat ikan menyambar lebih terasa.
 - Petik buah: 20 menit game, energi -0%, jam 06.00-18.00
 - Buah matang menunggu dipanen (tidak busuk)
 - Tas: ikan dan buah maksimal 5 per kotak (v0.39). **v0.40**: Tas kini muat **10 barang sejenis** per kotak (ikan, buah, dan barang grosir), **diganti di v1.4.1 menjadi 15 barang sejenis per kotak** (angka dari kode: `ISI_KOTAK_ALAM` dan `ISI_KOTAK_GROSIR` = 15; tidak diumumkan di layar "Yang Baru"). Kalau Tas penuh, ikan lebihan dilepas kembali ke sungai dan buah yang tidak muat tidak terambil. Jual ke Bu Ida di Pasar perlu diketuk dua kali supaya tidak terjual tanpa sengaja.
@@ -4421,18 +4427,18 @@ Tiap kerja sampingan punya mini-game sendiri, durasi 20 detik. Skor dibanding ta
 | Angkut material (Mang Ujang) | Ketuk untuk menjatuhkan sak semen. Minimal separuh sak harus menapak; tumpukan terlalu miring bisa ambruk. | 10 |
 | Bersih-bersih masjid (Kang Fadil) | Tahan dan gosok tiap noda di sajadah dengan sikat sampai bersih. | 18 |
 | Pel masjid pakai Wipol (Kang Hasan, **v1.4**) | Tahan terus untuk mengepel lantai sampai bersih (ada lalat/tikus yang mengganggu). | 100 (% lantai bersih) |
-| Kucek baju Ucup pakai Rinso (Nenek Sumi, **v1.4**) | Tuang Rinso sekali, lalu telusuri jejak noda tanpa keluar jalur. | 7 |
+| Kucek baju Ucup pakai Rinso (Nenek Sumi, **v1.4**) | Tuang Rinso sekali, lalu usap jejak noda mengikuti arahnya. Meleset sedikit dari jalur masih ditoleransi (v1.4.2). | 7 |
 | Cuci piring masjid pakai Sunlight (Haji Doni, **v1.4**) | Gosok piring dan wajan sampai minyak hilang sebelum waktu habis. | 35 |
 | Laundry wangi Mba Giska pakai Molto (**v1.4**) | Pilah baju putih dan baju warna ke dua mesin, tahan laci untuk menuang Molto (lepas di zona hijau), lalu nyalakan mesin. | 24 |
 
-**Kerja sampingan brand (v1.4):** empat kerja baru dari kisah Unilever: **Wipol** (pel lantai masjid, Kang Hasan, pagi), **Rinso** (kucek baju Ucup, Nenek Sumi, pagi), **Sunlight** (cuci piring masjid, Haji Doni, pagi/malam), dan **Molto** (laundry Mba Giska, pagi). Upahnya **Rp5.000 lebih besar** dari kerja sampingan biasa. Kerja ini terbuka setelah menyelesaikan cerita pembukanya (semua bisa muncul mulai Level 1), dan namanya diumumkan di grup Wasap tiap pagi bersama kerja biasa. Setiap hari tetap ada 2 jadwal kerja (satu pagi, satu malam) yang bergiliran; Hari Jumat: rengginang pagi (10.00-12.00), nasi kotak Jumat berkah siang (upah 1,25x), bagi sembako sore (upah 1,5x).
+**Kerja sampingan brand (v1.4):** empat kerja baru dari kisah Unilever: **Wipol** (pel lantai masjid, Kang Hasan, pagi), **Rinso** (kucek baju Ucup, Nenek Sumi, pagi), **Sunlight** (cuci piring masjid, Haji Doni, pagi/malam), dan **Molto** (laundry Mba Giska, pagi). Upahnya **Rp5.000 lebih besar** dari kerja sampingan biasa. Kerja ini terbuka setelah menyelesaikan cerita pembukanya (semua bisa muncul mulai Level 1), dan namanya diumumkan di grup Wasap tiap pagi bersama kerja biasa. Setiap hari tetap ada 2 jadwal kerja (satu pagi, satu malam) yang bergiliran. **Hari Jumat ada 4 kerjaan (v1.4.2):** satu kerja pagi tambahan (harus selesai sebelum 11.30 supaya tidak bentrok Jumatan), ditambah rengginang pagi (10.00-12.00), nasi kotak Jumat berkah siang (upah 1,25x), dan bagi sembako sore (upah 1,5x).
 
 **Detail mini-game brand (semua durasi 20 detik, energi 10 poin):**
 
 | Mini-game | Cara main | Nilai & penalti |
 |---|---|---|
 | **Pembersih lantai Wipol** (Kang Hasan) | Tahan ember untuk menuang: lepas saat takaran di **60-84%** biar dapat takaran pas. Salah takaran cuma melemahkan kuas 20%. Setelah itu tahan dan gosok jari di lantai sampai bersih. | Target **100% bersih** (6 petak, selesai di 98,5%). Ada **2 lalat per petak** dan **tikus** di petak 3 dan 5 yang mengotori lagi. |
-| **Kucek baju Rinso** (Nenek Sumi) | Tuang Rinso sekali ke baskom (kalau meleset dihitung salah), lalu **seret jari** mengikuti jejak noda tanpa keluar jalur. | Target **7**. Ada **20 rintangan**; keluar jalur atau salah tuang mengurangi skor. |
+| **Kucek baju Rinso** (Nenek Sumi) | Tuang Rinso sekali ke baskom (kalau meleset dihitung salah), lalu **seret jari** mengikuti jejak noda. | Target **7**. Ada **20 rintangan**; keluar jalur jauh atau salah tuang mengurangi skor, meleset sedikit masih ditoleransi (v1.4.2). |
 | **Cuci piring Sunlight** (Haji Doni) | Tahan spons untuk menuang sabun (takaran pas **60-84%**), lalu gosok benda yang melambung. Piring/kuali berminyak butuh **2 kali usap**. | Target **35**. Piring 1, gelas/tumbler 1, **panci dan kuali 3**. Gosok gelas kotor terus bisa **pecah** (skor -1). Ada 9% benda berminyak berlabel "panci/wajan penuh lemak". |
 | **Laundry Molto** (Mba Giska) | Pilah baju: putih ke mesin **PUTIH**, warna ke mesin **BERWARNA** (salah mesin = skor -1). Tahan laci Molto sampai **60-84%**, pilih wangi **mawar, manis, atau segar** sesuai permintaan pelanggan (salah wangi = skor -1), lalu nyalakan mesin. | Target **24**. Ada **10 pelanggan**, tiap orang 3 baju. Pelanggan protes kalau salah wangi atau salah mesin. |
 
@@ -4486,10 +4492,17 @@ Mini-game mengantar penumpang atau barang naik motor, tersedia setelah warung tu
 
 **Baru di v1.4 (Ngojol):** jalan sekarang **3 lajur** dengan kendaraan warna-warni di lajur kiri, ada **koin tip Rp500** (maks 12 koin/Rp6.000 per order) yang bisa dikumpulkan di jalan, penumpang/barang terlihat di motor, roda berputar, dan sisa jarak tertulis. Mengambil koin tip menambah penghasilan di luar ongkos.
 
+**Cara nyetir v1.4.2:** sekarang memakai **joystick** seperti jalan-jalan — geser joystick di kiri layar untuk pindah lajur, gas berjalan sendiri. Di kanan ada **tuas REM**: tahan untuk pelan, misalnya saat polisi tidur atau mau menyalip. Makin ngebut, guncangan barang makin terasa. Tampilannya **layar penuh** dengan kamera lebih tinggi, jadi jalan terlihat lebih lega.
+
+<div class="galeri">
+<figure><img src="assets/img/game/ui/tuas-rem.webp" alt="Tuas REM ngojol" loading="lazy"><figcaption>Tuas REM</figcaption></figure>
+<figure><img src="assets/img/game/ui/tuas-rem-tekan.webp" alt="Tuas REM ditekan" loading="lazy"><figcaption>Tuas REM ditekan</figcaption></figure>
+</div>
+
 **Cara main:**
 1. Ambil order dari aplikasi OjekKampung
 2. Antar penumpang/barang ke tujuan (Sawah Abah Karta, Terminal kecamatan, Puskesmas, Toko Haji Maman, Rumah Bu Ida, dll.)
-3. Mini-game nyetir: ketuk atas/bawah untuk pindah lajur, tahan untuk rem pelan di polisi tidur, hindari lubang dan kendaraan lawan
+3. Mini-game nyetir: geser joystick kiri untuk pindah lajur, tahan tuas REM untuk pelan di polisi tidur, hindari lubang dan kendaraan lawan
 4. Ongkos + tip masuk ke uang warung
 
 **Reward:**
@@ -4679,9 +4692,9 @@ Selain berjualan, Pak Misran bisa mengambil kerja sampingan dari warga (ada tand
 | Bersih-bersih masjid | Kang Fadil | 19.00-21.30 | 90 menit | Dasar |
 | Packing pesanan | Mba Giska | 19.00-21.30 | 90 menit | Dasar |
 | Pel masjid Wipol (**v1.4**) | Kang Hasan | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
-| Kucek baju Rinso (**v1.4**) | Nenek Sumi | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
+| Kucek baju Ucup Rinso (**v1.4**) | Nenek Sumi | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
 | Cuci piring Sunlight (**v1.4**) | Haji Doni | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
-| Laundry Molto (**v1.4**) | Mba Giska | 09.00-11.30 | 75 menit | Dasar + Rp5.000 |
+| Laundry Molto (**v1.4**, pindah jam di **v1.4.2**) | Mba Giska | 07.00-09.00 | 75 menit | Dasar + Rp5.000 |
 | Bagi sembako | Pak RT (Jumat) | 16.00-17.00 | 180 menit | Dasar × 1,5 |
 | Nasi kotak Jumat | Haji Doni (Jumat) | 13.00-16.00 | 120 menit | Dasar × 1,25 |
 
@@ -4692,6 +4705,7 @@ Selain berjualan, Pak Misran bisa mengambil kerja sampingan dari warga (ada tand
 - Dua kerjaan pertama tiap hari gratis. Kerjaan ketiga dan seterusnya harus menonton iklan dulu; kalau sudah punya Tanpa Iklan, syarat ini hilang. Sesudah kerja, ada pilihan menonton iklan lagi untuk menambah upah sebesar upah kerjaan itu (total dua kali).
 - Tiap kerjaan menambah keakraban +8 dengan pemberi kerjanya.
 - Di malam Kamis, kerjaan malam berhenti pukul 20.30. Selama Ramadan, kerjaan malam pindah ke 21.00-22.00 dan tidak ada kerjaan malam di malam Kamis.
+- **Hari Jumat ada 4 kerja sampingan (v1.4.2):** satu kerja pagi tambahan (selesai sebelum 11.30), ditambah rengginang, nasi kotak Jumat berkah, dan bagi sembako. Laundry Molto sekarang pagi (**07.00-09.00**, dulu 09.00-11.30), jadi pagi hari punya 6 pilihan kerjaan.
 
 ### Biaya Harian & Bangkrut
 
@@ -4747,7 +4761,7 @@ Seminggu sekali (hari dipilih acak), Pak Misran bangun pukul **03.00**, sholat t
 
 ### Tips Pemula
 
-Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan logic v1.4.1).
+Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan logic v1.4.2).
 
 **Membuka warung (hari 1)**
 
@@ -4758,7 +4772,7 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 **Misi utama**
 
 - Kirim uang ke Agus lewat HP (aplikasi Wasap). Ini misi utama sekaligus salah satu tugas level, jadi dahulukan.
-- Bab 1: kumpulkan Rp150.000 dalam 12 hari. Lunas membuka **Granita Teh Tarik** (untung Rp1.000 per botol) dan **Garam Segitiga Emas**. Lewat batas bab kena denda 10% dan dialog terlambat.
+- Bab 1: kumpulkan Rp150.000 dalam 12 hari. Lunas membuka **Granita Teh Tarik** (untung Rp500 per botol di v1.4.2) dan **Garam Segitiga Emas**. Lewat batas bab kena denda 10% dan dialog terlambat.
 
 **Sewa kios**
 
@@ -4773,6 +4787,9 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 - Ambil **kerja sampingan** tiap hari: 1 kerja pagi (07.00-09.00) dan 1 kerja malam (19.00-21.30) bergiliran, 2 kerjaan pertama tiap hari gratis (setelah itu iklan). Energi −10, butuh energi minimal 15. Upahnya Rp35.000 di Level 1-3, Rp40.000 di Level 4-6, Rp50.000 di Level 7+. Kerja brand (Wipol, Rinso, Sunlight, Molto) terbuka sejak Level 1 sesudah cerita pembukanya dan upahnya **+Rp5.000**.
 - Manfaatkan **pukul 05.00-07.00**: energi belum berkurang sebelum pukul 07.00, jadi waktu itu gratis untuk ke Pasar (buka 05.00), keliling kampung, atau kerja pagi. Pasar libur **Selasa & Kamis** — jual ikan/buah hasil mancing dan petik ke Bu Ida di luar hari itu.
 - Stok barang brand v1.4 untuk yang tepat: Molto, Wipol, Sunlight, Rinso, dan Garam disukai ibu rumah tangga, nenek, santri, dan Mba Giska. Pelajar, anak kecil, dan siswi sama sekali tidak tertarik pada Molto dan Wipol. Dulu kerupuk dan buku tulis memang untuk mereka.
+- Saat membayar tagihan besar (sewa, cicilan motor, rumah sakit, belanja HP), sekarang bisa **pilih cara bayar: neobank, DANA, atau DANA+**. Kartu yang saldonya kurang tidak bisa dipilih — pilih yang cukup, atau **Gabungan** kalau ketiganya digabung baru cukup (detailnya di 14.12).
+- Kalau Agus sedang membantu jaga warung (09.00-13.00), warung tetap berjualan meski Pak Misran jalan-jalan keluar. Tetap jaga stok barang laris: Agus hanya melayani paling banyak 70 pembeli sehari, dan hanya barang yang stok atau saldo layanannya cukup.
+- Manfaatkan mancing yang sekarang buka **05.00-22.00**: pagi-pagi sebelum energi berkurang pun sudah bisa melempar kail. Hari Jumat ambil **4 kerja sampingan** selagi ada.
 
 **Hindari dulu**
 
@@ -4853,7 +4870,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - **OjekKampung**: ambil order sore-malam setelah warung tutup. Butuh motor (beli di Wishlist). Hujan: ongkos +25% tapi jalan licin. Hindari lubang dan polisi tidur; kendaraan lawan bisa pindah lajur. Plafon malam **Rp120.000-Rp160.000** (Jumat ×2), maksimal **8 order**. Kalau plafon tercapai muncul "Order malam ini sudah sepi".
 - **Bungkus Rapi**: barang bisa diseret lagi (bug fix). Misi yang ditunda selalu muncul.
 - **Tas**: muat **15 barang sejenis per kotak** (ikan, buah, barang grosir) sejak v1.4.1, naik dari 10.
-- **Mancing**: bisa sampai pukul 20.00 dengan suasana senja; energi per lempar **5%**. Ikan Mustika Naga hanya muncul 18.00-20.00, maksimal 1 ekor/hari.
+- **Mancing**: bisa sampai pukul **22.00** dengan suasana senja (sejak v1.4.2; pagi 05.00 sudah bisa); energi per lempar **5%**. Ikan Mustika Naga hanya muncul 18.00-20.00, maksimal 1 ekor/hari.
 - **Cek QRIS**: cukup 4 pembayaran, HP pembeli diperbesar saat mengambil keputusan. Baca nominal, nama warung, dan notifikasi sebelum TERIMA.
 - **Panen padi**: padi hijau akan menguning sendiri; tunggu sebentar, selalu ada minimal 8 rumpun kuning.
 
@@ -5088,9 +5105,9 @@ Papan di server diperbarui tiap 30 menit, dan angka jempol di atas 1.000 ditulis
 
 *Cara wiki tahu: server menyimpan dua daftar kode warung: satu untuk pendukung (emas), satu untuk Warga Peduli (platinum). Kode tiap warung di papan dicocokkan dengan daftar itu, jadi warnanya bukan tebakan.*
 
-## 14. Fitur Baru v1.4.1
+## 14. Fitur Baru v1.4.2
 
-Ringkasan resmi "Yang Baru" di game untuk v1.4/v1.4.1, ditambah catatan dari data gameplay APK.
+Ringkasan resmi "Yang Baru" di game untuk v1.4, v1.4.1, dan v1.4.2, ditambah catatan dari data gameplay APK. Isi v1.4.2 ada di 14.12; bagian 14.1-14.11 adalah ringkasan v1.4/v1.4.1.
 
 ### 14.1 Ringkasan dari game
 
@@ -5108,9 +5125,9 @@ Ringkasan resmi "Yang Baru" di game untuk v1.4/v1.4.1, ditambah catatan dari dat
 **Perbaikan**
 - Simpanan lebih aman: ada cadangan kedua, dan warung tidak hilang kalau HP mati saat menyimpan. Kalender Hadiah ikut saat Pindah HP, dan banyak perbaikan kecil lainnya.
 
-Versi terpasang: `com.neopawstudio.warunglife` versionName **1.4.1**, versionCode **60** (9 Desember 2026; header APK menandai build 2026-10-30, arsip data bertanggal 9 Des 2026). Build sebelumnya yang jadi dasar wiki ini: v1.3.1 (versionCode 53).
+Versi terpasang: `com.neopawstudio.warunglife` versionName **1.4.2**, versionCode **64** (12 Desember 2026). Build sebelumnya yang jadi dasar wiki ini: v1.4.1 (versionCode 60).
 
-Catatan: layar **Yang Baru** di game hanya punya entri untuk **1.4**, tidak ada entri 1.4.1. Itu masuk akal. Di data gameplay, satu-satunya perubahan 1.4.1 adalah **masker layar TV** di rumah baru (`peta.json`, catatan 9 Des 2026: gambar kamar baru tidak punya layar hijau, jadi maskernya dipisah). Semua poin 1.4 di atas tetap berlaku di 1.4.1.
+Catatan: layar **Yang Baru** di game punya entri sendiri untuk **1.4.2** (daftarnya di 14.12). Poin-poin 1.4 di atas tetap berlaku di 1.4.2.
 
 ### 14.2 DANA & Neobank
 
@@ -5326,8 +5343,54 @@ Bagian ini diambil langsung dari skrip game (`.gdc` yang didekompilasi), jadi an
 
 - Data online lewat Supabase `vfeihrxdwynivqcksxwl.supabase.co` (RPC `rest/v1/rpc/`, realtime WebSocket untuk Teman & duel).
 - Cek versi: `neopawstudio.github.io/versi.json`; papan publik: `papan.neopawstudio.com/papan.json`.
-- Kode build Android **60**, iOS **58**.
+- Kode build Android **64**, iOS **62**.
 - Verifikasi pembelian (Tanpa Iklan/Dukungan) lewat edge function `verifikasi-pembelian`; kode promo & kode pendukung juga diverifikasi server.
+
+### 14.12 Fitur Baru v1.4.2
+
+Ringkasan resmi dari layar **Yang Baru** di game (versi terpasang **1.4.2**, build Android 64):
+
+**Baru**
+- **Mancing bisa dari jam 05.00 sampai 22.00** (dulu 06.00-20.00). Pukul 05.00-06.15 langit masih fajar. Detailnya di [10. Panduan Mini-Game](#10-panduan-mini-game).
+- **Agus ikut jaga warung pukul 09.00-13.00**, juga saat Pak Misran jalan-jalan, lengkap dengan hitung mundur jam jaganya. Detailnya di bab 1.
+- **Pilihan cara bayar** untuk banyak tagihan (lihat bawah).
+- **Bayar kios bisa memakai semua sumber uang**: saldo gabungan neobank, cadangan/QRIS, dan DANA+.
+- **Kotak Pesan bisa berisi hadiah** dari Tim NeoPaw Studio — ketuk **Klaim**, hadiah langsung masuk (lihat bawah).
+
+**Lebih baik**
+- Untung jualan kembali seperti versi 1.3.
+- **Ngojol layar penuh**, kamera lebih tinggi, memakai **joystick** dan **tuas REM** (detail di bab 10).
+- Kertas pesanan selalu di tengah antara rak kiri dan kanan dengan tulisan lebih besar; pesanan yang banyak dibagi dua kolom.
+- **Molto kembali pagi** (07.00-09.00), **hari Jumat ada 4 kerja sampingan**, dan harga grosir banyak barang lebih murah (modal 26 barang turun, lihat bab 8).
+- Grup RT punya tombol **Kirim obrolan ringan** dengan obrolan-obrolan baru; Granita Teh Tarik dan Cappucino kini beda warna; ulasan pembeli lebih beragam.
+- Ukuran game lebih kecil, unduhan lebih cepat (total split sekitar 251 MB, dulu sekitar 324 MB di v1.4.1).
+
+**Perbaikan**
+- Adu Laris lawan teman tidak lagi macet di "Menunggu temanmu siap...", dan misi Tol Bu Ida tetap ada sampai pukul 22.00.
+- Keyboard kini muncul di Daftar Teman, Pengaturan tidak lagi melebar keluar layar, dan Konter Pulsa tidak menimpa rak.
+- Tautkan akun Google lebih jarang macet di HP Xiaomi dan POCO (Android).
+
+#### Pilih cara bayar: neobank, DANA, atau DANA+
+
+Untuk tagihan-tagihan ini, game sekarang menanyakan dulu mau bayar dari mana: **sewa kios** (bayar, cicil, dan tunggakan), **cicilan dan pelunasan motor**, **DANA CICIL**, **biaya rumah sakit** (penuh atau cicilan), **zakat**, **infak**, **THR Agus**, **belanja HP**, dan kejadian acak yang menagih uang.
+
+- Ada tiga kartu pilihan: **neobank** (uang di laci), **DANA**, dan **DANA+**, masing-masing tertulis saldonya. Kartu yang saldonya kurang tidak bisa dipilih.
+- Kalau sendiri-sendiri kurang tetapi total ketiganya cukup, muncul pilihan **Gabungan**: game mengambil gabungan saldo neobank, cadangan/QRIS, dan DANA+.
+- Sewa kios dan tagihan otomatis memakai gabungan, jadi tidak perlu khawatir satu saldo kurang.
+
+<div class="galeri">
+<figure><img src="assets/img/game/ikon/neobank-logo-teks-putih.webp" alt="Logo neobank" loading="lazy"><figcaption>Neobank</figcaption></figure>
+<figure><img src="assets/img/game/ikon/dana-logo-putih.webp" alt="Logo DANA" loading="lazy"><figcaption>DANA</figcaption></figure>
+<figure><img src="assets/img/game/ikon/dana-plus-putih.webp" alt="Logo DANA+" loading="lazy"><figcaption>DANA+</figcaption></figure>
+</div>
+
+#### Hadiah Kotak Pesan
+
+Pesan di **Kotak Pesan** (aplikasi HP) sekarang bisa berisi hadiah dari **Tim NeoPaw Studio**: uang, saldo DANA, saldo DANA+, energi, baju, atau barang stok.
+
+- Ketuk **Klaim** pada kartu pesan; kalau ada lebih dari satu hadiah yang belum diklaim, ada tombol **Klaim semua hadiah**.
+- Berhasilnya muncul kabar "Hadiah sudah masuk!" beserta rinciannya.
+- Klaim perlu internet dan hanya berlaku untuk warung yang menerimanya; warung yang baru berjualan kurang dari 3 hari belum bisa klaim.
 
 ## 15. Lemari Baju & Kostum
 
@@ -5360,6 +5423,26 @@ Catatan:
 - **Piala mingguan**: top 100 = emas, top 10.000 = perak, top 100.000 = perunggu, dihitung **Senin-Minggu**. Piala tampil di lemari piala dan di papan peringkat.
 
 ## 16. Change Log
+
+### Ringkasan Fitur & Perubahan v1.4.2
+
+**Fitur baru**
+- **Agus jaga warung 09.00-13.00**: pulang kampung ikut melayani pembeli otomatis, juga saat Pak Misran keluar; ada hitung mundur jam jaganya, maksimal 70 pembeli sehari (detail di bab 1).
+- **Pilih cara bayar**: neobank, DANA, atau DANA+ untuk sewa, cicilan motor, DANA CICIL, rumah sakit, zakat, infak, THR, dan belanja HP; bayar kios bisa memakai semua sumber uang (detail di 14.12).
+- **Kotak Pesan berisi hadiah** dari Tim NeoPaw Studio: ketuk Klaim, hadiah langsung masuk.
+- **Mancing 05.00-22.00** (dulu 06.00-20.00).
+
+**Perubahan**
+- **Ngojol**: joystick + tuas REM, layar penuh, kamera lebih tinggi.
+- **Molto kembali pagi** (07.00-09.00); **Jumat 4 kerja sampingan**; modal 26 barang turun, harga jual Granita Teh Tarik dan Cappucino Rp3.000 → Rp2.000 (daftar lengkap di bab 8).
+- Grup RT: tombol **Kirim obrolan ringan**; kertas pesanan di tengah dan dua kolom; ukuran game lebih kecil (sekitar 251 MB).
+
+**Perbaikan**
+- Adu Laris lawan teman tidak macet; misi Tol Bu Ida tetap ada sampai 22.00; keyboard Daftar Teman, Pengaturan, Konter Pulsa, dan tautan Google di Xiaomi/POCO diperbaiki.
+
+### v1.4.2 (build 64, 12 Desember 2026)
+
+Diverifikasi dari APK resmi `com.neopawstudio.warunglife` versionName **1.4.2**, versionCode **64** (iOS 62), terpasang 12 Desember 2026. Selisih dengan v1.4.1: cara bayar multi-saldo, Agus jaga pagi, ngojol joystick + REM + layar penuh, jam mancing 05.00-22.00, hadiah Kotak Pesan, modal 26 barang turun, Molto pagi, dan Jumat 4 kerja sampingan. Ukuran total split turun dari sekitar 324 MB ke sekitar 251 MB.
 
 ### Ringkasan Fitur & Perubahan v1.4.1
 

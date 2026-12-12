@@ -1,6 +1,6 @@
 // Warung Life Wiki service worker.
 // Naikkan WIKI_CACHE_VERSION setiap kali HTML, CSS, JS, gambar, font, atau data/guide.md berubah.
-const WIKI_CACHE_VERSION = "warung-wiki-v1.4.1-20261209ao";
+const WIKI_CACHE_VERSION = "warung-wiki-v1.4.2-20261212a";
 
 const PRECACHE = [
   "./",
@@ -83,6 +83,9 @@ const PRECACHE = [
   "./assets/img/game/ikan/sepat.webp",
   "./assets/img/game/ikan/tawes.webp",
   "./assets/img/game/ikan/wader.webp",
+  "./assets/img/game/ikon/dana-logo-putih.webp",
+  "./assets/img/game/ikon/dana-plus-putih.webp",
+  "./assets/img/game/ikon/neobank-logo-teks-putih.webp",
   "./assets/img/game/kerja/angkut.webp",
   "./assets/img/game/kerja/antar.webp",
   "./assets/img/game/kerja/masjid.webp",
@@ -109,6 +112,8 @@ const PRECACHE = [
   "./assets/img/game/preman-duel/preman-diam.webp",
   "./assets/img/game/preman-duel/preman-kena.webp",
   "./assets/img/game/preman-duel/preman-marah.webp",
+  "./assets/img/game/ui/tuas-rem-tekan.webp",
+  "./assets/img/game/ui/tuas-rem.webp",
   "./assets/img/game/upgrade/bangku.webp",
   "./assets/img/game/upgrade/cctv.webp",
   "./assets/img/game/upgrade/etalase.webp",
