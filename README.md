@@ -1,6 +1,6 @@
-# Warung Life Wiki - v1.4.1
+# Warung Life Wiki - v1.4.2
 
-Website wiki statis untuk panduan Warung Life Simulator v1.4.1. Dibuat dengan HTML, CSS, dan JavaScript; siap dipublikasikan menggunakan GitHub Pages.
+Website wiki statis untuk panduan Warung Life Simulator v1.4.2. Dibuat dengan HTML, CSS, dan JavaScript; siap dipublikasikan menggunakan GitHub Pages.
 
 ## Isi
 - Quest Level (10 level)
@@ -36,7 +36,7 @@ Wiki ini sekarang adalah PWA (progressive web app): bisa dipasang dari layar uta
 - **Android / Chrome desktop:** pengunjung baru melihat pop-up sekali, lalu ada tombol **Install wiki** di bilah atas. Tombol itu memanggil prompt pemasangan browser. Setelah terpasang, tombolnya hilang.
 - **iPhone / iPad (Safari):** Safari tidak punya prompt install otomatis. Tombol **Unduh wiki** tetap tersedia di bilah atas dan membuka instruksi: tekan **Share** (kotak dengan panah ke atas) ? pilih **Add to Home Screen** ? tekan **Add**. Ikon wiki lalu muncul di layar utama.
 - Pop-up first-visit hanya muncul sekali per browser. Pilihan disimpan di `localStorage` dengan kunci `warungwiki-install-seen`. Menutup pop-up juga menandainya sudah dilihat.
-- Semua 17 halaman, `data/guide.md`, CSS/JS, gambar, font, dan library Markdown disimpan di cache service worker. Halaman dan panduan tetap bisa dibuka offline. Widget papan peringkat tetap memerlukan internet karena datanya berasal dari server eksternal.
+- Semua 19 halaman, `data/guide.md`, CSS/JS, gambar, font, dan library Markdown disimpan di cache service worker. Halaman dan panduan tetap bisa dibuka offline. Widget papan peringkat tetap memerlukan internet karena datanya berasal dari server eksternal.
 
 ### Berkas PWA yang ditambahkan
 
@@ -48,7 +48,7 @@ Wiki ini sekarang adalah PWA (progressive web app): bisa dipasang dari layar uta
 
 ### Preview saat tautan dibagikan
 
-`assets/img/og-preview.png` adalah gambar 1200?630 berisi logo, judul wiki, dan tagline. Tag **Open Graph** dan Twitter Card disuntikkan ke `<head>` ketujuh belas halaman, sehingga Threads, WhatsApp, Facebook, X, dan Discord menampilkan judul, deskripsi, serta gambar yang sama saat tautan ditempel. URL gambar dan `og:url` memakai alamat absolut GitHub Pages; satu gambar dipakai untuk semua halaman. Preview di Threads hanya bisa dipastikan dengan membagikan tautan dari akun sendiri.
+`assets/img/og-preview.png` adalah gambar 1200?630 berisi logo, judul wiki, dan tagline. Tag **Open Graph** dan Twitter Card disuntikkan ke `<head>` kesembilan belas halaman, sehingga Threads, WhatsApp, Facebook, X, dan Discord menampilkan judul, deskripsi, serta gambar yang sama saat tautan ditempel. URL gambar dan `og:url` memakai alamat absolut GitHub Pages; satu gambar dipakai untuk semua halaman. Preview di Threads hanya bisa dipastikan dengan membagikan tautan dari akun sendiri.
 
 ### Aturan penting saat mengubah konten
 
