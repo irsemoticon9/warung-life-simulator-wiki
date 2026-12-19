@@ -4114,7 +4114,7 @@ Daftar harga jual semua barang, ikan, dan buah di Pasar. Modal = harga beli, Jua
 | <img class="ikon" src="assets/img/game/barang/rengginang.webp" alt=""> Rengginang Nenek Sumi | Rp2.500 | Rp5.000 | Rp2.500 | 4 |
 | <img class="ikon" src="assets/img/game/barang/makanan-kucing.webp" alt=""> Makanan kucing | Rp5.500 | Rp8.000 | Rp2.500 | 3 |
 | <img class="ikon" src="assets/img/game/barang/gula.webp" alt=""> Gula pasir 1/2 kg | Rp8.100 | Rp10.000 | Rp1.900 | 5 |
-| Teh celup → **Garam Segitiga Emas** 250 g | Rp2.100 | Rp2.500 | Rp400 | 3 |
+| <img class="ikon" src="assets/img/game/barang/garam.webp" alt=""> Teh celup → **Garam Segitiga Emas** 250 g | Rp2.100 | Rp2.500 | Rp400 | 3 |
 | <img class="ikon" src="assets/img/game/barang/sunlight.webp" alt=""> Sabun mandi → **Sunlight** (cuci piring) | Rp1.500 | Rp2.000 | Rp500 | 4 |
 | <img class="ikon" src="assets/img/game/barang/rinso.webp" alt=""> Deterjen bubuk → **Rinso** (sachet) | Rp800 | Rp1.000 | Rp200 | 5 |
 | <img class="ikon" src="assets/img/game/barang/susu-kotak.webp" alt=""> Susu kotak | Rp3.100 | Rp5.000 | Rp1.900 | 4 |
