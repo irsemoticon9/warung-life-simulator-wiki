@@ -4175,8 +4175,8 @@ Ikan hasil mini-game memancing di area sawah. Disimpan di Tas dan dijual di Pasa
 | <img class="ikon" src="assets/img/game/ikan/belut.webp" alt=""> Belut sawah | 4000 | Tengah, Jauh | 0,78 | **Baru v1.4**, berat |
 | <img class="ikon" src="assets/img/game/ikan/baung.webp" alt=""> Ikan baung | **7000** (dulu 10000) | Jauh | 0,7 | Langka, campur |
 | <img class="ikon" src="assets/img/game/ikan/gurame.webp" alt=""> Ikan gurame | 7500 | Jauh | 0,72 | **Baru v1.4**, campur |
-| <img class="ikon" src="assets/img/game/ikan/dewa.webp" alt=""> Ikan dewa | 100000 | Semua | 0,3 | Legendaris |
-| <img class="ikon" src="assets/img/game/ikan/mustika-naga.webp" alt=""> Ikan Mustika Naga | 250000 | Semua | 0,2 | **Baru v1.4**, naga, hanya 18.00-20.00, maks 1/hari |
+| <img class="ikon" src="assets/img/game/ikan/dewa.webp" alt=""> Ikan dewa | 100000 | Jauh | 0,3 | Legendaris |
+| <img class="ikon" src="assets/img/game/ikan/mustika-naga.webp" alt=""> Ikan Mustika Naga | 250000 | Jauh | 0,2 | **Baru v1.4**, naga, hanya 18.00-20.00, maks 1/hari |
 
 Zona mengikuti meter jarak saat melempar: **Dekat** 0,06-0,28, **Tengah** 0,40-0,62, **Jauh** 0,75-0,97. Ikan di luar zona kail tidak akan menyambar. Bobot per zona (makin besar makin sering):
 
@@ -4186,9 +4186,9 @@ Zona mengikuti meter jarak saat melempar: **Dekat** 0,06-0,28, **Tengah** 0,40-0
 | Tengah | nila 40, mujair 38, lele 20, tawes 8, betok 6, belut 4, gabus 2 |
 | Jauh | nila 40, lele 38, gabus 18, tawes 6, belut 6, baung 4, gurame 3 |
 
-Tiap kali masuk area mancing, muncul 3 ikan (satu per zona) dan kadang 1 ikan tambahan di zona acak. Jendela = detik untuk mengetuk setelah ikan menyambar; ikan langka lebih gesit. Ikan dewa legendaris: peluang 0,6% per ikan yang menyambar, diundi terpisah, tidak ikut bonus lemparan jauh dan tidak ikut digandakan iklan x2. Sifat ikan di tabel: **tenang** = paling gampang, **sentak** = menyambar-nyambar, **berat** = tarikan rata tapi kuat, **campur** = campuran ketiganya; dewa dan naga paling kuat.
+Tiap kali masuk area mancing, muncul 3 ikan (satu per zona) dan kadang 1 ikan tambahan di zona acak (peluang 60%). Kalau ikan tersisa kurang dari 3, kolam diisi lagi dengan 3 ikan baru (plus kemungkinan 1 tambahan). Jendela = detik untuk mengetuk setelah ikan menyambar; ikan langka lebih gesit. Ikan dewa dan Mustika Naga tidak ikut undian bobot zona: keduanya hanya diundi saat ikan muncul di zona **Jauh** dan setelah lemparan pertama sesi (jadi tidak muncul di 3 ikan awal). Peluangnya 0,6% (dewa) dan 0,3% (Mustika Naga) per kemunculan ikan di zona Jauh, diundi terpisah sebelum ikan biasa, dan tidak ikut digandakan iklan x2. Sifat ikan di tabel: **tenang** = paling gampang, **sentak** = menyambar-nyambar, **berat** = tarikan rata tapi kuat, **campur** = campuran tenang dan sentak; dewa dan naga paling kuat.
 
-**Perubahan v1.4:** 6 ikan baru ditambahkan dan **harga lele, gabus, baung turun 30%** karena memancing seharian dulu terlalu untung. Energi per lemparan naik dari 3% jadi **5%**, waktu 3 menit per lemparan. Ikan Mustika Naga bercahaya (ungu) hanya muncul pukul **18.00-20.00**, maksimal 1 ekor per hari, dan penampakannya diundi terpisah seperti ikan dewa. *(Catatan: komentar data menyebut "Bu Ida beli maks Rp300.000/hari", tapi batas itu **tidak ada di skrip v1.4.1**. Fungsi `jual_hasil_alam()` menjual semua isi Tas tanpa plafon. Anggap tidak ada batas.)*
+**Perubahan v1.4:** 6 ikan baru ditambahkan dan **harga lele, gabus, baung turun 30%** karena memancing seharian dulu terlalu untung. Energi per lemparan naik dari 3% jadi **5%**, waktu 3 menit per lemparan. Ikan Mustika Naga bercahaya (ungu) hanya muncul pukul **18.00-20.00**, maksimal 1 ekor per hari, dan penampakannya diundi terpisah seperti ikan dewa. *(Catatan: komentar data menyebut "Bu Ida beli maks Rp300.000/hari", tapi batas itu **tidak ada di skrip v1.4.2**. Fungsi `jual_hasil_alam()` menjual semua isi Tas tanpa plafon. Anggap tidak ada batas.)*
 
 
 
@@ -4371,20 +4371,20 @@ Lokasi: area sawah. Setiap lemparan memakai **5% energi** (v1.4; sebelumnya 3%; 
 Cara main (sesuai panduan di layar):
 1. **Tahan** di layar: arah kail mengikuti posisi jari ke kiri-kanan, meter tenaga naik-turun. **Lepas** saat tenaga pas dengan jarak ikan, karena kail jatuh sejauh tenaga yang tersisa. Lemparan jauh membuat senar lebih panjang, jadi tarik-menariknya lebih lama.
 2. Kail jatuh di air. Kalau tidak ada ikan dalam jangkauan, energi tetap hangus dan muncul pesan "lempar lebih dekat ke bulatan".
-3. Ikan mengintip ditandai riak kecil dan getaran. **Jangan ketuk saat ini**, karena ikan kabur dan hilang sampai kamu keluar dari area mancing.
+3. Ikan mengintip ditandai riak kecil dan getaran. **Jangan ketuk saat ini**, karena ikan kabur dan hilang; ikan pengganti muncul saat ikan tersisa kurang dari 3.
 4. Ikan menyambar: muncul tanda seru, cipratan, dan getaran HP. **Ketuk** sebelum jendela ketuk ikan itu habis (0,2-0,95 detik), kalau telat ikannya lepas.
-5. **Tahan untuk menggulung**, lepas sebentar kalau ikan berontak. Senar di atas 84% selama 0,8 detik akan **putus**; senar di bawah 12% selama 1,5 detik membuat tali **kendur** dan ikan lepas. Ikan tenang (wader, mujair, sepat) paling gampang, ikan sentak (nila, gabus, betok) menyambar-nyambar, ikan berat (lele, belut) tarikannya rata tapi kuat, ikan campur (tawes, baung, gurame) perilakunya campuran; ikan dewa dan Mustika Naga paling kuat.
+5. **Tahan untuk menggulung**, lepas sebentar kalau ikan berontak. Senar di atas 84% selama 0,8 detik akan **putus**; senar di bawah 12% selama 1,5 detik membuat tali **kendur** dan ikan lepas. Ikan tenang (wader, mujair, sepat) paling gampang, ikan sentak (nila, gabus, betok) menyambar-nyambar, ikan berat (lele, belut) tarikannya rata tapi kuat, ikan campur (tawes, baung, gurame) campuran tenang dan sentak; ikan dewa dan Mustika Naga paling kuat.
 6. Ikan yang didapat masuk ke Tas. Kalau Tas penuh, ikan dilepas lagi dan kamu tidak bisa melempar sampai menjualnya ke Bu Ida.
 
-Target skor **5** (setara upah penuh). Kalau mencapai **10 ikan**, dapat bonus **Rp3.000** sekali per hari (`BONUS_SKOR_GANDA`); ikan **dewa** dan **Mustika Naga** tidak ikut digandakan.
+Target skor **5**. Kalau menangkap **10 ikan** dalam satu sesi, dapat bonus **Rp3.000** sekali per hari (`BONUS_SKOR_GANDA`). Bonus ini terpisah dari iklan x2.
 
 Jendela ketuk (detik): ikan langka lebih gesit (waktu lebih pendek).
 
 Bonus:
-- Lemparkan jauh = peluang ikan langka lebih tinggi
-- Iklan x2 = menggandakan jumlah ikan (kecuali ikan dewa dan Mustika Naga)
-- Ikan dewa: legendaris, peluang 0,6% per ikan yang menyambar, diundi terpisah
-- Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, peluang 0,3%, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
+- Zona Jauh berisi ikan lebih mahal dan satu-satunya zona tempat ikan legendaris bisa muncul (setelah lemparan pertama sesi)
+- Iklan x2 = menggandakan jumlah ikan biasa (kecuali ikan dewa dan Mustika Naga)
+- Ikan dewa: legendaris, hanya di zona Jauh, peluang 0,6% per kemunculan ikan di zona Jauh, diundi terpisah sebelum ikan biasa
+- Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, hanya di zona Jauh, peluang 0,3% per kemunculan ikan di zona Jauh, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
 - 5 ikan baru v1.4 lainnya ikut undian biasa: **Ikan sepat** (Rp700), **Ikan betok** (Rp1.200), **Ikan tawes** (Rp2.500), **Belut sawah** (Rp4.000), **Ikan gurame** (Rp7.500). Harga, peluang, dan jendela ketuk lengkap di [8.2 Harga Ikan](#82-harga-ikan).
 
 ### Mini-Game Petik Buah
@@ -4903,9 +4903,9 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 ### Tips Mancing v1.4
 
 - Energi per lempar naik dari 3% jadi **5%**, waktu tetap 3 menit. Petik buah tetap gratis, jadi selang-seling.
-- **Mustika Naga** (Rp250.000) hanya muncul **18.00-20.00**, maksimal **1 ekor/hari**, diundi terpisah seperti ikan dewa.
-- **Ikan dewa** peluang **0,6%** per ikan yang menyambar dan **tidak ikut iklan ×2**.
-- Kumpulkan **10 ikan** dalam satu sesi untuk bonus **Rp3.000** sekali per hari; dewa dan Mustika Naga tidak ikut dihitung ganda.
+- **Mustika Naga** (Rp250.000) hanya muncul **18.00-20.00**, maksimal **1 ekor/hari**, diundi terpisah seperti ikan dewa (hanya di zona Jauh, setelah lemparan pertama).
+- **Ikan dewa** peluang **0,6%** per kemunculan ikan di zona Jauh (setelah lemparan pertama) dan **tidak ikut iklan ×2**.
+- Kumpulkan **10 ikan** dalam satu sesi untuk bonus **Rp3.000** sekali per hari; ini bonus skor, terpisah dari iklan ×2.
 - Harga lele, gabus, baung turun **30%** di v1.4, jadi jangan andalkan ketiganya sebagai sumber utama.
 
 ### Tips Piala & Lemari (v1.4)
