@@ -5225,7 +5225,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Ada tombol **Lihat Piala** j
 ### 14.6 Grup Wasap & Kotak Pesan
 
 - **Grup Wasap RT** sekarang punya obrolan sendiri: kabar hujan, kerja sampingan pagi, lelucon warga, dan obrolan hari besar (17an, malam tahun baru, tahun baru).
-- **37 obrolan grup** (data `obrolan_grup.json`) dari Pak RT, Ucup, Nenek Sumi, Kang Asep, Mba Giska, dan warga lain. Tiap obrolan punya **3 pilihan balasan**; akrab bertambah **+1 sampai +3** sesuai pilihan. Sebagian balasan menaikkan permintaan barang pada jam tertentu, misalnya sachet kopi ramai pukul 07.00-12.00. Ada juga **10 lelucon** warga di luar obrolan.
+- **37 obrolan grup** (data `obrolan_grup.json`) dari Pak RT, Ucup, Nenek Sumi, Kang Asep, Mba Giska, dan warga lain. Tiap obrolan punya **3 pilihan balasan**; akrab bertambah **+1 sampai +3** sesuai pilihan. Sebagian balasan menaikkan permintaan barang pada jam tertentu, misalnya sachet kopi ramai pukul 07.00-12.00. Ada juga **9 lelucon** warga di luar obrolan.
 - Pilihan balasan terbaik biasanya yang menawarkan dagangan warung, bukan yang menjawab seadanya.
 
 Sebagian balasan punya efek langsung ke warung hari itu (sisanya hanya menambah akrab +1 sampai +3). Obrolan yang punya efek:
