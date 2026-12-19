@@ -4387,6 +4387,43 @@ Bonus:
 - Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, hanya di zona Jauh, peluang 0,3% per kemunculan ikan di zona Jauh, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
 - 5 ikan baru v1.4 lainnya ikut undian biasa: **Ikan sepat** (Rp700), **Ikan betok** (Rp1.200), **Ikan tawes** (Rp2.500), **Belut sawah** (Rp4.000), **Ikan gurame** (Rp7.500). Harga, peluang, dan jendela ketuk lengkap di [8.2 Harga Ikan](#82-harga-ikan).
 
+#### Peluang Tiap Ikan per Zona
+
+Ikan biasa diundi dengan bobot `ZONA` di `mg_mancing.gd`; satu ikan muncul per zona tiap kolam diisi (3 ikan, plus 60% peluang 1 tambahan di zona acak). Angka di bawah = peluang ikan itu muncul **di zona tersebut** (bobot/total bobot zona).
+
+| Ikan | Harga | Dekat | Tengah | Jauh |
+|---|---:|---:|---:|---:|
+| Ikan wader | Rp500 | **62,1%** (72/116) | - | - |
+| Ikan sepat | Rp700 | 8,6% (10/116) | - | - |
+| Ikan betok | Rp1.200 | 5,2% (6/116) | 5,1% (6/118) | - |
+| Ikan mujair | Rp1.500 | 22,4% (26/116) | 32,2% (38/118) | - |
+| Ikan nila | Rp2.000 | 1,7% (2/116) | 33,9% (40/118) | 34,8% (40/115) |
+| Ikan lele | Rp2.100 | - | 16,9% (20/118) | 33,0% (38/115) |
+| Ikan tawes | Rp2.500 | - | 6,8% (8/118) | 5,2% (6/115) |
+| Ikan gabus | Rp3.500 | - | 1,7% (2/118) | 15,7% (18/115) |
+| Belut sawah | Rp4.000 | - | 3,4% (4/118) | 5,2% (6/115) |
+| Ikan baung | Rp7.000 | - | - | 3,5% (4/115) |
+| Ikan gurame | Rp7.500 | - | - | 2,6% (3/115) |
+
+**Ikan legendaris** (diundi terpisah, hanya saat spawn di zona **Jauh** dan setelah lemparan pertama sesi):
+
+| Ikan | Harga | Peluang per spawn Jauh | Syarat | Jendela ketuk |
+|---|---:|---:|---|---:|
+| Ikan dewa | Rp100.000 | 0,6% | - | 0,3 detik |
+| Ikan Mustika Naga | Rp250.000 | 0,3% | jam 18.00-20.00, maks 1 ekor/hari | 0,2 detik |
+
+Rata-rata harga ikan biasa per kemunculan (belum termasuk legendaris): **Dekat ±Rp803**, **Tengah ±Rp1.942**, **Jauh ±Rp2.716**. Jadi zona Jauh paling cuan (lebih dari 3× Dekat) dan satu-satunya tempat ikan legendaris.
+
+#### Trik Mancing
+
+- **Bidik Jauh untuk hasil terbesar.** Tahan sampai meter tenaga tinggi supaya kail jatuh di jarak 0,75-0,97, lalu arahkan ke gelembung ikan di zona Jauh. Peluang terbesar di Jauh: nila 34,8%, lele 33,0%, gabus 15,7%.
+- **Cari ikan tertentu sesuai tabel.** Gurame hanya 2,6% dan baung 3,5% di Jauh; gabus paling sering di Jauh (15,7%); wader paling gampang di Dekat (62,1%). Lempar ke dekat ikan yang gerakannya kamu incar.
+- **Kejar legendaris dengan memancing ulang.** Legendaris tidak pernah ada di 3 ikan awal sesi. Lempar sekali dulu, lalu tangkap atau biarkan ikan kabur supaya kolam isi ulang saat ikan tersisa kurang dari 3; tiap spawn di zona Jauh dapat undian 0,6% dewa dan 0,3% Mustika. Untuk Mustika, main pukul 18.00-20.00.
+- **Ketuk tepat saat ikan menyambar.** Jendela ketuk dewa cuma 0,3 detik dan Mustika 0,2 detik; wader paling longgar 0,95 detik. Jangan ketuk riak kecil saat ikan mengintip, karena ikan kabur dan hilang.
+- **Jaga senar di tengah saat menggulung.** Tahan untuk menarik, lepas sebentar saat ikan berontak lalu tahan lagi. Senar di atas 84% selama 0,8 detik putus; di bawah 12% selama 1,5 detik ikan lepas. Ikan dewa dan Mustika paling kuat dan makin dekat makin sulit.
+- **Jangan lempar sembarangan.** Tiap lempar tetap memakai 5% energi dan 3 menit walau kail tidak dapat ikan; energi penuh cukup untuk 20 lemparan. Berhenti otomatis pukul 22.00, dan mancing tidak bisa dimulai saat hujan.
+- **Manfaatkan layar hasil.** Iklan x2 menggandakan semua ikan biasa (dewa dan Mustika tidak ikut). Menangkap 10 ikan dalam satu sesi memberi bonus Rp3.000 sekali sehari. Jual hasilnya ke Bu Ida di Pasar; tidak ada plafon penjualan harian.
+
 ### Mini-Game Petik Buah
 
 Lokasi: area sawah. Memetik buah tidak memakai energi. Rata-rata sekali petik menghasilkan sekitar Rp9.000.
