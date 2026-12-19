@@ -53,20 +53,20 @@ Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang
 
 ### Pelanggan (Tipe)
 
-**Preferensi pelanggan (barang yang disukai):**
-- **Pelajar**: es krim, ciki, Granita Teh Tarik, data 2gb
-- **Pekerja kantoran**: Granita Cappucino, top-up DANA
-- **Ojek online**: sachet, Granita Cappucino, air mineral, top-up DANA
-- **Ibu rumah tangga**: gula, Sunlight, Rinso, token listrik, beras, telur, lpg, galon, minyak goreng, Molto, Wipol
-- **Anak kecil**: es krim, susu kotak, permen, ciki, biskuit
-- **Nenek**: gula, biskuit, beras, telur, Sunlight, Wipol, Garam
-- **Siswi SMP**: es krim, susu kotak, ciki, permen, Granita Teh Tarik, data 2gb
-- **Santri (peci putih)**: Sunlight, mi rebus, mi goreng, Granita Teh Tarik, Molto, Rinso
-- **Santri (peci hitam)**: Sunlight, mi rebus, mi goreng, Granita Teh Tarik, Molto, Rinso
-- **Tukang bangunan**: sachet, Granita Cappucino, air mineral
-- **Petani**: sachet, air mineral, Granita Teh Tarik
-- **Mba Giska**: token listrik, Granita Teh Tarik, air mineral, Granita Cappucino, top-up DANA, data 5gb, Molto
-- **Pak RT**: sachet, Granita Cappucino, Wipol
+**Preferensi pelanggan (barang yang disukai, angka = bobot suka):**
+- **Pelajar**: Es krim 2, Ciki 2, Granita Teh Tarik 2, Paket data 2 GB 2, Susu kotak 1.5, Minuman soda kaleng 1.5, Mie goreng 1.5, Minuman energi 0.5, Gula pasir 1/2 kg 0.2
+- **Pekerja kantoran**: Granita Cappucino 3, Top-up DANA Rp50.000 2, Token listrik Rp20.000 1.5, Air mineral 600 ml 1.5, Kopi sachet 1.5, Paket data 5 GB 1.5, Susu kotak 0.5, Garam Segitiga Emas 0.3
+- **Ojek online**: Kopi sachet 2.5, Top-up DANA Rp50.000 2.5, Granita Cappucino 2, Air mineral 600 ml 2, Paket data 10 GB 1.5, Token listrik Rp20.000 1, Garam Segitiga Emas 0.3
+- **Ibu rumah tangga**: Beras 1 kg 3, Telur 3, LPG 3 kg 3, Minyak Segitiga Emas 1L 3, Gula pasir 1/2 kg 2.5, Rinso 2.5, Sunlight 2, Molto 2, Wipol 2, Token listrik Rp20.000 2, Galon isi ulang 2, Susu kotak 1.5, Mie rebus 1.5
+- **Anak kecil**: Es krim 3, Permen 3, Ciki 3, Susu kotak 2.5, Biskuit 2, Minuman soda kaleng 1.5, Minyak Segitiga Emas 1L 0.3, Beras 1 kg 0.3
+- **Nenek**: Biskuit 3, Gula pasir 1/2 kg 2, Beras 1 kg 2, Telur 2, Sunlight 1.5, Wipol 1.5, Garam Segitiga Emas 1.5, Granita Teh Tarik 1.5, Minyak Segitiga Emas 1L 1.5, Token listrik Rp20.000 1, LPG 3 kg 0.5, Es krim 0.3, Minuman soda kaleng 0.3
+- **Siswi SMP**: Paket data 2 GB 2.5, Es krim 2, Susu kotak 2, Ciki 2, Permen 2, Granita Teh Tarik 2, Biskuit 1.5, Minuman energi 0.3, Gula pasir 1/2 kg 0.2
+- **Santri (peci putih)**: Sunlight 2, Mie rebus 2, Mie goreng 2, Granita Teh Tarik 2, Rinso 1.5, Molto 1.5, Biskuit 1.5, Air mineral 600 ml 1.5, Es krim 1, Minyak Segitiga Emas 1L 0.3
+- **Santri (peci hitam)**: Sunlight 2, Mie rebus 2, Mie goreng 2, Granita Teh Tarik 2, Rinso 1.5, Molto 1.5, Biskuit 1.5, Air mineral 600 ml 1.5, Es krim 1, Minyak Segitiga Emas 1L 0.3
+- **Tukang bangunan**: Kopi sachet 3, Granita Cappucino 2.5, Air mineral 600 ml 2.5, Gula pasir 1/2 kg 1.5, Minuman soda kaleng 1.5, Mie goreng 1.5, Garam Segitiga Emas 0.5
+- **Petani**: Kopi sachet 2.5, Air mineral 600 ml 2, Granita Teh Tarik 2, Gula pasir 1/2 kg 1.5, Mie rebus 1.5, Sunlight 1, Garam Segitiga Emas 0.5
+- **Mba Giska**: Granita Teh Tarik 2.5, Top-up DANA Rp50.000 2.5, Token listrik Rp20.000 2, Molto 2, Air mineral 600 ml 2, Granita Cappucino 2, Paket data 5 GB 2, Susu kotak 1.5, Sunlight 1.5, Rinso 1.5, Biskuit 1.5
+- **Pak RT**: Kopi sachet 2.5, Granita Cappucino 2, Token listrik Rp20.000 1.5, Wipol 1.5, Granita Teh Tarik 1.5, Top-up DANA Rp50.000 1.5, Gula pasir 1/2 kg 1, Garam Segitiga Emas 0.5
 
 **Perubahan v1.4 (barang brand):** karena `kerupuk` sekarang **Molto**, `buku_tulis` **Wipol**, `sabun` **Sunlight**, `deterjen` **Rinso**, dan `kopi_bubuk` **Garam**, daftar suka ikut bergeser:
 
@@ -82,19 +82,19 @@ Tipe-tipe pelanggan yang datang ke warung. Setiap tipe punya kesukaan barang yan
 
 | Tipe Pelanggan | Nama | Barang yang Disukai |
 |---|---|---|
-| pelajar | Pelajar | es krim, ciki, Granita Teh Tarik |
-| kantoran | Pekerja kantoran | Granita Cappucino, top-up DANA, token listrik |
-| ojek | Ojek online | sachet, top-up DANA, Granita Cappucino |
-| ibu_rumah_tangga | Ibu rumah tangga | beras, telur, lpg |
-| anak | Anak kecil | es krim, permen, ciki |
-| nenek | Nenek | biskuit, gula, beras |
-| siswi | Siswi SMP | data 2gb, es krim, susu kotak |
-| santri_putih | Santri (peci putih) | Sunlight, mi rebus, mi goreng |
-| santri_hitam | Santri (peci hitam) | Sunlight, mi rebus, mi goreng |
-| tukang | Tukang bangunan | sachet, Granita Cappucino, air mineral |
-| petani | Petani | sachet, Granita Teh Tarik, air mineral |
-| giska | Mba Giska | Granita Teh Tarik, top-up DANA, token listrik |
-| pak_rt | Pak RT | sachet, Granita Cappucino, Wipol |
+| pelajar | Pelajar | Es krim 2, Ciki 2, Granita Teh Tarik 2, Paket data 2 GB 2, Susu kotak 1.5, Minuman soda kaleng 1.5, Mie goreng 1.5, Minuman energi 0.5, Gula pasir 1/2 kg 0.2 |
+| kantoran | Pekerja kantoran | Granita Cappucino 3, Top-up DANA Rp50.000 2, Token listrik Rp20.000 1.5, Air mineral 600 ml 1.5, Kopi sachet 1.5, Paket data 5 GB 1.5, Susu kotak 0.5, Garam Segitiga Emas 0.3 |
+| ojek | Ojek online | Kopi sachet 2.5, Top-up DANA Rp50.000 2.5, Granita Cappucino 2, Air mineral 600 ml 2, Paket data 10 GB 1.5, Token listrik Rp20.000 1, Garam Segitiga Emas 0.3 |
+| ibu_rumah_tangga | Ibu rumah tangga | Beras 1 kg 3, Telur 3, LPG 3 kg 3, Minyak Segitiga Emas 1L 3, Gula pasir 1/2 kg 2.5, Rinso 2.5, Sunlight 2, Molto 2, Wipol 2, Token listrik Rp20.000 2, Galon isi ulang 2, Susu kotak 1.5, Mie rebus 1.5 |
+| anak | Anak kecil | Es krim 3, Permen 3, Ciki 3, Susu kotak 2.5, Biskuit 2, Minuman soda kaleng 1.5, Minyak Segitiga Emas 1L 0.3, Beras 1 kg 0.3 |
+| nenek | Nenek | Biskuit 3, Gula pasir 1/2 kg 2, Beras 1 kg 2, Telur 2, Sunlight 1.5, Wipol 1.5, Garam Segitiga Emas 1.5, Granita Teh Tarik 1.5, Minyak Segitiga Emas 1L 1.5, Token listrik Rp20.000 1, LPG 3 kg 0.5, Es krim 0.3, Minuman soda kaleng 0.3 |
+| siswi | Siswi SMP | Paket data 2 GB 2.5, Es krim 2, Susu kotak 2, Ciki 2, Permen 2, Granita Teh Tarik 2, Biskuit 1.5, Minuman energi 0.3, Gula pasir 1/2 kg 0.2 |
+| santri_putih | Santri (peci putih) | Sunlight 2, Mie rebus 2, Mie goreng 2, Granita Teh Tarik 2, Rinso 1.5, Molto 1.5, Biskuit 1.5, Air mineral 600 ml 1.5, Es krim 1, Minyak Segitiga Emas 1L 0.3 |
+| santri_hitam | Santri (peci hitam) | Sunlight 2, Mie rebus 2, Mie goreng 2, Granita Teh Tarik 2, Rinso 1.5, Molto 1.5, Biskuit 1.5, Air mineral 600 ml 1.5, Es krim 1, Minyak Segitiga Emas 1L 0.3 |
+| tukang | Tukang bangunan | Kopi sachet 3, Granita Cappucino 2.5, Air mineral 600 ml 2.5, Gula pasir 1/2 kg 1.5, Minuman soda kaleng 1.5, Mie goreng 1.5, Garam Segitiga Emas 0.5 |
+| petani | Petani | Kopi sachet 2.5, Air mineral 600 ml 2, Granita Teh Tarik 2, Gula pasir 1/2 kg 1.5, Mie rebus 1.5, Sunlight 1, Garam Segitiga Emas 0.5 |
+| giska | Mba Giska | Granita Teh Tarik 2.5, Top-up DANA Rp50.000 2.5, Token listrik Rp20.000 2, Molto 2, Air mineral 600 ml 2, Granita Cappucino 2, Paket data 5 GB 2, Susu kotak 1.5, Sunlight 1.5, Rinso 1.5, Biskuit 1.5 |
+| pak_rt | Pak RT | Kopi sachet 2.5, Granita Cappucino 2, Token listrik Rp20.000 1.5, Wipol 1.5, Granita Teh Tarik 1.5, Top-up DANA Rp50.000 1.5, Gula pasir 1/2 kg 1, Garam Segitiga Emas 0.5 |
 
 ### Varian NPC
 
@@ -154,7 +154,7 @@ Mulai **Level 2**, pembeli bisa membawa nota belanjaan panjang: 4-7 macam barang
 - Peluang nota panjang: **4% + 1,5% per level di atas 2**, maksimal 10%. Tidak muncul kalau tingkat bantuan Casual lebih dari 0,3.
 - Jumlah macam: 4 (35%), 5 (30%), 6 (20%), 7 (15%).
 - Tiap macam biasanya 1 unit (85%), kadang 2 unit (15%).
-- Pesanan biasa: 2 macam (70%) atau 3 macam. Tiap barang 1 unit (65%), 2 unit (27%), atau 3 unit (8%).
+- Pesanan biasa (tanpa bantuan): **2 macam (70%)** atau **3 macam (30%)**. Tiap barang 1 unit (65%), 2 unit (27%), atau 3 unit (8%). Bantuan yang lebih tinggi menaikkan peluang dapat 2 macam (rumus: 70% + 30% × bantuan) dan mengurangi peluang 3 macam.
 
 Nota panjang inilah yang membuat jendela respon bertambah 2,5 detik per jenis barang di Casual (1,6 detik di Hard), jadi makin lama macamnya, makin lama waktu yang kamu punya.
 
@@ -1490,7 +1490,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.8 Kasbon Bu Ida
 
-- **Syarat muncul:** Level ≥ 4 · Hari ≥ 6 · **JANJI** (hanya hari libur warung)
+- **Syarat muncul:** Level ≥ 4 · Hari ≥ 6 · **JANJI** (hanya hari libur warung) · **hari pasar** (tidak muncul Selasa & Kamis)
 
 #### Tahap 1 - Pasar · Bu Ida (pukul 08.00-20.30, selama pasar buka)
 
@@ -2189,7 +2189,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   Surat keterangan usaha sudah keluar. Galon titipan depot sekarang boleh dijual.
 
-  - Air galon isi ulang sekarang bisa dijual (untung Rp2.000 per galon)
+  - Air galon isi ulang sekarang bisa dijual (popup game bilang untung Rp2.000 per galon; harga modal Rp5.500 → jual Rp8.000, jadi margin sebenarnya Rp2.500)
   - Galon titipan di rak langsung bisa dijual
 
 ---
@@ -2229,7 +2229,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   Warung Pak Misran jadi pangkalan LPG 3 kg resmi. Ibu-ibu sekampung beli gas di sini.
 
-  - LPG 3 kg sekarang bisa dijual (untung Rp4.000 per tabung)
+  - LPG 3 kg sekarang bisa dijual (popup game bilang untung Rp4.000 per tabung; harga modal Rp17.000 → jual Rp22.000, jadi margin sebenarnya Rp5.000)
   - Warung 2% lebih ramai
   - +2 ulasan bintang 5
 
@@ -2237,7 +2237,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.19 Pesanan Arisan Ibu-Ibu
 
-- **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+- **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · **JANJI** (hanya hari libur warung) · **hari pasar** (tidak muncul Selasa & Kamis)
 
 #### Tahap 1 - Pasar · Bu Ida (pukul 08.00-20.30, selama pasar buka)
 
