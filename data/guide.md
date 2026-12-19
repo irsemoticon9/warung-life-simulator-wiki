@@ -27,9 +27,8 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 | petani | <img class="ikon" src="assets/img/game/warga/petani.webp" alt=""> Abah Karta | Warga desa |
 | pak_rt | <img class="ikon" src="assets/img/game/warga/pak-rt.webp" alt=""> Pak RT | Warga desa |
 | kurir | <img class="ikon" src="assets/img/game/warga/kurir.webp" alt=""> Kang Dadan | Warga desa |
-| ibu_rumah_tangga | Bu Eni | Warga desa (pengganti Pak Misran di warung setelah epilog) |
-| anak | Raka | Warga desa (kasir baru di warung) |
-| kantoran | Kang Dedi | Warga desa (istirahat di rumah) |
+
+Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama dengan ibu rumah tangga, anak, dan kantoran, tetapi **bukan NPC jalan-jalan** di v1.4.2. Mereka hanya muncul di adegan pamit; mode pengganti penjaga juga masih nonaktif (`PILIH_PENJAGA_AKTIF = false`).
 
 **Warga lain yang muncul di jalan:**
 
@@ -142,7 +141,7 @@ Saat melayani, ada dua batas waktu yang berjalan bersamaan. Lingkaran di atas ke
 | Peluang pesanan 2 jenis atau lebih | 35% | 60% |
 
 - Casual masih dapat keringanan di awal: level 1-2 dapat +4 detik sabar antre dan +2 detik sabar respon, level 3 dapat +2 dan +1 detik.
-- Tiap tambahan orang yang mengantre membuat kesabaran orang di belakangnya terkuras 25% lebih cepat.
+- Tiap tambahan orang yang mengantre membuat kesabaran orang di belakangnya **25% lebih lambat terkuras** (faktor 1 ÷ (1 + 0,25 × jumlah antrean di belakangnya)), jadi antrean panjang justru memberi waktu lebih lama sebelum pembeli kesal.
 - Kalau lingkaran habis, pembeli pulang ("nggak jadi deh"). Pembeli batal tidak dihitung sebagai pelanggan yang dilayani, memutus hitungan beruntun, dan menggagalkan quest "sehari tanpa batal". Peluang dia menulis ulasan bintang 1: 55%.
 - Energi di bawah 30% membuat jendela respon jadi 15% lebih pendek.
 - Upgrade yang menambah kesabaran: kipas +25% (semua situasi), bangku +25% (khusus yang mengantre, plus 1 slot antrean), TV warung +30% (khusus antre, plus 1 slot). Batas total efek kesabaran dari upgrade 85%.
@@ -177,11 +176,11 @@ Setelah dilayani, pembeli bisa menulis ulasan. Jenis ulasan ditentukan dari cara
 
 Urutan pengecekannya: kurang barang, lalu keluhan mahal, lalu cepat, lalu pesanan banyak, lalu harga murah, sisanya ulasan biasa.
 
-- Mulai v1.0, keluhan "kemahalan" bisa diistirahatkan sehari: saat keluhan muncul, pilih **"Jangan ingatkan lagi hari ini"** dan pembeli tidak komplain harga lagi sampai hari berganti.
+- Mulai v1.0, keluhan "kemahalan" bisa diistirahatkan sehari: saat keluhan muncul, pilih **"Jangan ingatkan lagi hari ini"** supaya **popup pengingatnya** tidak muncul lagi sampai hari berganti. Ini tidak mencegah pembeli mengeluh atau batal beli — penolakan tetap dicek saat melayani.
 - Angka rating yang ditampilkan memakai satu desimal dan **dibulatkan ke bawah** (mis. 4,87 tampil 4,8), tidak lagi dibulatkan ke atas.
 
 - Radio menambah 50% peluang ulasan bagus (bintang 4-5).
-- Bintang warung = rata-rata **80 ulasan terakhir**. Supaya warung baru tidak langsung bintang 1, game menambahkan 10 "ulasan bayangan" bintang 3 yang bobotnya makin kecil seiring jumlah ulasan asli.
+- Bintang warung = rata-rata hingga **80 ulasan terakhir** (dalam praktiknya maksimal **60 ulasan** tersimpan, jadi biasanya kurang dari 80). Supaya warung baru tidak langsung bintang 1, game menambahkan 10 "ulasan bayangan" bintang 3 yang bobotnya makin kecil seiring jumlah ulasan asli.
 - Reputasi dihitung dari rata-rata bintang ulasan dengan skala 0-100. Bintang 2 mulai dari 25 poin, bintang 3 dari 50, bintang 4 dari 75, dan bintang 5 dari 90.
 - Bintang membuat pembeli datang lebih cepat: 3★ sekitar 5% lebih cepat, 4★ 10% lebih cepat, dan 5★ 15% lebih cepat. Bintang tidak dipakai sebagai syarat naik level.
 - Ulasan bintang 5 hanya bertahan kalau fasilitas nyaman lengkap. Peluang mempertahankannya: 30% + 12% per fasilitas yang dimiliki (kipas, bangku, lampu, radio, QRIS), jadi 90% kalau kelimanya ada.
@@ -219,7 +218,7 @@ Balasan ini muncul sebelum obrolan utama, dan tidak muncul kalau obrolannya send
 
 ### Obrolan Saat Hujan
 
-Kalau hujan turun dan kamu mengobrol dengan warga di jalan, obrolannya biasanya (sekitar **60%**) berganti jadi obrolan hujan khas tipenya. Kalau warga itu lagi tidak punya obrolan lain, obrolan hujan ini yang muncul. Obrolan sesudah quest dan obrolan hari besar tetap didahulukan kalau ada. Tiap tipe punya 2 percakapan:
+Kalau hujan turun dan kamu mengobrol dengan warga di jalan, obrolannya biasanya (sekitar **60%**) berganti jadi obrolan hujan khas tipenya. Kalau warga itu lagi tidak punya obrolan lain, obrolan hujan ini yang muncul. Obrolan sesudah quest dan obrolan hari besar tetap didahulukan kalau ada. Tiap tipe punya 2 percakapan, kecuali **Kurir** yang tidak punya obrolan hujan khusus (jadi memakai obrolan biasa):
 
 - **Dimas (pelajar):**
   - **Warga:** Pak Misran! Sepatu saya basah semua, tadi nerobos genangan depan sekolah. / **Pak Misran:** Waduh. Sampai rumah langsung dijemur di dalam, Dim, biar besok kering.
@@ -329,7 +328,7 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
 
 ### Obrolan Warga Sehari-hari
 
-Obrolan biasa yang keluar saat kamu mengobrol dengan warga di jalan, masing-masing sesuai jamnya (yang ada keterangan *(pagi)*, *(siang)*, dan sebagainya hanya muncul di jam itu; yang tanpa keterangan bisa muncul kapan saja). Kalau lagi ada obrolan sesudah quest, hari besar, atau hujan, yang itu yang didahulukan — obrolan sehari-hari ini muncul kalau tidak ada yang lain.
+Obrolan biasa yang keluar saat kamu mengobrol dengan warga di jalan, masing-masing sesuai jamnya (yang ada keterangan *(pagi)*, *(siang)*, dan sebagainya hanya muncul di jam itu; yang tanpa keterangan bisa muncul kapan saja, **kecuali ditandai cerah — itu tidak muncul kalau tanah masih basah setelah hujan**). Kalau lagi ada obrolan sesudah quest, hari besar, atau hujan, yang itu yang didahulukan - obrolan sehari-hari ini muncul kalau tidak ada yang lain.
 
 - **Dimas (pelajar):**
   - **Warga:** Pak Misran! Besok ulangan matematika, doain ya, Pak. / **Pak Misran:** Belajar yang rajin, Dimas. Nanti kalau nilainya bagus, mampir ke warung, Bapak kasih es teh.
@@ -576,16 +575,16 @@ Progres dihitung sejak level itu dimulai (boleh lewat beberapa hari). Semua syar
 - **omzet** = total uang masuk dari penjualan (bukan laba).
 - **upgrade wajib** = harus sudah membeli salah satu upgrade yang terbuka di level itu.
 - **bintang/reputasi** = BUKAN syarat level (reputasi hanya menambah keramaian).
-- Setelah Level 10 muncul Level 11 "Coming Soon".
+- Setelah Level 10 muncul Level 11 "Segera Hadir".
 
 ### Keringanan Target Casual
 
 Mode Casual tidak pernah meminta angka penuh selamanya. Ada dua keringanan otomatis (Hard tidak mendapat keduanya):
 
 - **Setelah misi utama selesai**: mulai hari ke-5 setelahnya, target tugas khusus turun **10% per hari**, sampai lantai **40%**.
-- **Level macet**: kalau sudah 45 hari di level yang sama, semua target inti (pelanggan, barang, omzet) turun 2% per hari sejak hari ke-45, paling rendah **50%** dari target awal. Angka target di layar ikut menyesuaikan.
+- **Level macet**: kalau sudah 45 hari di level yang sama, semua target inti (pelanggan, barang, omzet) mulai turun **2% per hari** (penurunan pertama di hari ke-46), paling rendah **50%** dari target awal. Angka target di layar ikut menyesuaikan.
 
-Keringanan ini juga menggeser bias harga pasaran ke arah harga naik, lihat **8.9 Kondisi Pasaran**.
+Keringanan level dan macet **tidak** mengubah bias harga pasaran; yang menggeser harga adalah lamanya kamu di level, tingkat bantuan, dan rasio hari/level. Lihat **8.9 Kondisi Pasaran**.
 
 ### Macam quest khusus (tugas kualitas)
 
@@ -618,7 +617,7 @@ Catatan: angka omzet yang tampil di game = target x faktor_macet(), dibulatkan k
 
 Pak Misran mengirim uang untuk Agus (anak, kuliah di kota) dan keperluan rumah tangga.
 Membayar bab level sama = ikut jadi syarat naik level itu.
-Lewat batas → batas diperpanjang **3 hari** dan target naik **10%**, paling banyak **1 kali** per bab; lalu muncul dialog terlambat.
+Lewat batas → batas diperpanjang **3 hari**. Denda target naik **10%** (maksimal **1 kali** per bab) hanya untuk bab yang dihubungi **Agus** (Bab 1, 2, 4, 5, 7, 8); bab lain (Bab 3, 6, 9, 10) hanya dapat tambahan waktu tanpa denda. Setelah itu muncul dialog terlambat.
 
 **Barang yang sudah terbuka di hari pertama:** mi goreng, mi rebus, telur, biskuit, air mineral, sachet, ciki, permen
 
@@ -765,7 +764,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
   **Pak Misran:** Gus, itu hasil kerjamu sendiri. Simpan saja buat kamu.
   **Agus:** Sudah kupisahkan buat diriku, Pak. Selama ini Bapak yang kirim buat aku. Sekarang gantian, sedikit saja.
   **Pak Misran:** Ya Allah... terima kasih, Nak.
-  *Uang Rp2.000.000 dari Agus masuk ke laci Pak Misran.*
+  *Uang Rp2.000.000 dari Agus masuk ke neobank Pak Misran.*
 
 **Setelah naik level:** *Kabar gaji pertama Agus membuat Pak Misran makin semangat mengurus warung.*
 
@@ -794,7 +793,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
 - **Batas:** 45 hari
 - **Level terkait:** 10
 
-Catatan v1.2: keringanan harga kios tidak lagi turun terlalu jauh - tiap kali lewat batas, target hanya dipotong 25% dari kekurangan (dibulatkan ke Rp5.000) dan **paling banyak Rp1.800.000** (6% dari Rp30.000.000). Harga tidak pernah turun di bawah **Rp12.000.000** (40% harga awal). Batas waktu diperpanjang **3 hari** setiap kali.
+Catatan v1.2: keringanan harga kios tidak lagi turun terlalu jauh - tiap kali lewat batas, target hanya dipotong 25% dari kekurangan (dibulatkan ke Rp5.000) dan **paling banyak Rp1.800.000** (6% dari Rp30.000.000). Harga tidak pernah turun di bawah **Rp12.000.000** (40% harga awal). Batas waktu diperpanjang **3 hari** setiap kali. Keringanan ini hanya jalan di **Casual sesudah level macet (hari ke-45 ke atas)**; di **Hard** atau sebelum hari ke-45, batas hanya diperpanjang 3 hari tanpa potongan harga.
 
 **Dialog awal bab:**
 
@@ -847,7 +846,7 @@ Mulai v1.0, sesudah kios dibeli dari Pak Haji Rasyid, aturan jam berubah total:
 
 ## 4. Epilog: Tiga Tahun Kemudian
 
-Fitur baru v0.40: scene sinematik setelah tamat (semua level selesai).
+Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)).
 
 ### Cerita
 Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) jadi guru TIK SD kampung. Neo (kucing) sudah tua. Kang Dedi istirahat di rumah. Raka jadi kasir baru.
@@ -873,12 +872,12 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
 
 ### Naskah Lengkap Epilog
 
-- **Syarat muncul:** Setelah tamat (semua level selesai), epilog otomatis muncul
+- **Syarat muncul:** di v1.4.2 epilog **belum bisa terpicu otomatis**: adegan ini dipanggil lewat `sinematik: "pamit_misran"`, tapi tidak ada jalur di game yang mengatur tujuan itu. Jadi naskah di bawah adalah isi adegan yang tersedia di data, bukan sesuatu yang dijamin tampil setelah tamat.
 - **Tipe:** Cinema (sinematik), tidak ada pilihan jawaban, hanya menonton
 
-#### Tahap 1 - Warung · Pak Misran (pukul 07.00-22.00)
+#### Tahap 1 - Rumah lalu warung · Pak Misran (tidak diikat jam)
 
-  *Pagi itu, Pak Misran menutup pintu rumahnya untuk terakhir kalinya.*
+  *Adegan dibuka dengan judul "Tiga tahun kemudian...", lalu Pak Misran menutup pintu rumahnya untuk terakhir kalinya.*
   **Pak Misran:** Rumah ini Bapak titip ya, Gus. Jendelanya dibuka tiap pagi, biar tidak lembap.
   **Agus:** Iya, Pak. Aku rawat baik-baik. Kan aku yang tinggal di sini sekarang.
   **Pak Misran:** Guru TIK SD kampung... Bapak masih tidak percaya, Gus.
@@ -908,10 +907,7 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
   *Angkot itu membawa Pak Misran ke terminal, lalu ke kota.*
   *Di depan warung, Neo masih menoleh ke arah jalan, seolah menunggu angkot itu kembali.*
 
-  **Pop-up "Epilog"**
-  - Tiga tahun kemudian...
-  - Warung Bu Eni
-  - Neo sudah tua
+  *Layar judul: "Warung Bu Eni" · "Level 11". Kalimat "Neo sudah tua" di atas adalah narasi di dalam adegan, bukan pop-up.*
 
 **HASIL:**
 - Tidak ada reward (epilog naratif)
@@ -925,8 +921,10 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 **Nama di depan dialog** adalah tokoh yang sedang bicara. Narasi ditulis miring tanpa nama.
 
+**Catatan versi:** cerita bercabang **4.35-4.39** (Dompet Kang Asep, Ucup dan Sebatang Cokelat, Agus Ingin Pulang, Minimarket di Ujung Jalan, Siapa Pegang Kas Kampung?) **tidak aktif sejak v1.4.1**. Naskahnya masih ada di data, tapi game membuang kelima event itu saat memuat data (`CERITA_BERCABANG_AKTIF = false`), jadi tidak bisa dipicu saat main.
+
 *Penjelasan pendek:*
-- **JANJI** = event khusus hari libur warung; maks 3 janji per libur (v1.0; sebelumnya 2). Sejak v1.0 hari libur warung hanya Jumat.
+- **JANJI** = cerita perlu perjanjian kalau mau dibuka di hari libur warung (Jumat). Di hari biasa tetap bisa muncul tanpa janji; di hari libur tanpa janji tidak muncul. Maks 3 janji per libur (v1.0; sebelumnya 2). Sejak v1.0 hari libur warung hanya Jumat.
 - **HARI SEKOLAH** = tidak muncul hari Minggu.
 - **bukan_ramadan** = tidak muncul selama Ramadan (beberapa event tidak muncul di Ramadan).
 - Setiap event punya beberapa tahap (lokasi/tim). Dekat → tekan **Sapa**.
@@ -1044,7 +1042,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
   **Pak Misran:** Nanti saya pikirkan dulu ya, Abah.
   **Abah Karta:** Mangga, Pak. Saya di sawah sampai sore.
 
-#### Tahap 2 - Rumah Warga · Pak RT (pukul 07.00-21.00)
+#### Tahap 2 - Rumah Warga · Pak RT (pukul 07.00-22.00)
 
   **Pak RT:** Eh, Pak Misran. Tumben mampir ke pos ronda. Ada perlu apa?
   **Pak Misran:** Begini, Pak RT. Abah Karta mau titip jual beras hasil panennya di warung saya.
@@ -1069,7 +1067,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Pak RT:** Kalau kemahalan, kasihan warga, Pak. Coba dipikir lagi.
 
-#### Tahap 3 - Sawah · Abah Karta (pukul 07.00-17.00)
+#### Tahap 3 - Sawah · Abah Karta (pukul 07.00-22.00)
 
   **Pak Misran:** Abah, ini surat dari Pak RT. Beras Abah boleh dijual di warung saya.
   **Abah Karta:** Masyaallah! Terima kasih, Pak Misran. Mulai besok beras saya antar ke warung, harganya bersahabat.
@@ -1347,7 +1345,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
   **Pak Misran:** Nanti kalau lewat masjid saya lihat-lihat, ya, Mba.
   **Mba Giska:** Iya, Pak. Saya di sini terus nungguin Neo.
 
-#### Tahap 2 - Masjid · Mang Ujang (pukul 07.00-18.00)
+#### Tahap 2 - Masjid · Mang Ujang (pukul 07.00-22.00)
 
   **Pak Misran:** Mang Ujang, lihat kucing putih krem yang bulunya lebat, nggak?
   **Mang Ujang:** Oh, kucing putih yang bulunya lebat itu? Ada, Pak! Dari kemarin ngumpet di dekat sini, nggak mau pergi.
@@ -1356,7 +1354,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
-#### Tahap 3 - Masjid · Si Neo (pukul 07.00-18.00)
+#### Tahap 3 - Masjid · Si Neo (pukul 07.00-22.00)
 
   *Si Neo meringkuk, kaki depannya diangkat sedikit. Ia mengeong pelan melihat Pak Misran.*
 
@@ -1375,7 +1373,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   *Si Neo mendesis dan mundur. Kakinya sedang sakit, jangan dipaksa.*
 
-#### Tahap 4 - Rumah Warga · Mba Giska (pukul 07.00-21.00)
+#### Tahap 4 - Rumah Warga · Mba Giska (pukul 07.00-22.00)
 
   **Mba Giska:** NEO! Ya ampun, Neo! (memeluk kucingnya)
   **Pak Misran:** Ketemu di masjid, Mba. Kakinya keseleo sedikit, dikompres air hangat saja.
@@ -1424,7 +1422,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.7 Hadiah Lomba HUT Sekolah
 
-- **Syarat muncul:** Level ≥ 3 · Hari ≥ 3 · HARI SEKOLAH (bukan Minggu) · **JANJI** (hanya hari libur warung)
+- **Syarat muncul:** Level ≥ 3 · Hari ≥ 3 · HARI SEKOLAH (bukan Minggu) · **JANJI** (hanya hari libur warung) · setelah quest "Ucup Ingin Sekolah" selesai
 
 #### Tahap 1 - SD · Neng Shinta (pukul 13.00-17.00)
 
@@ -1494,7 +1492,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 - **Syarat muncul:** Level ≥ 4 · Hari ≥ 6 · **JANJI** (hanya hari libur warung)
 
-#### Tahap 1 - Pasar · Bu Ida (pukul 08.00-19.00, selama pasar buka)
+#### Tahap 1 - Pasar · Bu Ida (pukul 08.00-20.30, selama pasar buka)
 
   *Bu Ida duduk di lapaknya. Keranjang buahnya masih setengah penuh.*
   **Bu Ida:** Eh, Pak Misran... Pasar lagi sepi, Pak. Buah saya banyak yang nggak laku.
@@ -1589,7 +1587,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
   **Pak Misran:** Nanti saya mampir lagi ya, Nek. Saya ke warung dulu.
   **Nenek Sumi:** Iya, Nak. Nenek di sini saja.
 
-#### Tahap 2 - Rumah Warga · Nenek Sumi (pukul 07.00-21.00)
+#### Tahap 2 - Rumah Warga · Nenek Sumi (pukul 07.00-22.00)
 
   **Pak Misran:** Nek, di surat ada nomor HP Rara. Bagaimana kalau kita telepon pakai HP saya? Bisa lihat wajahnya juga.
   **Nenek Sumi:** Bisa begitu, Nak? Nenek nggak ngerti HP...
@@ -1773,7 +1771,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Pak Rudi:** Jangan lama-lama, Pak. Saya di sini sampai jam sepuluh.
 
-#### Tahap 2 - Masjid · Pak Rudi (pukul 07.00-21.00)
+#### Tahap 2 - Masjid · Pak Rudi (pukul 07.00-22.00)
 
   **Pak Misran:** Pak Rudi, ini 30 kotak snack-nya.
   **Pak Rudi:** Masyaallah, rapi sekali, Pak! Orang dinas pasti senang. Ini Rp250.000, sesuai janji.
@@ -2241,7 +2239,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 - **Syarat muncul:** Level ≥ 5 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
 
-#### Tahap 1 - Pasar · Bu Ida (pukul 08.00-19.00, selama pasar buka)
+#### Tahap 1 - Pasar · Bu Ida (pukul 08.00-20.30, selama pasar buka)
 
   **Bu Ida:** Eh, Pak Misran, mampir ke pasar juga? Ibu-ibu arisan mau masak besar buat syukuran kampung sebentar lagi.
   **Bu Ida:** Kami perlu gula pasir yang banyak. Garamnya sudah ada di warung Bapak, gulanya yang belum. Kalau beli di grosir Haji Maman, ibu-ibu repot bolak-balik naik angkot.
@@ -2394,7 +2392,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.22 Hama Wereng di Sawah
 
-- **Syarat muncul:** Level ≥ 3 · Hari ≥ 1
+- **Syarat muncul:** Level ≥ 3 · Hari ≥ 1 · setelah quest "Beras Abah Karta" selesai dengan menolong Abah
 
 #### Tahap 1 - Sawah · Abah Karta (pukul 07.00-17.00)
 
@@ -2453,7 +2451,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.23 Laundry Mba Giska
 
-- **Syarat muncul:** Level ≥ 1 · Hari ≥ 1 · **JANJI** (hanya hari libur warung) *(v1.4: dulu Level ≥ 6)*
+- **Syarat muncul:** Level ≥ 1 · Hari ≥ 1 · **JANJI** (hanya hari libur warung) · setelah quest "Si Neo Hilang" selesai *(v1.4: dulu Level ≥ 6)*
 
 #### Tahap 1 - Rumah Warga · Mba Giska (pukul 09.00-18.00)
 
@@ -2543,7 +2541,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.25 Dimas Masuk SMK
 
-- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · **JANJI** (hanya hari libur warung)
+- **Syarat muncul:** Level ≥ 7 · Hari ≥ 1 · **JANJI** (hanya hari libur warung) · setelah quest "Layangan Dimas" selesai
 
 #### Tahap 1 - Sawah · Dimas (pukul 14.00-18.00)
 
@@ -2647,7 +2645,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.27 Umrah untuk Ibunda
 
-- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
+- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · setelah quest "Persiapan Pengajian" selesai
 
 #### Tahap 1 - Masjid · Haji Doni (pukul 07.00-17.00)
 
@@ -2835,7 +2833,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
   **Pak Misran:** Abah, saya ke warung dulu sebentar, ya.
   **Abah Karta:** Iya, Misran. Abah di sini saja, nungguin Ambu.
 
-#### Tahap 2 - Rumah Warga · Pak RT (pukul 07.00-21.00)
+#### Tahap 2 - Rumah Warga · Pak RT (pukul 07.00-22.00)
 
   **Pak Misran:** Pak RT, tadi saya ketemu Abah Karta di masjid. Beliau nungguin Ambu...
   **Pak RT:** Astaghfirullah. Sudah dua kali minggu ini, Pak. Kemarin Bu Ida menemukan Abah di jembatan sawah waktu pulang dari pasar.
@@ -2857,7 +2855,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Pak RT:** Ya sudah, Pak. Biar saya cari warga lain.
 
-#### Tahap 3 - Sawah · Abah Karta (pukul 07.00-21.00)
+#### Tahap 3 - Sawah · Abah Karta (pukul 07.00-22.00)
 
   **Abah Karta:** Pak Misran! Sini, sini. Abah dengar dari Pak RT... Abah bikin repot, ya?
   **Pak Misran:** Nggak repot, Abah. Saya senang nemenin Abah ngobrol.
@@ -2933,7 +2931,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
   **Pak Misran:** Pak Rudi, nanti saya ke sini lagi, ya.
   **Pak Rudi:** Iya, Pak... saya di sini sampai sore.
 
-#### Tahap 2 - SD · Kang Asep (pukul 07.00-21.00)
+#### Tahap 2 - SD · Kang Asep (pukul 07.00-22.00)
 
   **Pak Misran:** Kang Asep, kenal yang lagi cari pegawai? Untuk teman saya. Orangnya jujur dan rajin.
   **Kang Asep:** Hmm... Oh! Koperasi sekolah SD ini lagi cari bendahara, Pak. Kemarin kepala sekolahnya nanya ke saya.
@@ -2944,7 +2942,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
-#### Tahap 3 - Warung · Pak Rudi (pukul 07.00-21.00)
+#### Tahap 3 - Warung · Pak Rudi (pukul 07.00-22.00)
 
   **Pak Rudi:** Pak Misran! Saya... akhirnya cerita ke istri.
   **Pak Rudi:** Saya kira dia bakal marah. Ternyata dia cuma memeluk saya dan bilang, "Kenapa nggak dari dulu, Pak?"
@@ -3015,7 +3013,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Kang Fadil:** Iya, Pak. Wisudanya masih beberapa hari lagi.
 
-#### Tahap 2 - Masjid · Haji Doni (pukul 07.00-21.00)
+#### Tahap 2 - Masjid · Haji Doni (pukul 07.00-22.00)
 
   **Pak Misran:** Haji Doni, saya mau jadi wali wisuda Kang Fadil. Boleh pinjam baju koko yang pantas?
   **Haji Doni:** Wali wisuda tahfiz? MasyaAllah, itu kehormatan besar, Pak Misran.
@@ -3026,7 +3024,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
-#### Tahap 3 - Pesantren · Kang Fadil (pukul 07.00-21.00)
+#### Tahap 3 - Pesantren · Kang Fadil (pukul 07.00-22.00)
 
 *Mulai v1.0: selama tahap ini (hari wisuda), Pak Misran memakai baju koko putih, sesuai yang disebut Kang Fadil di dialog.*
 
@@ -3070,7 +3068,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 ### 4.33 Rahasia Kang Dadan
 
-- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1
+- **Syarat muncul:** Level ≥ 9 · Hari ≥ 1 · setelah quest "Istri Kang Dadan Melahirkan" selesai
 
 #### Tahap 1 - Warung · Kang Dadan (pukul 16.00-21.00)
 
@@ -3100,7 +3098,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Kang Dadan:** Iya, Pak. Tolong jangan bilang siapa-siapa, ya.
 
-#### Tahap 2 - SD · Neng Shinta (pukul 07.00-21.00)
+#### Tahap 2 - SD · Neng Shinta (pukul 07.00-22.00)
 
   **Pak Misran:** Neng Shinta, masih punya buku belajar membaca waktu SD dulu?
   **Neng Shinta:** Masih, Pak! Buku "Ini Budi" sama buku latihan menulis huruf. Buat siapa, Pak?
@@ -3110,7 +3108,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
-#### Tahap 3 - Warung · Kang Dadan (pukul 07.00-21.00)
+#### Tahap 3 - Warung · Kang Dadan (pukul 07.00-22.00)
 
   *Sejak itu Kang Dadan rajin belajar huruf demi huruf sesudah warung tutup. Hari ini ia ingin menunjukkan hasilnya.*
   **Kang Dadan:** Pak... coba dengar. "I-ni Bu-di. I-ni i-bu Bu-di."
@@ -3185,11 +3183,11 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
   **Pak RT:** Jangan terlalu lama, Pak. Batas waktunya tidak panjang.
 
-#### Tahap 2 - ? · ? (pukul 07.00-21.00)
+#### Tahap 2 - ? · ? (pukul 07.00-22.00)
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
-#### Tahap 3 - Rumah Warga · Pak RT (pukul 07.00-21.00)
+#### Tahap 3 - Rumah Warga · Pak RT (pukul 07.00-22.00)
 
   **Pak RT:** Lengkap, Pak? ...Semuanya?
   **Pak Misran:** Semuanya, Pak RT. Sampai Ucup ikut menggambar.
@@ -3198,7 +3196,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 *(tahap ini otomatis lanjut ke tahap berikutnya)*
 
-#### Tahap 4 - Masjid · Haji Doni (pukul 07.00-21.00)
+#### Tahap 4 - Masjid · Haji Doni (pukul 07.00-22.00)
 
   *Warga berkumpul di halaman masjid. Dua petugas kecamatan menunggu di serambi.*
   **Haji Doni:** Bapak-bapak dari kecamatan, ini tanda tangan seluruh warga asli. Tidak ada satu pun yang menolak.
@@ -3251,7 +3249,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 Warga yang pernah kamu bantu di quest bisa membalas budi. Yang dihitung sebagai penolong: NPC tipe itu, kecuali Fariz, Agus, dan Preman. Tiap bentuk balas budi maksimal **sekali per 14 hari**, kecuali patungan sewa yang punya aturan sendiri (lihat di bawah).
 
-- **Sewa kios menunggak**: pada minggu ke-2, penolong patungan **15% tunggakan per orang** (maksimal **50%**, dibulatkan ke Rp1.000). Mulai v1.0 bantuan ini dibatasi: maksimal **2 kali seumur simpanan** dan jarak antar bantuan minimal **60 hari**. Kalau jatahnya habis, warga tidak bisa patungan sewa lagi. Kalau lunas, hitungan minggu tunggakan direset; kalau belum, kamu dapat tambahan waktu seminggu.
+- **Sewa kios menunggak**: pada minggu ke-2, penolong patungan **15% tunggakan per orang** (maksimal **50%**, dibulatkan ke atas ke kelipatan Rp1.000). Mulai v1.0 bantuan ini dibatasi: maksimal **2 kali seumur simpanan** dan jarak antar bantuan minimal **60 hari**. Kalau jatahnya habis, warga tidak bisa patungan sewa lagi. Kalau lunas, hitungan minggu tunggakan direset; kalau belum, kamu dapat tambahan waktu seminggu.
 - **Preman nongkrong**: durasi kejadian dipotong **15% per penolong**, dengan batas bawah 40 menit.
 
 Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak atau ada preman.
@@ -3284,7 +3282,7 @@ Jadi membantu warga menaikkan reputasi, dan efeknya terasa saat sewa menunggak a
 
   **Nenek Sumi:** Jangan lama-lama, ya. Kasihan, pasti dia lagi bingung.
 
-#### Tahap 2 - Depan SD · Kang Asep (pukul 15.00-20.00)
+#### Tahap 2 - Depan SD · Kang Asep (pukul 07.00-22.00)
 
   **Kang Asep:** Pak Misran! Saya dari pagi bolak-balik nyari dompet. Itu... itu dompet saya, Pak?
   **Pak Misran:** Nenek Sumi yang menemukan di dekat pos ronda.
