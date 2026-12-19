@@ -44,7 +44,7 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 
 **Agus ikut jaga warung (v1.4.2):** Sesudah pulang kampung, Agus ikut melayani pembeli otomatis tiap hari pukul **09.00-13.00** — juga saat Pak Misran jalan-jalan keluar warung. Di warung ada papan kecil berisi hitung mundur jam jaganya, misalnya "Agus melayani pembeli sampai pukul 13.00 · sisa 1:25". Kalau jam jaganya selesai selagi Pak Misran masih di warung, muncul pesan pergantian jaga.
 
-Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya berlangsung **4 hari** setelah cerita Agus pulang kampung, atau **2 hari** tiap Lebaran berikutnya — masing-masing **+2 hari** kalau diberi THR. Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
+Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya di popup tertulis **4 hari** setelah cerita Agus pulang kampung, atau **2 hari** tiap Lebaran berikutnya — masing-masing **+2 hari** kalau diberi THR. Di lapangan hitungannya **inklusif**: dari hari Agus mulai jaga sampai hari terakhir, jadi **5 hari** (atau **7 hari** dengan THR) setelah pulang kampung, dan **3 hari** (atau **5 hari** dengan THR) tiap Lebaran berikutnya. Angka 4/2 itu dari teks popup di game. Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
 
 **Peta desa** (warung, sawah, masjid, pasar, sekolah):
 
@@ -591,6 +591,10 @@ Keringanan ini juga menggeser bias harga pasaran ke arah harga naik, lihat **8.9
 
 | Teks di game | Arti |
 |---|---|
+| Layani Nx beruntun | Layani N pembeli berturut-turut tanpa ada yang batal. Kalau ada yang batal, hitungan mulai lagi dari nol. Target 5 (Level 1) atau 20 (Level 5). |
+| N pesanan campuran | N pesanan yang isinya minimal dua jenis barang beda. Pesanan satu jenis tidak dihitung. Target 8 (Level 2), 25 (Level 4), atau 30 (Level 8). |
+| Laba RpN sehari | Laba bersih (uang masuk dikurangi modal) dalam satu hari minimal sejumlah target. Target Rp40.000 (Level 3), Rp100.000 (Level 7), atau Rp150.000 (Level 10). |
+| Jual N minuman | Jual N barang berkategori minuman. Target 50 (Level 6) atau 90 (Level 9). |
 
 ### Tabel quest level (lengkap)
 
@@ -614,7 +618,7 @@ Catatan: angka omzet yang tampil di game = target x faktor_macet(), dibulatkan k
 
 Pak Misran mengirim uang untuk Agus (anak, kuliah di kota) dan keperluan rumah tangga.
 Membayar bab level sama = ikut jadi syarat naik level itu.
-Lewat batas → batas diperpanjang **3 hari** dan target naik **10%**, paling banyak **2 kali**; lalu muncul dialog terlambat.
+Lewat batas → batas diperpanjang **3 hari** dan target naik **10%**, paling banyak **1 kali** per bab; lalu muncul dialog terlambat.
 
 **Barang yang sudah terbuka di hari pertama:** mi goreng, mi rebus, telur, biskuit, air mineral, sachet, ciki, permen
 
@@ -899,7 +903,7 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
   **Pak Misran:** Sudah, sudah... nanti Bapak ikut nangis.
 
   **Pak Misran:** Angkotnya sudah datang. Assalamualaikum, semuanya.
-  **Warga:** Waalaikumsalam, Pak. Hati-hati di jalan.
+  **Bu Eni:** Waalaikumsalam, Pak. Hati-hati di jalan.
 
   *Angkot itu membawa Pak Misran ke terminal, lalu ke kota.*
   *Di depan warung, Neo masih menoleh ke arah jalan, seolah menunggu angkot itu kembali.*
@@ -4576,7 +4580,7 @@ Mulai v1.0, plafon tip juga mengikuti **total belanja pembeli**: dibulatkan ke b
 
 Setelah punya upgrade QRIS (level 6), pelanggan bisa minta mini-game "Cek QRIS" saat membayar. Mulai v1.2 mini-game ini muncul **paling banyak sekali sehari** (sebelumnya 3 kali), supaya jualan tidak sering terpotong. Muncul pagi-siang hanya saat warung buka dan belum lewat pukul 17.00. Pembeli yang dapat mini-game ini bukan pembeli yang sama dengan pembawa tip.
 
-Cara mainnya: seret HP pembeli ke kode QRIS, lalu putuskan **TERIMA** atau **TOLAK**. Terima hanya kalau notifikasinya berhasil, nominalnya pas, nama warungnya benar, dan buktinya bukan palsu. Selain itu tolak. Durasi 39 detik dengan target **4** (v1.0; sebelumnya 7), tip maksimal Rp6.000 (**v1.4.1: Rp15.000**).
+Cara mainnya: seret HP pembeli ke kode QRIS, lalu putuskan **TERIMA** atau **TOLAK**. Terima hanya kalau notifikasinya berhasil, nominalnya pas, nama warungnya benar, dan buktinya bukan palsu. Selain itu tolak. Durasi 39 detik dengan target **4** (v1.0; sebelumnya 7), tip maksimal Rp15.000.
 
 Mulai v1.0 lebih mudah dibaca: HP pembeli **diperbesar 1,45×** saat mengambil keputusan, area penting disorot, dan kalau HP dilepas dalam jarak dekat langsung otomatis memindai. Kalau salah menerima/menolak, alasannya ditampilkan singkat (2,5 detik) supaya bisa belajar dari kesalahan.
 
