@@ -4283,6 +4283,7 @@ Barang bertipe **layanan** (e-wallet, paket data, token listrik) tidak memakai s
 Selain dibeli sendiri, **roti** dan **jamu** datang sebagai titipan sales. Roti dititipkan Kang Dede, jamu Kang Oding. Barang ini tidak bisa dibeli lewat Belanja Online.
 
 - Kunjungan pertama hari ke-3 (jamu satu hari lebih lambat), setelah itu tiap 4-7 hari. Kalau stok habis, sales bisa dipanggil lagi hari itu juga.
+- **Jam datang sales:** kalau stok habis, **09.10-09.45**; kalau stok masih ada, **10.00-15.00**. Kalau kehabisan siang hari, sales dijadwalkan ulang **10-25 menit game** kemudian (sekitar 7-16 detik nyata di kecepatan Normal). Syaratnya masih ada **>20 menit** sebelum jam tutup wajib: kios milik tutup 24.00 (Kamis ronda 22.00), jadi lewat **23.40** (atau **21.40** Kamis) tidak dijadwalkan lagi - tunggu besok pagi. Buka sampai tengah malam tidak membuat sales datang lebih awal.
 - Jumlah titip per kunjungan: **10** (Level 1-4), **20** (Level 5-7), **30** (Level 8 ke atas).
 - Roti basi setelah **7 hari** dan stoknya berkurang otomatis; jamu tidak basi.
 - Saat sales datang, kamu membayar barang yang sudah laku × modal: roti Rp2.750, jamu Rp3.100. Kalau uang tidak cukup, selisihnya jadi tunggakan.
