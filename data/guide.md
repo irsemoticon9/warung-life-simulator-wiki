@@ -4797,6 +4797,20 @@ Seminggu sekali (hari dipilih acak), Pak Misran bangun pukul **03.00**, sholat t
 | Semoga badan sehat dan kuat besok | Energi berkurang lebih lambat seharian besok (×0,75) |
 | Semoga negeri ini baik-baik saja | Sama seperti doa musibah, plus doa untuk negeri |
 
+**Hitungan doa "warung ramai pembeli besok" (dari kode v1.4.2):**
+
+Doa ini mengubah **jeda datang pembeli** dengan pengali `1 / 1,05 = 0,952381`. Artinya jeda jadi **95,24%** dari biasa, jadi pembeli datang **1,05 kali = +5% lebih sering**. Pengali ini dikalikan paling akhir ke rumus jeda, jadi **bertumpuk** dengan promosi, upgrade ramai, dan faktor lain.
+
+Contoh (Casual, jeda dasar 5-11 detik, tanpa faktor lain):
+
+| Jam | Tanpa doa | Dengan doa | Tambah |
+|---|---|---|---|
+| 09.00-10.00 (pengali jam 0,55) | 3,85-8,47 dtk, rata 6,16 → **9,74 pembeli/menit** | 3,67-8,07 dtk, rata 5,87 → **10,23/menit** | +0,49/menit |
+| 13.00-15.30 (pengali jam 1,3) | 9,10-20,02 dtk, rata 14,56 → **4,12/menit** | 8,67-19,07 dtk, rata 13,87 → **4,33/menit** | +0,21/menit |
+| 21.00-24.00 (pengali jam 3,5) | 24,5-53,9 dtk, rata 39,2 → **1,53/menit** | 23,33-51,33 dtk, rata 37,33 → **1,61/menit** | +0,08/menit |
+
+Efeknya **+5% relatif**, bukan +5 pembeli. Jadi makin ramai jamnya, makin besar tambahan mutlaknya (jam 09.00 +0,49/menit vs malam +0,08/menit). Berlaku **1 hari buka berikutnya**; kalau besoknya Jumat/libur, efeknya geser ke hari buka setelahnya. Teks di game tidak menampilkan angka ini - ini dari dekompilasi.
+
 ## 12. Tips & Trik
 
 ### Tips Pemula
