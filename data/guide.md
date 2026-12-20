@@ -4797,11 +4797,19 @@ Seminggu sekali (hari dipilih acak), Pak Misran bangun pukul **03.00**, sholat t
 | Semoga badan sehat dan kuat besok | Energi berkurang lebih lambat seharian besok (×0,75) |
 | Semoga negeri ini baik-baik saja | Sama seperti doa musibah, plus doa untuk negeri |
 
-**Hitungan doa "warung ramai pembeli besok" (dari kode v1.4.2):**
+**Hitungan lengkap semua doa (dari kode v1.4.2):**
 
-Doa ini mengubah **jeda datang pembeli** dengan pengali `1 / 1,05 = 0,952381`. Artinya jeda jadi **95,24%** dari biasa, jadi pembeli datang **1,05 kali = +5% lebih sering**. Pengali ini dikalikan paling akhir ke rumus jeda, jadi **bertumpuk** dengan promosi, upgrade ramai, dan faktor lain.
+| Doa | Angka kode | Efek hitungan | Lama |
+|---|---|---|---|
+| Ramai | `RAMAI_DOA=1,05`; jeda ×`1/1,05=0,952381` | Pembeli datang **+5%** | 1 hari buka |
+| Tanpa hutang | `tawar_hutang()` → `false` | Peluang minta hutang jadi **0** | 3 hari |
+| Nasib / Negeri | `NASIB_DOA=0,5`; `pengali_sial()×0,5` | **Semua kejadian buruk setengah** | 3 hari |
+| Sewa | `ceil(sewa/2/1000)×1000` | Sewa **setengah harga** | sekali |
+| Akrab | `akrab()=100` → `pengali_akrab=1+0,6×100/100` | Peluang tiap warga **×1,6 (+60%)** | 1 hari, sekali |
+| Hutang lancar | `tempo=besok`, `tak_bayar=false` | Hutang "belum" **pasti dibayar besok** | 1 hari |
+| Sehat | `PENGALI_DOA_SEHAT=0,75` | Energi berkurang **×0,75 (hemat 25%)** | 1 hari |
 
-Contoh (Casual, jeda dasar 5-11 detik, tanpa faktor lain):
+**Doa ramai - detail.** Pengali `1/1,05=0,952381` dikalikan paling akhir ke rumus jeda, jadi **bertumpuk** dengan promosi, upgrade ramai, dan faktor lain. Contoh (Casual, jeda dasar 5-11 detik, tanpa faktor lain):
 
 | Jam | Tanpa doa | Dengan doa | Tambah |
 |---|---|---|---|
@@ -4809,7 +4817,27 @@ Contoh (Casual, jeda dasar 5-11 detik, tanpa faktor lain):
 | 13.00-15.30 (pengali jam 1,3) | 9,10-20,02 dtk, rata 14,56 → **4,12/menit** | 8,67-19,07 dtk, rata 13,87 → **4,33/menit** | +0,21/menit |
 | 21.00-24.00 (pengali jam 3,5) | 24,5-53,9 dtk, rata 39,2 → **1,53/menit** | 23,33-51,33 dtk, rata 37,33 → **1,61/menit** | +0,08/menit |
 
-Efeknya **+5% relatif**, bukan +5 pembeli. Jadi makin ramai jamnya, makin besar tambahan mutlaknya (jam 09.00 +0,49/menit vs malam +0,08/menit). Berlaku **1 hari buka berikutnya**; kalau besoknya Jumat/libur, efeknya geser ke hari buka setelahnya. Teks di game tidak menampilkan angka ini - ini dari dekompilasi.
+Efeknya **+5% relatif**, bukan +5 pembeli. Makin ramai jamnya, makin besar tambahan mutlaknya (jam 09.00 +0,49/menit vs malam +0,08/menit). Berlaku **1 hari buka berikutnya**; kalau besoknya Jumat/libur, geser ke hari buka setelahnya.
+
+**Doa musibah (Nasib/Negeri) - detail.** Pengali sial 0,5 dikalikan ke peluang kejadian buruk:
+
+| Kejadian | Normal | Dengan doa | + sholat 5 waktu (×0,9) |
+|---|---|---|---|
+| Pencurian | 8% | **4%** | 3,6% |
+| Uang palsu | 5% | **2,5%** | 2,25% |
+| Tikus | 7% | **3,5%** | 3,15% |
+| Warga tak bayar hutang | 10% | **5%** | 4,5% |
+| Palak (bobot) | ×1 | **×0,5** | ×0,45 |
+
+Bertumpuk dengan infak: Rp20rb/50rb/100rb → ×0,95/0,90/0,85. Contoh doa + infak 100rb: pencurian 8% × 0,5 × 0,85 = **3,4%**.
+
+**Doa sewa - detail.** Setengah harga, dibulatkan ke Rp1.000 atas: Rp500.000→**Rp250.000** (Level 9-10), Rp400.000→Rp200.000, Rp300.000→Rp150.000, Rp200.000→Rp100.000, Rp100.000→Rp50.000. Tidak muncul kalau kios sudah milik sendiri.
+
+**Doa akrab - detail.** `akrab()=100` → tingkat "Sudah seperti keluarga" → `×1,6`. Bonus peran ikut: kurir & Haji Doni `0,05 × (tingkat-1) = 0,15` → kurir **15% lebih cepat**, Haji Doni **+15%**.
+
+**Doa sehat - detail.** 09.00-21.00 = 720 menit × 0,039 = 28,08 poin → dengan doa **21,06 poin** (hemat 7,02). Kalau rumah renovasi: 0,85 × 0,75 = **0,6375** (hemat 36,25%).
+
+Teks di game tidak menampilkan angka-angka ini - semuanya dari dekompilasi.
 
 ## 12. Tips & Trik
 
