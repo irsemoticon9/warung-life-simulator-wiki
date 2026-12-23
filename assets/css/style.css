@@ -427,12 +427,12 @@ body{overflow-x:hidden}
 .announce-kicker{display:flex;align-items:center;gap:9px;font:700 11px "Space Grotesk",sans-serif;letter-spacing:1.6px}
 .announce-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #e9a84c33;flex:none}
 .announce-date{font-size:11px;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--nav-pill-bg);color:var(--nav-pill-fg);white-space:nowrap}
-.announce-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:30px;padding:26px 26px 28px;align-items:center}
+.announce-body{display:grid;grid-template-columns:1fr;gap:22px;padding:26px 26px 28px;align-items:start}
 .announce-copy{min-width:0}
 .announce-eyebrow{margin:0 0 6px;font:700 11px "Space Grotesk",sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}
 .announce-copy h2{margin:0 0 10px;font-size:clamp(28px,2.6vw,36px);line-height:1.1;letter-spacing:-1px;color:var(--strong)}
-.announce-lead{margin:0 0 16px;max-width:56ch;color:var(--li);font-size:13px;line-height:1.65}
-.announce-list{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr;gap:7px}
+.announce-lead{margin:0 0 16px;max-width:70ch;color:var(--li);font-size:13px;line-height:1.65}
+.announce-list{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 26px}
 .announce-list li{position:relative;padding-left:16px;color:var(--li);font-size:13px;line-height:1.5}
 .announce-list li::before{content:"";position:absolute;left:0;top:.58em;width:6px;height:6px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
 .announce-list li strong{color:var(--strong);font-weight:600}
@@ -440,24 +440,18 @@ body{overflow-x:hidden}
 .announce-source{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 14px;border:1px solid var(--line-strong);border-radius:10px;background:var(--panel2);color:var(--strong);font-size:12px;font-weight:700;transition:border-color .2s,background .2s,color .2s}
 .announce-source:hover{border-color:var(--accent);background:var(--wash);color:var(--accent)}
 .announce-note{max-width:36ch;color:var(--tiny);font-size:12px;line-height:1.5}
-.announce-media{min-width:0}
-.announce-player{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b0906}
-.announce-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
-.announce-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px;border-top:1px solid var(--line);background:var(--panel2)}
-.announce-tab{display:flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--muted);font:600 12px "DM Sans",sans-serif;transition:border-color .2s,background .2s,color .2s}
-.announce-tab span{color:var(--tiny);font-weight:400}
-.announce-tab:hover{border-color:var(--line-strong);color:var(--strong)}
-.announce-tab.is-active{border-color:var(--accent);background:var(--wash);color:var(--strong)}
-.announce-tab.is-active span{color:var(--muted)}
-.announce-caption{margin:9px 2px 0;color:var(--muted);font-size:12px;line-height:1.5}
+.announce-media{display:grid;grid-template-columns:repeat(2,minmax(0,400px));gap:14px;min-width:0;max-width:814px}
+.announce-video{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b0906}
+.announce-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.announce-video figcaption{padding:7px 11px;border-top:1px solid var(--line);background:var(--panel2);color:var(--muted);font-size:12px;line-height:1.4}
 @media(max-width:900px){
- .announce-body{grid-template-columns:1fr;gap:22px;padding:22px 20px 24px}
- .announce-media{max-width:640px;width:100%}
+ .announce-body{gap:20px;padding:22px 20px 24px}
+ .announce-media{grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px;width:100%}
 }
 @media(max-width:560px){
  .announce-top{padding:11px 16px}
  .announce-body{padding:18px 15px 20px}
  .announce-copy h2{font-size:27px}
- .announce-tabs{gap:6px;padding:8px}
- .announce-tab{font-size:11px;gap:5px}
+ .announce-list{grid-template-columns:1fr}
+ .announce-media{grid-template-columns:1fr;max-width:100%}
 }
