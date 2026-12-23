@@ -825,6 +825,8 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
 
   function showOnlyCurrentSection() {
     const cur = currentPageKey();
+    const announce = document.querySelector(".announce");
+    if (announce) announce.style.display = cur === "beranda" ? "" : "none";
     const headings = [...content.querySelectorAll("h2")];
     const navGroups = document.querySelector(".nav-groups");
     if (cur === "beranda") {
