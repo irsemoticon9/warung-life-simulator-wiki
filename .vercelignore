@@ -1,0 +1,13 @@
+.git
+.superpowers
+anti-slop
+_mockshots
+docs
+tests
+README.md
+DESIGN.md
+audit-tests.txt
+img_list.txt
+out.txt
+testout.txt
+_list_img.py
