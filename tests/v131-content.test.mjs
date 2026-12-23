@@ -87,7 +87,7 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
       "VERSION 1.4.2",
       "Update v1.4.2",
       "assets/js/app.js?v=81",
-      "assets/css/style.css?v=59",
+      "assets/css/style.css?v=60",
       "favicon.png?v=41",
       "warung-life-logo.png?v=41",
       "assets/img/game/peta/peta-desa.webp",
@@ -108,6 +108,6 @@ test("app.js memetakan judul soft navigation ke v1.4.2", () => {
 });
 
 test("cache PWA dan README memakai versi v1.4.2", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.2-20261219j"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v1.4.2-20261219j"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v1.4.2-20261219k"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v1.4.2-20261219k"], "README.md");
 });
