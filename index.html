@@ -10,7 +10,7 @@
   
   
   <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=60">
+  <link rel="stylesheet" href="assets/css/style.css?v=61">
   <link rel="manifest" href="manifest.json">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Warung Wiki">
@@ -87,7 +87,8 @@
         </div>
         <div class="announce-body">
           <div class="announce-copy">
-            <h2 id="announceTitle"><span>BIG UPDATE</span>Warung Life Simulator 2.0</h2>
+            <p class="announce-eyebrow">BIG UPDATE</p>
+            <h2 id="announceTitle">Warung Life Simulator 2.0</h2>
             <p class="announce-lead">Neo Paw Studio mengumumkan update besar Versi 2.0. Berikut sorotan yang dibagikan di akun developer <strong>@agushermawann</strong>.</p>
             <ul class="announce-list">
               <li><strong>10 bangunan</strong> dengan tampilan baru</li>
@@ -100,25 +101,22 @@
               <li>Masih banyak perbaikan lainnya &mdash; <strong>game tetap ringan</strong></li>
             </ul>
             <div class="announce-foot">
-              <a class="announce-source" href="https://www.threads.com/@agushermawann/post/DhPJqrcmHR4" target="_blank" rel="noopener">Lihat postingan asli di Threads ↗</a>
+              <a class="announce-source" href="https://www.threads.com/@agushermawann/post/DhPJqrcmHR4" target="_blank" rel="noopener">Lihat postingan asli di Threads <span aria-hidden="true">&#8599;</span></a>
               <span class="announce-note">Info dari postingan developer. Wiki ini fanmade dan tidak resmi.</span>
             </div>
           </div>
           <div class="announce-media">
-            <figure class="announce-video">
-              <video controls playsinline preload="metadata" width="1276" height="720" aria-label="Video pengumuman Warung Life Simulator 2.0, klip 1">
+            <div class="announce-player">
+              <video id="announceVideo" controls playsinline preload="metadata" width="1276" height="720" aria-label="Video pengumuman Warung Life Simulator 2.0, klip 1">
                 <source src="assets/video/wls-2-0-klip-1.mp4" type="video/mp4">
                 Browser tidak mendukung video. <a href="assets/video/wls-2-0-klip-1.mp4">Unduh klip 1</a>.
               </video>
-              <figcaption><b>Klip 1</b> &middot; 60 detik</figcaption>
-            </figure>
-            <figure class="announce-video">
-              <video controls playsinline preload="metadata" width="1276" height="720" aria-label="Video pengumuman Warung Life Simulator 2.0, klip 2">
-                <source src="assets/video/wls-2-0-klip-2.mp4" type="video/mp4">
-                Browser tidak mendukung video. <a href="assets/video/wls-2-0-klip-2.mp4">Unduh klip 2</a>.
-              </video>
-              <figcaption><b>Klip 2</b> &middot; 35 detik</figcaption>
-            </figure>
+              <div class="announce-tabs" role="group" aria-label="Pilih klip video">
+                <button type="button" class="announce-tab is-active" data-src="assets/video/wls-2-0-klip-1.mp4" data-label="Klip 1" data-dur="60 detik" aria-pressed="true">Klip 1 <span>60 detik</span></button>
+                <button type="button" class="announce-tab" data-src="assets/video/wls-2-0-klip-2.mp4" data-label="Klip 2" data-dur="35 detik" aria-pressed="false">Klip 2 <span>35 detik</span></button>
+              </div>
+            </div>
+            <p class="announce-caption" id="announceCaption">Klip 1 &middot; 60 detik &middot; Video dari postingan developer</p>
           </div>
         </div>
       </section>
@@ -178,6 +176,26 @@
   <div class="mobile-backdrop" id="backdrop"></div>
   <script src="assets/vendor/marked.min.js"></script>
   <script src="assets/vendor/purify.min.js"></script>
+  <script>
+    (() => {
+      const video = document.getElementById("announceVideo");
+      const caption = document.getElementById("announceCaption");
+      const tabs = [...document.querySelectorAll(".announce-tab")];
+      if (!video || !tabs.length) return;
+      tabs.forEach((tab) => tab.addEventListener("click", () => {
+        tabs.forEach((t) => {
+          const on = t === tab;
+          t.classList.toggle("is-active", on);
+          t.setAttribute("aria-pressed", String(on));
+        });
+        video.pause();
+        video.querySelector("source").src = tab.dataset.src;
+        video.setAttribute("aria-label", `Video pengumuman Warung Life Simulator 2.0, ${tab.dataset.label.toLowerCase()}`);
+        video.load();
+        if (caption) caption.textContent = `${tab.dataset.label} \u00b7 ${tab.dataset.dur} \u00b7 Video dari postingan developer`;
+      }));
+    })();
+  </script>
   <script>window.GUIDE_PAGE = "beranda";</script>
   <script src="assets/js/app.js?v=81"></script>
 </body>
