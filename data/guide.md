@@ -34,7 +34,7 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 | pak_galeh | <img class="ikon" src="assets/img/game/warga/pak-galeh.webp" alt=""> Pak Galeh | Warga desa (v2.0) |
 | tukang_parkir | <img class="ikon" src="assets/img/game/warga/tukang-parkir.webp" alt=""> Mang Jaja | Warga desa (v2.0) |
 
-Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama dengan ibu rumah tangga, anak, dan kantoran, tetapi **bukan NPC jalan-jalan** di v1.4.2. Mereka hanya muncul di adegan pamit; mode pengganti penjaga juga masih nonaktif (`PILIH_PENJAGA_AKTIF = false`).
+Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama dengan ibu rumah tangga, anak, dan kantoran, tetapi **bukan NPC jalan-jalan** di v2.0. Mereka hanya muncul di adegan pamit; mode pengganti penjaga juga masih nonaktif (`PILIH_PENJAGA_AKTIF = false`).
 
 **Warga lain yang muncul di jalan:**
 
@@ -880,7 +880,7 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
 
 ### Naskah Lengkap Epilog
 
-- **Syarat muncul:** di v1.4.2 epilog **belum bisa terpicu otomatis**: adegan ini dipanggil lewat `sinematik: "pamit_misran"`, tapi tidak ada jalur di game yang mengatur tujuan itu. Jadi naskah di bawah adalah isi adegan yang tersedia di data, bukan sesuatu yang dijamin tampil setelah tamat.
+- **Syarat muncul:** hingga v2.0 epilog **belum bisa terpicu otomatis**: adegan ini dipanggil lewat `sinematik: "pamit_misran"`, tapi tidak ada jalur di game yang mengatur tujuan itu. Jadi naskah di bawah adalah isi adegan yang tersedia di data, bukan sesuatu yang dijamin tampil setelah tamat.
 - **Tipe:** Cinema (sinematik), tidak ada pilihan jawaban, hanya menonton
 
 #### Tahap 1 - Rumah lalu warung · Pak Misran (tidak diikat jam)
@@ -4289,7 +4289,7 @@ Zona mengikuti meter jarak saat melempar: **Dekat** 0,06-0,28, **Tengah** 0,40-0
 
 Tiap kali masuk area mancing, muncul 3 ikan (satu per zona) dan kadang 1 ikan tambahan di zona acak (peluang 60%). Kalau ikan tersisa kurang dari 3, kolam diisi lagi dengan 3 ikan baru (plus kemungkinan 1 tambahan). Jendela = detik untuk mengetuk setelah ikan menyambar; ikan langka lebih gesit. Ikan dewa dan Mustika Naga tidak ikut undian bobot zona: keduanya hanya diundi saat ikan muncul di zona **Jauh** dan setelah lemparan pertama sesi (jadi tidak muncul di 3 ikan awal). Peluangnya 0,6% (dewa) dan 0,3% (Mustika Naga) per kemunculan ikan di zona Jauh, diundi terpisah sebelum ikan biasa, dan tidak ikut digandakan iklan x2. Sifat ikan di tabel: **tenang** = paling gampang, **sentak** = menyambar-nyambar, **berat** = tarikan rata tapi kuat, **campur** = campuran tenang dan sentak; dewa dan naga paling kuat.
 
-**Perubahan v1.4:** 6 ikan baru ditambahkan dan **harga lele, gabus, baung turun 30%** karena memancing seharian dulu terlalu untung. Energi per lemparan naik dari 3% jadi **5%**, waktu 3 menit per lemparan. Ikan Mustika Naga bercahaya (ungu) hanya muncul pukul **18.00-20.00**, maksimal 1 ekor per hari, dan penampakannya diundi terpisah seperti ikan dewa. *(Catatan: komentar data menyebut "Bu Ida beli maks Rp300.000/hari", tapi batas itu **tidak ada di skrip v1.4.2**. Fungsi `jual_hasil_alam()` menjual semua isi Tas tanpa plafon. Anggap tidak ada batas.)*
+**Perubahan v1.4:** 6 ikan baru ditambahkan dan **harga lele, gabus, baung turun 30%** karena memancing seharian dulu terlalu untung. Energi per lemparan naik dari 3% jadi **5%**, waktu 3 menit per lemparan. Ikan Mustika Naga bercahaya (ungu) hanya muncul pukul **18.00-20.00**, maksimal 1 ekor per hari, dan penampakannya diundi terpisah seperti ikan dewa. *(Catatan: komentar data menyebut "Bu Ida beli maks Rp300.000/hari", tapi batas itu **tidak ada di skrip game (dicek hingga v2.0)**. Fungsi `jual_hasil_alam()` menjual semua isi Tas tanpa plafon. Anggap tidak ada batas.)*
 
 
 
@@ -4487,6 +4487,7 @@ Bonus:
 - Iklan x2 = menggandakan jumlah ikan biasa (kecuali ikan dewa dan Mustika Naga)
 - Ikan dewa: legendaris, hanya di zona Jauh, peluang 0,6% per kemunculan ikan di zona Jauh, diundi terpisah sebelum ikan biasa
 - Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, hanya di zona Jauh, peluang 0,3% per kemunculan ikan di zona Jauh, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
+- **Pengaruh umpan dan joran (v2.0):** umpan menaikkan peluang ikan legendaris sampai **2,5x** (Udang Emas: Mustika Naga **0,75%**, Ikan Dewa **1,50%**). Joran **tidak** menaikkan peluang muncul, hanya memperlebar waktu ketuk (Mustika Naga: 0,20 sampai 0,30 detik) dan memperkuat senar. Tabel lengkap di [17.3 Belanja di Toserba](#173-belanja-di-toserba-dus-tas-joran-umpan-akuarium).
 - 5 ikan baru v1.4 lainnya ikut undian biasa: **Ikan sepat** (Rp700), **Ikan betok** (Rp1.200), **Ikan tawes** (Rp2.500), **Belut sawah** (Rp4.000), **Ikan gurame** (Rp7.500). Harga, peluang, dan jendela ketuk lengkap di [8.2 Harga Ikan](#82-harga-ikan).
 
 #### Peluang Tiap Ikan per Zona
@@ -4947,7 +4948,7 @@ Teks di game tidak menampilkan angka-angka ini - semuanya dari dekompilasi.
 
 ### Tips Pemula
 
-Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan logic v1.4.2).
+Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan logic v2.0).
 
 **Membuka warung (hari 1)**
 
@@ -6047,6 +6048,24 @@ Tab Umpan: 1 bungkus isi 10, satu lemparan memakai satu umpan, stok paling banya
 | <img class="ikon" src="assets/img/game/barang/umpan-cacing.webp" alt=""> Cacing | Rp1.500 | Ikan lebih cepat datang |
 | <img class="ikon" src="assets/img/game/barang/umpan-pelet.webp" alt=""> Pelet Wangi | Rp4.000 | Ikan langka mulai tertarik |
 | <img class="ikon" src="assets/img/game/barang/umpan-udang.webp" alt=""> Udang Emas | Rp10.000 | Kesukaan ikan dewa dan Ikan Mustika Naga |
+
+**Angka pasti peluang Umpan (per ikan di zona Jauh, sesudah lemparan pertama):**
+
+| Umpan | Pengali | Tunggu ikan | Ikan Dewa (dasar 0,60%) | Mustika Naga (dasar 0,30%, 18.00-20.00) |
+|---|---|---|---|---|
+| Tanpa umpan | 1,0x | 100% | 0,60% (~1/167) | 0,30% (~1/333) |
+| Cacing (Rp1.500/10) | 1,15x | 0,88x | 0,69% (~1/145) | 0,345% (~1/290) |
+| Pelet Wangi (Rp4.000/10) | 1,6x | 0,76x | 0,96% (~1/104) | 0,48% (~1/208) |
+| Udang Emas (Rp10.000/10) | 2,5x | 0,65x | 1,50% (~1/67) | 0,75% (~1/133) |
+
+**Angka pasti Joran (tidak menaikkan peluang muncul, hanya waktu ketuk dan kekuatan senar):**
+
+| Joran | Harga | Pengali jendela ketuk | Waktu ketuk Mustika Naga (dasar 0,20 dtk) | Kekuatan senar |
+|---|---|---|---|---|
+| Joran Bambu (bawaan) | Gratis | 1,0x | 0,20 detik | 1,0x |
+| Joran Fiber | Rp50.000 | 1,15x | 0,23 detik | 1,2x |
+| Joran Karbon | Rp125.000 | 1,3x | 0,26 detik | 1,45x |
+| Joran Juragan | Rp300.000 | 1,5x | 0,30 detik | 1,75x |
 
 ### 17.4 Vitamin dr. Ferry
 
