@@ -5200,9 +5200,9 @@ Papan di server diperbarui tiap 30 menit, dan angka jempol di atas 1.000 ditulis
 
 *Cara wiki tahu: server menyimpan dua daftar kode warung: satu untuk pendukung (emas), satu untuk Warga Peduli (platinum). Kode tiap warung di papan dicocokkan dengan daftar itu, jadi warnanya bukan tebakan.*
 
-## 14. Fitur Baru v1.4.2
+## 14. Fitur Baru v2.0
 
-Ringkasan resmi "Yang Baru" di game untuk v1.4, v1.4.1, dan v1.4.2, ditambah catatan dari data gameplay APK. Isi v1.4.2 ada di 14.12; bagian 14.1-14.11 adalah ringkasan v1.4/v1.4.1.
+Ringkasan resmi "Yang Baru" di game untuk v1.4, v1.4.1, v1.4.2, dan v2.0, ditambah catatan dari data gameplay APK. Ringkasan v1.4.2 ada di 14.12; bagian 14.1-14.11 adalah ringkasan v1.4/v1.4.1; rincian v2.0 ada di Bab 17.
 
 ### 14.1 Ringkasan dari game
 
@@ -5442,7 +5442,7 @@ Bagian ini diambil langsung dari skrip game (`.gdc` yang didekompilasi), jadi an
 - Kode build Android **64**, iOS **62**.
 - Verifikasi pembelian (Tanpa Iklan/Dukungan) lewat edge function `verifikasi-pembelian`; kode promo & kode pendukung juga diverifikasi server.
 
-### 14.12 Fitur Baru v1.4.2
+### 14.12 Ringkasan v1.4.2
 
 Ringkasan resmi dari layar **Yang Baru** di game (versi terpasang **1.4.2**, build Android 64):
 
@@ -5899,7 +5899,7 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 ### v0.38 (versi dasar wiki ini)
 
 Wiki ini pertama kali ditulis untuk versi 0.38, jadi sebagian besar bagian di atas menggambarkan kondisi game saat v0.38, lengkap dengan pembaruan v0.39, v0.40, dan v1.0 yang disebut di halaman ini. Riwayat perubahan lengkap v0.38 terhadap versi sebelumnya tidak bisa direkonstruksi dari file yang tersedia, karena build v0.37 tidak tersedia untuk dibandingkan.
-## 17. Fitur Baru v2.0
+## 17. Rincian Fitur Baru v2.0
 
 Bagian ini ditulis dari APK resmi **v2.0 (build 68, versionCode 68, iOS 66)** yang terpasang 24 Desember 2026. Rilis 2.0 sudah resmi; build 65, 67, dan 68 dirilis di hari yang sama. Inti jualan, harga barang, misi level, dan angka mini-game lama tidak berubah, yang baru adalah tempat, cerita, belanja di Toserba, beberapa perubahan tampilan, dan penyempurnaan di build 67 (lihat 17.14) serta build 68 (lihat 17.15).
 
