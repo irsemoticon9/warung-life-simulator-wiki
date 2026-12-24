@@ -40,7 +40,7 @@ Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama den
 
 <div class="galeri">
 <figure><img src="assets/img/game/warga/haji-doni.webp" alt="Haji Doni" loading="lazy" width="96" height="96"><figcaption>Haji Doni</figcaption></figure>
-<figure><img src="assets/img/game/warga/preman.webp" alt="Preman" loading="lazy" width="96" height="96"><figcaption>Preman</figcaption></figure>
+<figure><img src="assets/img/game/warga/preman.webp" alt="Bravy (Preman)" loading="lazy" width="96" height="96"><figcaption>Bravy (Preman)</figcaption></figure>
 <figure><img src="assets/img/game/warga/kucing.webp" alt="Neo" loading="lazy" width="96" height="96"><figcaption>Neo (kucing)</figcaption></figure>
 <figure><img src="assets/img/game/potret/agus.webp" alt="Agus" loading="lazy" width="160" height="160"><figcaption>Agus (anak Pak Misran)</figcaption></figure>
 <figure><img src="assets/img/game/potret/fariz.webp" alt="Mas Fariz" loading="lazy" width="160" height="160"><figcaption>Mas Fariz</figcaption></figure>
