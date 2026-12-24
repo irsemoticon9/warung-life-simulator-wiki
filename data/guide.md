@@ -4487,7 +4487,7 @@ Bonus:
 - Iklan x2 = menggandakan jumlah ikan biasa (kecuali ikan dewa dan Mustika Naga)
 - Ikan dewa: legendaris, hanya di zona Jauh, peluang 0,6% per kemunculan ikan di zona Jauh, diundi terpisah sebelum ikan biasa
 - Ikan Mustika Naga (v1.4): legendaris bercahaya ungu, hanya di zona Jauh, peluang 0,3% per kemunculan ikan di zona Jauh, **hanya bisa dipancing pukul 18.00-20.00 waktu game** (di luar jam itu tidak akan muncul), maksimal 1 ekor per hari, diundi terpisah (`"jam": [18.0, 20.0]`, `"maks_hari": 1` di `hasil_alam.json`)
-- **Pengaruh umpan dan joran (v2.0):** umpan menaikkan peluang ikan legendaris sampai **2,5x** (Udang Emas: Mustika Naga **0,75%**, Ikan Dewa **1,50%**). Joran **tidak** menaikkan peluang muncul, hanya memperlebar waktu ketuk (Mustika Naga: 0,20 sampai 0,30 detik) dan memperkuat senar. Tabel lengkap di [17.3 Belanja di Toserba](#173-belanja-di-toserba-dus-tas-joran-umpan-akuarium).
+- **Pengaruh umpan dan joran (v2.0):** umpan menaikkan peluang ikan legendaris sampai **2,5x** (Udang Emas: Mustika Naga **0,75%**, Ikan Dewa **1,50%**). Joran **tidak** menaikkan peluang muncul, hanya memperlebar waktu ketuk (Mustika Naga: 0,20 sampai 0,30 detik) dan memperkuat senar. Tabel lengkap di bawah.
 - 5 ikan baru v1.4 lainnya ikut undian biasa: **Ikan sepat** (Rp700), **Ikan betok** (Rp1.200), **Ikan tawes** (Rp2.500), **Belut sawah** (Rp4.000), **Ikan gurame** (Rp7.500). Harga, peluang, dan jendela ketuk lengkap di [8.2 Harga Ikan](#82-harga-ikan).
 
 #### Peluang Tiap Ikan per Zona
@@ -4516,6 +4516,47 @@ Ikan biasa diundi dengan bobot `ZONA` di `mg_mancing.gd`; satu ikan muncul per z
 | Ikan Mustika Naga | Rp250.000 | 0,3% | jam 18.00-20.00, maks 1 ekor/hari | 0,2 detik |
 
 Rata-rata harga ikan biasa per kemunculan (belum termasuk legendaris): **Dekat ±Rp803**, **Tengah ±Rp1.942**, **Jauh ±Rp2.716**. Jadi zona Jauh paling cuan (lebih dari 3× Dekat) dan satu-satunya tempat ikan legendaris.
+
+#### Rate Umpan untuk Semua Ikan
+
+Umpan **tidak** mengubah peluang ikan biasa di Dekat dan Tengah. Umpan hanya mengalikan undian ikan legendaris di zona Jauh dan mempercepat ikan datang (pengali tunggu). Undian legendaris jalan lebih dulu, jadi jatah ikan biasa di Jauh berkurang sedikit. Angka di bawah = peluang dapat ikan itu tiap satu ikan muncul di zona **Jauh**, sesudah lemparan pertama dan pukul 18.00-20.00 (Dewa dan Mustika sama-sama aktif). Di luar jam itu Mustika tidak diundi, jadi angka ikan biasa naik tipis (selisih di bawah 0,5 poin persen).
+
+| Ikan | Tanpa umpan | Cacing 1,15x | Pelet Wangi 1,6x | Udang Emas 2,5x |
+|---|---:|---:|---:|---:|
+| Ikan nila | 34,5% | 34,4% | 34,3% | 34,0% |
+| Ikan lele | 32,7% | 32,7% | 32,6% | 32,3% |
+| Ikan gabus | 15,5% | 15,5% | 15,4% | 15,3% |
+| Ikan tawes | 5,2% | 5,2% | 5,1% | 5,1% |
+| Belut sawah | 5,2% | 5,2% | 5,1% | 5,1% |
+| Ikan baung | 3,5% | 3,4% | 3,4% | 3,4% |
+| Ikan gurame | 2,6% | 2,6% | 2,6% | 2,6% |
+| Ikan dewa | 0,60% | 0,69% | 0,96% | 1,50% |
+| Ikan Mustika Naga | 0,30% | 0,345% | 0,48% | 0,75% |
+| Total peluang legendaris | 0,90% | 1,03% | 1,44% | 2,24% |
+
+Rate umpan menurut kode (`UMPAN` di `game_state.gd` dan `_ikan_baru` di `mg_mancing.gd`):
+
+| Umpan | Harga (isi 10) | Pengali legendaris | Pengali tunggu ikan | Efek |
+|---|---:|---:|---:|---|
+| Tanpa umpan | - | 1,0x | 1,0x | Tidak ada |
+| Cacing | Rp1.500 | 1,15x | 0,88x | Ikan lebih cepat datang, legendaris naik 15% |
+| Pelet Wangi | Rp4.000 | 1,6x | 0,76x | Ikan lebih cepat datang, legendaris naik 60% |
+| Udang Emas | Rp10.000 | 2,5x | 0,65x | Ikan paling cepat datang, legendaris naik 2,5x |
+
+Satu lemparan memakai satu umpan. Ikan di Dekat dan Tengah peluangnya tetap sama seperti tabel zona di atas, mau pakai umpan apa pun.
+
+#### Rate Joran
+
+Joran **tidak** mengubah persentase ikan sama sekali. Joran hanya memperlebar jendela ketuk saat ikan menyambar dan memperkuat senar (angka `UPGRADE_PANCING` di `game_state.gd`). Waktu ketuk di bawah dalam detik.
+
+| Joran | Harga | Pengali jendela | Wader | Ikan nila | Ikan gabus | Ikan dewa | Mustika Naga | Kekuatan senar |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Joran Bambu (bawaan) | Gratis | 1,0x | 0,95 | 0,85 | 0,75 | 0,30 | 0,20 | 1,0x |
+| Joran Fiber | Rp50.000 | 1,15x | 1,09 | 0,98 | 0,86 | 0,35 | 0,23 | 1,2x |
+| Joran Karbon | Rp125.000 | 1,3x | 1,24 | 1,11 | 0,98 | 0,39 | 0,26 | 1,45x |
+| Joran Juragan | Rp300.000 | 1,5x | 1,43 | 1,28 | 1,13 | 0,45 | 0,30 | 1,75x |
+
+Joran dan umpan dibeli di Toserba, lihat [17.3 Belanja di Toserba](#173-belanja-di-toserba-dus-tas-joran-umpan-akuarium).
 
 #### Trik Mancing
 
