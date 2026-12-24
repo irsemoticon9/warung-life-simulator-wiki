@@ -3,7 +3,7 @@
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
-> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 67, 24 Desember 2026)**. Ringkasan perubahan v1.4.2 ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142), fitur v2.0 di [17. Fitur Baru v2.0](#17-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 68, 24 Desember 2026)**. Ringkasan perubahan v1.4.2 ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142), fitur v2.0 di [17. Fitur Baru v2.0](#17-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
 
 ## 1. Daftar NPC & Pelanggan
 
@@ -5511,16 +5511,31 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 | Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka finalnya dikirim server dan bisa berbeda |
 | Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
 | Baju Juragan Emas | **Baju event mingguan**: masuk **Top 10.000** papan mingguan (dari 7 Des 2026; dicek server) |
-| Kemeja pantai | **Segera hadir** — di v2.0 kemeja ini sudah ada di lemari tetapi masih terkunci dengan keterangan "Segera hadir" |
+| Kemeja pantai | **Top 100.000 warung sepanjang 2026** — mulai dikirim ke Kotak Pesan **1 Januari 2027** sesudah peringkat dicek. Ketuk kartunya di lemari untuk membaca info ini (build 68) |
 | Baju koko putih | **Sesudah naik haji** |
 
 Catatan:
-- Tiap baju punya versi **"tanpa sandal"** untuk Pak Misran di rumah. Berkas aset mengonfirmasi 4 kostum utama: `baju_batik`, `baju_discord`, `baju_juragan`, `baju_koko`, masing-masing + versi `_tanpa_sandal`, plus `baju_sarung` dan `baju_bawaan`. Di mini-game cuci baju (Rinso/Molto) ada sprite pakaian warga: blus polkadot, daster, kardigan, rok, tunik.
+- Tiap baju punya versi **"tanpa sandal"** untuk Pak Misran di rumah. Berkas aset mengonfirmasi 5 kostum utama: `baju_batik`, `baju_discord`, `baju_juragan`, `baju_koko`, `baju_pantai`, masing-masing + versi `_tanpa_sandal`, plus `baju_sarung` dan `baju_bawaan`. Di mini-game cuci baju (Rinso/Molto) ada sprite pakaian warga: blus polkadot, daster, kardigan, rok, tunik.
 - Item yang belum terbuka tampil sebagai siluet dengan keterangan **"Segera hadir"**, **"Hadiah tester"**, atau syaratnya.
 - Koleksi tersimpan di server (`lemari-server`), jadi ikut akun dan tidak hilang saat pindah HP.
 - **Piala mingguan**: top 100 = emas, top 10.000 = perak, top 100.000 = perunggu, dihitung **Senin-Minggu**. Piala tampil di lemari piala dan di papan peringkat.
 
 ## 16. Change Log
+
+### v2.0 (build 68, 24 Desember 2026)
+
+Diverifikasi dari APK resmi `com.neopawstudio.warunglife` versionName **2.0**, versionCode **68** (iOS 66), terpasang 24 Desember 2026. Rilis susulan kedua di hari yang sama. Versi di dalam game tetap "2.0".
+
+**Fitur baru**
+- **Kemeja pantai jelas syaratnya**: kartu di lemari berlabel "Top 100.000 di 2026"; kalau diketuk muncul info bahwa kemeja ini hadiah untuk 100.000 warung teratas sepanjang 2026 dan mulai dikirim ke Kotak Pesan **1 Januari 2027** sesudah peringkat dicek.
+- **Tampilan warung tutup**: latar baru untuk warung saat pintu ditutup, di dalam maupun saat dilihat dari jalan.
+
+**Perubahan**
+- **Cerita Bravy diperjelas**: Bravy adalah anak buah YB; sejak Marapthon season 3 selesai kerjaannya sepi lalu ia mulai malak ke warung-warung (dulu disebut anak Pak Lurah). Kesempatan kedua juga menyebut ia menunggu kerjaan ramai lagi sambil mengangkut barang di pasar. Syarat, pilihan, dan hadiah tidak berubah.
+- **Rincian biaya harian**: kartu "Profit bersih hari ini" menampilkan baris "Biaya harian Rp..." kalau ada biaya harian; teks di aplikasi Kalender menyebut "(listrik, iuran, perlengkapan)" dan menghitung biaya dasar + biaya harian upgrade.
+- **Peta dan tabrakan**: beberapa titik tabrakan di warung, masjid, rumah, kamar, sawah, pasar, puskesmas, toserba, angkringan, alun-alun, SD, dan pesantren diperbaiki/ditambah; tulisan papan nama warung di peta digeser dan diperbesar; titik muncul kanan alun-alun digeser sedikit.
+- **Tampilan HUD**: label DANA/QRIS sekarang menyesuaikan tata letak atas dan lencana peringkat tidak menimpanya.
+- Teks terjemahan Inggris ikut ditambah untuk perubahan di atas.
 
 ### v2.0 (build 67, 24 Desember 2026)
 
@@ -5886,7 +5901,7 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 Wiki ini pertama kali ditulis untuk versi 0.38, jadi sebagian besar bagian di atas menggambarkan kondisi game saat v0.38, lengkap dengan pembaruan v0.39, v0.40, dan v1.0 yang disebut di halaman ini. Riwayat perubahan lengkap v0.38 terhadap versi sebelumnya tidak bisa direkonstruksi dari file yang tersedia, karena build v0.37 tidak tersedia untuk dibandingkan.
 ## 17. Fitur Baru v2.0
 
-Bagian ini ditulis dari APK resmi **v2.0 (build 67, versionCode 67, iOS 65)** yang terpasang 24 Desember 2026. Rilis 2.0 sudah resmi; build 65 dan build 67 dirilis di hari yang sama. Inti jualan, harga barang, misi level, dan angka mini-game lama tidak berubah, yang baru adalah tempat, cerita, belanja di Toserba, beberapa perubahan tampilan, dan penyempurnaan di build 67 (lihat 17.14).
+Bagian ini ditulis dari APK resmi **v2.0 (build 68, versionCode 68, iOS 66)** yang terpasang 24 Desember 2026. Rilis 2.0 sudah resmi; build 65, 67, dan 68 dirilis di hari yang sama. Inti jualan, harga barang, misi level, dan angka mini-game lama tidak berubah, yang baru adalah tempat, cerita, belanja di Toserba, beberapa perubahan tampilan, dan penyempurnaan di build 67 (lihat 17.14) serta build 68 (lihat 17.15).
 
 ### 17.1 Ringkasan resmi dari game
 
@@ -5957,7 +5972,7 @@ Cerita Dokter Push Rank terbuka mulai **Level Warung minimal 4** dan **hari ke-7
 Mini-game duel ketuk melawan preman **diganti duel tinju** (melawan Bravy):
 Lihat arah pukulan lawan, **geser** ke arah itu untuk menangkis, lalu **ketuk** untuk membalas. Menang **2 dari 3 ronde**. Satu duel 30 detik sungguhan berisi 12 pukulan yang makin lama makin cepat. Cara duel lama ada di 14.7.
 
-Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy Minta Maaf** bisa muncul: kalau ditolong, reputasi naik, diberi Rp100.000, dan Bravy berhenti memalak, ia bahkan ikut menjaga warung malam hari. Kalau ditolak, ia datang lagi 14 hari kemudian untuk kesempatan kedua.
+Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy Minta Maaf** bisa muncul: kalau ditolong, reputasi naik, diberi Rp100.000, dan Bravy berhenti memalak, ia bahkan ikut menjaga warung malam hari. Kalau ditolak, ia datang lagi 14 hari kemudian untuk kesempatan kedua. Di build 68 ceritanya diperjelas: Bravy adalah anak buah YB, sejak Marapthon season 3 selesai kerjaannya sepi lalu ia mulai malak ke warung-warung (syarat dan hadiah tidak berubah).
 - **CCTV dan preman:** setelah pernah menang duel, selama cerita Bravy Minta Maaf belum muncul, preman yang datang selalu nekat walau warung punya CCTV (CCTV tidak menurunkan peluang dan tetap dimintai uang). Sesudah cerita Bravy dimulai, palak preman berhenti.
 
 ### 17.7 Malam tahun baru dan iseng kampung
@@ -5975,7 +5990,7 @@ Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy M
 
 Hadiah Harian kini punya **kalender kedua 30 hari** di samping kalender pertama. Isinya bergantian: uang Rp25.000-Rp50.000, umpan (cacing/pelet/udang ×5), barang (sachet/mi rebus/teh botol/mi_goreng ×10), vitamin di hari ke-6/13/20/27, bebas iklan di hari ke-14/28, hadiah besar di hari ke-7 (Rp150.000), 21 (Rp300.000), dan 28. Hari ke-30: **bingkai Warung Rajin** untuk foto profil.
 
-Kostum baru **Kemeja pantai** juga sudah ada gambarnya di lemari (lihat Bab 15), tetapi di v2.0 masih terkunci "Segera hadir". Foto profil juga bertambah 9 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin. Pemain yang belum pernah memilih foto mendapat bonus **Rp100.000** lewat panel "BONUS GRATIS!" dan tombol "Pakai & ambil bonus".
+Kostum baru **Kemeja pantai** ada di lemari (lihat Bab 15). Sejak build 68 kartunya berlabel **"Top 100.000 di 2026"**; kalau diketuk muncul info: kemeja ini hadiah untuk 100.000 warung teratas sepanjang 2026 dan mulai dikirim ke Kotak Pesan 1 Januari 2027 sesudah peringkatnya dicek. Foto profil juga bertambah 9 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin. Pemain yang belum pernah memilih foto mendapat bonus **Rp100.000** lewat panel "BONUS GRATIS!" dan tombol "Pakai & ambil bonus".
 
 ### 17.10 Kejadian dan permintaan baru
 
@@ -6020,4 +6035,15 @@ Rilis susulan di hari yang sama dengan build 65. Nomor build naik dari 65 ke 67;
 - **Peta dan tampilan**: papan nama warung diperbesar, zebra cross dipindah, parkiran motor pindah ke depan rumah Pak Misran, pedagang pasar dipisah, alun-alun lebih lebar pandangannya (800 menjadi 900) dan kamera diangkat, titik muncul baru untuk puskesmas/toserba, TV kamar lebih tajam, TV cuaca lebih jelas, kotak pesan warung pindah ke kiri dock, tombol Atur Rak masuk dock, papan peringkat dan papan online dirapikan, lengan Salim dan pose pukul Iseng Kampung diperbaiki.
 - **Minigame**: Bersih-bersih dapat gelembung, tanda centang dan kilau, hitungan "Sisa noda: N", noda lebih pekat, sajadah versi baru. Molto memakai gambar bunga. Ikan legendaris yang tidak memenuhi syarat langsung kabur saat kail dilempar. Overlay Sunlight lebih tebal (0,45 menjadi 0,72). Panah akrab jadi lencana "Makin akrab!" plus peringkat.
 - **Lain-lain**: total belanja Toserba dihitung dari jumlah pembelian; teks pasar tutup berubah dari jam 7 malam menjadi jam 9 malam; iklan klakson kendaraan tetap berbunyi walau belum pernah tertabrak (peringatan AWAS tetap setelah pernah tertabrak); matel baru menandai hari penagihan setelah pilih bayar/sita; biaya pilihan cerita dipotong setelah dialog selesai; kewajiban ronda dicek setelah jam kumpul ronda; lagu latar siang mengecil dari 1,49 MB ke 0,86 MB.
+
+### 17.15 Perubahan build 68 (24 Desember 2026)
+
+Rilis susulan kedua di hari yang sama. Nomor build naik dari 67 ke 68 (iOS 66); base APK hanya beda nomor versi, perubahan ada di assetpack.
+
+- **Kemeja pantai**: syaratnya kini terang — hadiah untuk **100.000 warung teratas sepanjang 2026**, dikirim ke Kotak Pesan mulai **1 Januari 2027** sesudah peringkat dicek. Kartunya di lemari berlabel "Top 100.000 di 2026" dan bisa diketuk untuk baca info.
+- **Warung tutup**: ada gambar latar baru untuk warung saat pintu ditutup (dari dalam dan dari jalan).
+- **Cerita Bravy**: Bravy disebut sebagai anak buah YB yang mulai malak karena kerjaannya sepi setelah Marapthon season 3 selesai; dialog kesempatan kedua juga disesuaikan. Syarat dan hadiah tetap.
+- **Biaya harian lebih jelas**: kartu profit di warung menampilkan "Biaya harian Rp..." kalau ada; aplikasi Kalender menyebut listrik/iuran/perlengkapan dan menjumlah biaya dasar + biaya harian upgrade.
+- **Peta**: titik tabrakan diperbaiki/ditambah di banyak area (warung, masjid, rumah, kamar, sawah, pasar, puskesmas, toserba, angkringan, alun-alun, SD, pesantren), papan nama warung di peta digeser dan diperbesar, titik muncul kanan alun-alun digeser sedikit.
+- **HUD**: label DANA/QRIS menyesuaikan tata letak dan lencana peringkat tidak menimpanya.
 

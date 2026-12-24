@@ -26,6 +26,7 @@ test("guide.md mendokumentasikan rilis v2.0", () => {
   const guide = read("data/guide.md");
   includesAll(guide, [
     "# Warung Life Simulator Wiki - Fanmade (v2.0)",
+    "### v2.0 (build 68, 24 Desember 2026)",
     "### v2.0 (build 67, 24 Desember 2026)",
     "### v2.0 (build 65, 24 Desember 2026)",
     "### v1.4.2 (build 64, 12 Desember 2026)",
@@ -35,10 +36,10 @@ test("guide.md mendokumentasikan rilis v2.0", () => {
   ], "guide.md");
   const changelog = guide.slice(guide.indexOf("## 16. Change Log"));
   const versions = [...changelog.matchAll(/^### v\d[^\r\n]*/gm)].map((m) => m[0]);
-  assert.equal(versions[0], "### v2.0 (build 67, 24 Desember 2026)");
-  assert.equal(versions[1], "### v2.0 (build 65, 24 Desember 2026)");
-  assert.equal(versions[2], "### v1.4.2 (build 64, 12 Desember 2026)");
-  assert.equal(versions[3], "### v1.4.1 (build 60, 9 Desember 2026)");
+  assert.equal(versions[0], "### v2.0 (build 68, 24 Desember 2026)");
+  assert.equal(versions[1], "### v2.0 (build 67, 24 Desember 2026)");
+  assert.equal(versions[2], "### v2.0 (build 65, 24 Desember 2026)");
+  assert.equal(versions[3], "### v1.4.2 (build 64, 12 Desember 2026)");
 });
 
 test("panduan pembayaran v1.3.1 menjelaskan metode berisiko dan cek ulang", () => {
@@ -110,6 +111,6 @@ test("app.js memetakan judul soft navigation ke v2.0", () => {
 });
 
 test("cache PWA dan README memakai versi v2.0", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261224a"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v2.0-20261224a"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261224b"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v2.0-20261224b"], "README.md");
 });
