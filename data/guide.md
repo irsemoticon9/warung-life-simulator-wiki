@@ -1,4 +1,4 @@
-# Warung Life Simulator Wiki - Fanmade (v2.0)
+﻿# Warung Life Simulator Wiki - Fanmade (v2.0)
 > Sebuah Wiki Fanmade untuk Warung Life Simulator.
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
@@ -4532,7 +4532,7 @@ Umpan **tidak** mengubah peluang ikan biasa di Dekat dan Tengah. Umpan hanya men
 | Ikan gurame | 2,6% | 2,6% | 2,6% | 2,6% |
 | Ikan dewa | 0,60% | 0,69% | 0,96% | 1,50% |
 | Ikan Mustika Naga | 0,30% | 0,345% | 0,48% | 0,75% |
-| Total peluang legendaris | 0,90% | 1,03% | 1,44% | 2,24% |
+| Peluang dapat Dewa atau Mustika | 0,90% | 1,03% | 1,44% | 2,24% |
 
 Rate umpan menurut kode (`UMPAN` di `game_state.gd` dan `_ikan_baru` di `mg_mancing.gd`):
 
