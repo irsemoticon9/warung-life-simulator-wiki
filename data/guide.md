@@ -3,7 +3,7 @@
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
-> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 68, 24 Desember 2026)**. Ringkasan perubahan v1.4.2 ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142), fitur v2.0 di [17. Fitur Baru v2.0](#17-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 68, 24 Desember 2026)**. Ringkasan v1.4 sampai v1.4.2 ada di [14. Fitur Baru v2.0](#14-fitur-baru-v20), rincian v2.0 di [17. Rincian Fitur Baru v2.0](#17-rincian-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
 
 ## 1. Daftar NPC & Pelanggan
 
@@ -39,22 +39,22 @@ Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama den
 **Warga lain yang muncul di jalan:**
 
 <div class="galeri">
-<figure><img src="assets/img/game/warga/haji-doni.webp" alt="Haji Doni" loading="lazy"><figcaption>Haji Doni</figcaption></figure>
-<figure><img src="assets/img/game/warga/preman.webp" alt="Preman" loading="lazy"><figcaption>Preman</figcaption></figure>
-<figure><img src="assets/img/game/warga/kucing.webp" alt="Neo" loading="lazy"><figcaption>Neo (kucing)</figcaption></figure>
-<figure><img src="assets/img/game/potret/agus.webp" alt="Agus" loading="lazy"><figcaption>Agus (anak Pak Misran)</figcaption></figure>
-<figure><img src="assets/img/game/potret/fariz.webp" alt="Mas Fariz" loading="lazy"><figcaption>Mas Fariz</figcaption></figure>
-<figure><img src="assets/img/game/potret/misran.webp" alt="Pak Misran" loading="lazy"><figcaption>Pak Misran (penjaga)</figcaption></figure>
+<figure><img src="assets/img/game/warga/haji-doni.webp" alt="Haji Doni" loading="lazy" width="96" height="96"><figcaption>Haji Doni</figcaption></figure>
+<figure><img src="assets/img/game/warga/preman.webp" alt="Preman" loading="lazy" width="96" height="96"><figcaption>Preman</figcaption></figure>
+<figure><img src="assets/img/game/warga/kucing.webp" alt="Neo" loading="lazy" width="96" height="96"><figcaption>Neo (kucing)</figcaption></figure>
+<figure><img src="assets/img/game/potret/agus.webp" alt="Agus" loading="lazy" width="160" height="160"><figcaption>Agus (anak Pak Misran)</figcaption></figure>
+<figure><img src="assets/img/game/potret/fariz.webp" alt="Mas Fariz" loading="lazy" width="160" height="160"><figcaption>Mas Fariz</figcaption></figure>
+<figure><img src="assets/img/game/potret/misran.webp" alt="Pak Misran" loading="lazy" width="160" height="160"><figcaption>Pak Misran (penjaga)</figcaption></figure>
 </div>
 
-**Agus ikut jaga warung (v1.4.2):** Sesudah pulang kampung, Agus ikut melayani pembeli otomatis tiap hari pukul **09.00-13.00** — juga saat Pak Misran jalan-jalan keluar warung. Di warung ada papan kecil berisi hitung mundur jam jaganya, misalnya "Agus melayani pembeli sampai pukul 13.00 · sisa 1:25". Kalau jam jaganya selesai selagi Pak Misran masih di warung, muncul pesan pergantian jaga.
+**Agus ikut jaga warung (v1.4.2):** Sesudah pulang kampung, Agus ikut melayani pembeli otomatis tiap hari pukul **09.00-13.00**, juga saat Pak Misran jalan-jalan keluar warung. Di warung ada papan kecil berisi hitung mundur jam jaganya, misalnya "Agus melayani pembeli sampai pukul 13.00 · sisa 1:25". Kalau jam jaganya selesai selagi Pak Misran masih di warung, muncul pesan pergantian jaga.
 
-Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya di popup tertulis **4 hari** setelah cerita Agus pulang kampung, atau **2 hari** tiap Lebaran berikutnya — masing-masing **+2 hari** kalau diberi THR. Di lapangan hitungannya **inklusif**: dari hari Agus mulai jaga sampai hari terakhir, jadi **5 hari** (atau **7 hari** dengan THR) setelah pulang kampung, dan **3 hari** (atau **5 hari** dengan THR) tiap Lebaran berikutnya. Angka 4/2 itu dari teks popup di game. Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
+Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya di popup tertulis **4 hari** setelah cerita Agus pulang kampung, atau **2 hari** tiap Lebaran berikutnya, masing-masing **+2 hari** kalau diberi THR. Di lapangan hitungannya **inklusif**: dari hari Agus mulai jaga sampai hari terakhir, jadi **5 hari** (atau **7 hari** dengan THR) setelah pulang kampung, dan **3 hari** (atau **5 hari** dengan THR) tiap Lebaran berikutnya. Angka 4/2 itu dari teks popup di game. Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
 
 **Peta desa** (warung, sawah, masjid, pasar, sekolah):
 
 <div class="galeri peta">
-<figure><img src="assets/img/game/peta/peta-desa.webp" alt="Peta desa" loading="lazy"><figcaption>Peta desa</figcaption></figure>
+<figure><img src="assets/img/game/peta/peta-desa.webp" alt="Peta desa" loading="lazy" width="760" height="760"><figcaption>Peta desa</figcaption></figure>
 </div>
 
 ### Pelanggan (Tipe)
@@ -182,7 +182,7 @@ Setelah dilayani, pembeli bisa menulis ulasan. Jenis ulasan ditentukan dari cara
 
 Urutan pengecekannya: kurang barang, lalu keluhan mahal, lalu cepat, lalu pesanan banyak, lalu harga murah, sisanya ulasan biasa.
 
-- Mulai v1.0, keluhan "kemahalan" bisa diistirahatkan sehari: saat keluhan muncul, pilih **"Jangan ingatkan lagi hari ini"** supaya **popup pengingatnya** tidak muncul lagi sampai hari berganti. Ini tidak mencegah pembeli mengeluh atau batal beli — penolakan tetap dicek saat melayani.
+- Mulai v1.0, keluhan "kemahalan" bisa diistirahatkan sehari: saat keluhan muncul, pilih **"Jangan ingatkan lagi hari ini"** supaya **popup pengingatnya** tidak muncul lagi sampai hari berganti. Ini tidak mencegah pembeli mengeluh atau batal beli, penolakan tetap dicek saat melayani.
 - Angka rating yang ditampilkan memakai satu desimal dan **dibulatkan ke bawah** (mis. 4,87 tampil 4,8), tidak lagi dibulatkan ke atas.
 
 - Radio menambah 50% peluang ulasan bagus (bintang 4-5).
@@ -268,9 +268,9 @@ Kalau hujan turun dan kamu mengobrol dengan warga di jalan, obrolannya biasanya 
 
 ### Obrolan Hari Besar
 
-Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan **tahun baru (1 Januari)** — obrolan warga hampir selalu berganti jadi obrolan hari besar (sekitar **85%**; Mba Giska tidak ikut). Ada yang umum, berlaku untuk semua warga, dan ada yang khusus per tipe. Permainan mulai 6 Januari 2025, jadi di simpanan baru hari-hari ini pertama muncul di hari ke-224, ke-360, dan ke-361, lalu berulang tiap tahun.
+Di tiga tanggal ini, **17 Agustus**, **malam tahun baru (31 Desember)**, dan **tahun baru (1 Januari)**, obrolan warga hampir selalu berganti jadi obrolan hari besar (sekitar **85%**; Mba Giska tidak ikut). Ada yang umum, berlaku untuk semua warga, dan ada yang khusus per tipe. Permainan mulai 6 Januari 2025, jadi di simpanan baru hari-hari ini pertama muncul di hari ke-224, ke-360, dan ke-361, lalu berulang tiap tahun.
 
-**17 Agustus (17an) — umum:**
+**17 Agustus (17an), umum:**
 
 - **Warga:** Merdeka, Pak Misran! Wah, bandananya keren, Pak. / **Pak Misran:** Merdeka! Setahun sekali, harus semangat.
 - **Warga:** Nanti sore ikut lomba panjat pinang di lapangan, Pak? / **Pak Misran:** Waduh, pinggang saya sudah nggak kuat. Saya jadi penonton saja. *(pagi, siang)*
@@ -283,7 +283,7 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
 - **Warga:** Pak Misran dulu waktu muda pernah menang lomba apa? / **Pak Misran:** Lomba makan kerupuk. Juara satu, tiga tahun berturut-turut!
 - **Warga:** Malam ini ada tirakatan di pos ronda, Pak. Datang ya. / **Pak Misran:** Insyaallah, saya mampir sesudah tutup warung. *(pagi, siang, sore)*
 
-**17 Agustus (17an) — khusus tipe:**
+**17 Agustus (17an), khusus tipe:**
 
 - **Ucup (anak):**
   - **Warga:** Pak Misran! Aku menang lomba kelereng pakai sendok! / **Pak Misran:** Hebat! Sini, Bapak kasih permen satu buat juara.
@@ -301,7 +301,7 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
 - **Mang Ujang (tukang):**
   - **Warga:** Saya jadi juri panjat pinang, Pak. Pinangnya saya lumuri oli banyak-banyak. / **Pak Misran:** Hahaha, pantas tidak ada yang sampai atas!
 
-**31 Desember (malam tahun baru) — umum:**
+**31 Desember (malam tahun baru), umum:**
 
 - **Warga:** Nanti malam begadang nunggu jam dua belas, Pak? / **Pak Misran:** Kalau kuat. Warung buka sampai malam, siapa tahu ramai. *(pagi, siang, sore)*
 - **Warga:** Pak, ada jual terompet? Anak saya minta dari kemarin. / **Pak Misran:** Waduh, belum ada. Tahun depan saya coba stok.
@@ -309,14 +309,14 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
 - **Warga:** Nggak terasa ya, Pak, setahun lewat cepat sekali. / **Pak Misran:** Iya. Semoga tahun depan lebih baik buat kita semua.
 - **Warga:** Kembang api di alun-alun katanya besar tahun ini, Pak. / **Pak Misran:** Dari sini juga kelihatan kalau naiknya tinggi.
 
-**31 Desember (malam tahun baru) — khusus tipe:**
+**31 Desember (malam tahun baru), khusus tipe:**
 
 - **Ucup (anak):**
   - **Warga:** Pak, aku mau lihat kembang api! Boleh begadang kan malam ini? / **Pak Misran:** Tanya Ibu dulu, ya. Kalau boleh, Bapak juga ikut nonton.
 - **Pak RT (pak_rt):**
   - **Warga:** Pak Misran, malam ini ronda ditambah orang ya. Biasanya ramai sampai pagi. / **Pak Misran:** Siap, Pak RT. Saya bantu siapkan kopi buat yang jaga.
 
-**1 Januari (tahun baru) — umum:**
+**1 Januari (tahun baru), umum:**
 
 - **Warga:** Selamat tahun baru, Pak Misran! / **Pak Misran:** Selamat tahun baru juga! Semoga rezekinya lancar.
 - **Warga:** Semalam kembang apinya bagus sekali, Pak. Lihat nggak? / **Pak Misran:** Lihat sebentar dari depan warung. Ramai sekali. *(pagi, siang, sore)*
@@ -324,7 +324,7 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
 - **Warga:** Ngantuk banget, Pak. Semalam begadang sampai jam dua. / **Pak Misran:** Hahaha, sama. Kopi dulu, biar melek. *(pagi, siang)*
 - **Warga:** Tahun baru, semangat baru ya, Pak. / **Pak Misran:** Betul. Mulai lagi dengan niat yang baik.
 
-**1 Januari (tahun baru) — khusus tipe:**
+**1 Januari (tahun baru), khusus tipe:**
 
 - **Ucup (anak):**
   - **Warga:** Pak, semalam aku tiup terompet sampai pipiku sakit! / **Pak Misran:** Hahaha, pantas suaranya kedengaran sampai sini. *(pagi, siang, sore)*
@@ -334,7 +334,7 @@ Di tiga tanggal ini — **17 Agustus**, **malam tahun baru (31 Desember)**, dan 
 
 ### Obrolan Warga Sehari-hari
 
-Obrolan biasa yang keluar saat kamu mengobrol dengan warga di jalan, masing-masing sesuai jamnya (yang ada keterangan *(pagi)*, *(siang)*, dan sebagainya hanya muncul di jam itu; yang tanpa keterangan bisa muncul kapan saja, **kecuali ditandai cerah — itu tidak muncul kalau tanah masih basah setelah hujan**). Kalau lagi ada obrolan sesudah quest, hari besar, atau hujan, yang itu yang didahulukan - obrolan sehari-hari ini muncul kalau tidak ada yang lain.
+Obrolan biasa yang keluar saat kamu mengobrol dengan warga di jalan, masing-masing sesuai jamnya (yang ada keterangan *(pagi)*, *(siang)*, dan sebagainya hanya muncul di jam itu; yang tanpa keterangan bisa muncul kapan saja, **kecuali ditandai cerah, itu tidak muncul kalau tanah masih basah setelah hujan**). Kalau lagi ada obrolan sesudah quest, hari besar, atau hujan, yang itu yang didahulukan - obrolan sehari-hari ini muncul kalau tidak ada yang lain.
 
 - **Dimas (pelajar):**
   - **Warga:** Pak Misran! Besok ulangan matematika, doain ya, Pak. / **Pak Misran:** Belajar yang rajin, Dimas. Nanti kalau nilainya bagus, mampir ke warung, Bapak kasih es teh.
@@ -488,7 +488,7 @@ Obrolan biasa yang keluar saat kamu mengobrol dengan warga di jalan, masing-masi
 
 ### Obrolan Varian NPC
 
-Pembeli dan pejalan kaki varian (seragam pramuka, kaos kuning, jilbab biru, dan sebagainya — daftar lengkapnya di subbab Varian NPC di atas) punya obrolan sendiri. Begitu bertemu varian, obrolannya menggantikan obrolan tipe asalnya, dan saat hujan pun mereka punya versi hujannya sendiri (masing-masing 1 percakapan per tipe dasar, ditandai *(hujan)*).
+Pembeli dan pejalan kaki varian (seragam pramuka, kaos kuning, jilbab biru, dan sebagainya, daftar lengkapnya di subbab Varian NPC di atas) punya obrolan sendiri. Begitu bertemu varian, obrolannya menggantikan obrolan tipe asalnya, dan saat hujan pun mereka punya versi hujannya sendiri (masing-masing 1 percakapan per tipe dasar, ditandai *(hujan)*).
 
 - **Dimas (pelajar):**
   - **Warga:** Pagi, Pak. Mau berangkat sekolah, takut telat. / **Pak Misran:** Hati-hati di jalan, Jang. Belajar yang rajin. *(pagi)*
@@ -852,7 +852,7 @@ Mulai v1.0, sesudah kios dibeli dari Pak Haji Rasyid, aturan jam berubah total:
 - Janji ketemu warga tetap muncul di hari Jumat (maksimal 3), walau warung sedang buka; tinggal temui mereka di tempat dan jam yang disebut.
 - Mulai v1.2, sesudah kios dibeli, **ojek bisa narik lagi pukul 17.00-23.30**, dan khusus **hari Jumat** bisa narik dari pagi sampai malam.
 
-## 4. Epilog: Tiga Tahun Kemudian
+## 4. Epilog, Tiga Tahun Kemudian
 
 Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)). Di v2.0, file musik pamitnya sudah dihapus dari game dan script adegan pamitnya diganti kerangka sinema yang baru (`sinema_dasar` + `sinema_agus`); isi naskah di bawah adalah versi v1.4.2.
 
@@ -3970,13 +3970,13 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 **Angka pelengkap:**
 
-- Palak preman: bobot turun jadi 0,78 kalau punya CCTV (2,6 × 0,3). Selama preman kapok 14 hari sesudah kalah duel, bobot palak jadi **0** — preman sama sekali tidak datang memalak. Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
+- Palak preman: bobot turun jadi 0,78 kalau punya CCTV (2,6 × 0,3). Selama preman kapok 14 hari sesudah kalah duel, bobot palak jadi **0**, preman sama sekali tidak datang memalak. Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
 - Pencurian: dengan CCTV turun dari 8% jadi 2% per hari (×0,25). Paling banyak 2 jenis, 3 unit, nilai maksimal Rp40.000.
 - Uang palsu: hanya dicek kalau uang tunai hari itu minimal Rp50.000. Dengan QRIS turun dari 5% jadi 3,5% (×0,7). Yang hilang Rp20.000, atau Rp50.000 kalau uang tunai hari itu Rp150.000 ke atas (peluang 50%). Peluangnya juga bisa mengecil kalau kamu baru saja berinfak atau memilih doa supaya dijauhkan dari musibah.
 - Tikus: kalau Neo sudah akrab minimal Tetangga, turun dari 7% jadi 1,4% per hari (×0,2). Paling banyak 2 jenis, 2 unit.
 - Jam mulai kejadian siang: listrik padam 09.00-15.00, rombongan 09.00-12.00, palak 10.00-16.00, borongan 09.00-15.00, gajian 09.00-09.30, arisan 16.00-17.00. Kalau jatuh Jumat jam 11.00-13.00, digeser 2 jam.
 
-### Detail kejadian:
+### Detail kejadian
 
 **Listrik padam:** Kulkas mati, minumannya tidak dingin. Tidak ada yang beli minuman sampai listrik menyala lagi. Genset langsung menyala jika ada.
 
@@ -4208,14 +4208,14 @@ Buah hasil mini-game petik buah di area sawah. Disimpan di Tas dan dijual di Pas
 | Buah | Harga jual (Rp) | Kemungkinan muncul | Keterangan |
 |---|---|---|---|
 | <img class="ikon" src="assets/img/game/buah/jambu.webp" alt=""> Jambu air | 500 | 45 | Biasa |
-| <img class="ikon" src="assets/img/game/buah/sawo.webp" alt=""> Sawo | 700 | 25 | **Tidak bisa dipetik lagi** — pohon sawo dihapus di v1.4 (diganti kelapa); hanya sisa stok Tas lama yang masih bisa dijual |
+| <img class="ikon" src="assets/img/game/buah/sawo.webp" alt=""> Sawo | 700 | 25 | **Tidak bisa dipetik lagi**, pohon sawo dihapus di v1.4 (diganti kelapa); hanya sisa stok Tas lama yang masih bisa dijual |
 | <img class="ikon" src="assets/img/game/buah/mangga.webp" alt=""> Mangga | 1000 | 20 | Biasa |
 | <img class="ikon" src="assets/img/game/buah/alpukat.webp" alt=""> Alpukat | 2000 | 10 | Langka |
 | <img class="ikon" src="assets/img/game/buah/kelapa.webp" alt=""> Kelapa | 1500 | 0 | Tidak muncul acak (dapat dari pohon) |
 
-Catatan: makin kecil angka = makin langka. Kelapa tidak muncul acak di mini-game petik; didapat dari pohon kelapa yang tumbuh di area sawah. Jumlah buah di tiap pohon dan hari tumbuhnya ada di **Detail Pohon Buah** (bab 10) — buah matang menunggu dipanen, tidak busuk.
+Catatan: makin kecil angka = makin langka. Kelapa tidak muncul acak di mini-game petik; didapat dari pohon kelapa yang tumbuh di area sawah. Jumlah buah di tiap pohon dan hari tumbuhnya ada di **Detail Pohon Buah** (bab 10), buah matang menunggu dipanen, tidak busuk.
 
-### 8.4 Harga Beli: Belanja Online vs Grosir
+### 8.4 Harga Beli, Belanja Online vs Grosir
 
 Dua cara mengisi stok warung: **Belanja Online** (aplikasi HP, lewat agen) dan **Grosir** (kios Haji Maman di pasar). Harga keduanya berubah setiap hari, tapi mekanismenya berbeda.
 
@@ -4444,7 +4444,7 @@ Cara main:
 2. Ketuk buah yang matang
 3. Buah yang didapat masuk ke Tas
 
-Buah yang bisa didapat: jambu air, mangga, alpukat, kelapa. (Sawo tidak bisa dipetik lagi sejak v1.4 — pohonnya diganti kelapa; sawo hanya tersisa dari Tas versi lama.)
+Buah yang bisa didapat: jambu air, mangga, alpukat, kelapa. (Sawo tidak bisa dipetik lagi sejak v1.4, pohonnya diganti kelapa; sawo hanya tersisa dari Tas versi lama.)
 Kelapa tidak muncul acak; didapat dari pohon kelapa yang tumbuh di area sawah.
 
 
@@ -4504,13 +4504,13 @@ Empat kerjaan lain (antar pesanan, packing, sembako, nasi kotak) memakai mini-ga
 **Tampilan tiap mini-game kerja:**
 
 <div class="galeri lebar">
-<figure><img src="assets/img/game/kerja/panen.webp" alt="Panen padi" loading="lazy"><figcaption>Panen padi</figcaption></figure>
-<figure><img src="assets/img/game/kerja/rengginang.webp" alt="Bikin rengginang" loading="lazy"><figcaption>Bikin rengginang</figcaption></figure>
-<figure><img src="assets/img/game/kerja/angkut.webp" alt="Angkut material" loading="lazy"><figcaption>Angkut material</figcaption></figure>
-<figure><img src="assets/img/game/kerja/masjid.webp" alt="Bersih-bersih masjid" loading="lazy"><figcaption>Bersih masjid</figcaption></figure>
-<figure><img src="assets/img/game/kerja/antar.webp" alt="Antar pesanan" loading="lazy"><figcaption>Antar pesanan</figcaption></figure>
-<figure><img src="assets/img/game/kerja/packing.webp" alt="Packing" loading="lazy"><figcaption>Packing</figcaption></figure>
-<figure><img src="assets/img/game/kerja/sembako.webp" alt="Bagi sembako" loading="lazy"><figcaption>Bagi sembako</figcaption></figure>
+<figure><img src="assets/img/game/kerja/panen.webp" alt="Panen padi" loading="lazy" width="640" height="360"><figcaption>Panen padi</figcaption></figure>
+<figure><img src="assets/img/game/kerja/rengginang.webp" alt="Bikin rengginang" loading="lazy" width="640" height="360"><figcaption>Bikin rengginang</figcaption></figure>
+<figure><img src="assets/img/game/kerja/angkut.webp" alt="Angkut material" loading="lazy" width="640" height="360"><figcaption>Angkut material</figcaption></figure>
+<figure><img src="assets/img/game/kerja/masjid.webp" alt="Bersih-bersih masjid" loading="lazy" width="640" height="360"><figcaption>Bersih masjid</figcaption></figure>
+<figure><img src="assets/img/game/kerja/antar.webp" alt="Antar pesanan" loading="lazy" width="640" height="360"><figcaption>Antar pesanan</figcaption></figure>
+<figure><img src="assets/img/game/kerja/packing.webp" alt="Packing" loading="lazy" width="640" height="360"><figcaption>Packing</figcaption></figure>
+<figure><img src="assets/img/game/kerja/sembako.webp" alt="Bagi sembako" loading="lazy" width="640" height="360"><figcaption>Bagi sembako</figcaption></figure>
 </div>
 
 Kalau bermain sebagai Bu Eni setelah epilog, tiga kerjaan memakai versi lain: angkut jadi "masak sarapan tukang", antar jadi "siapkan pesanan", dan bersih masjid pakai sajadah saf perempuan.
@@ -4540,11 +4540,11 @@ Mini-game mengantar penumpang atau barang naik motor, tersedia setelah warung tu
 
 **Baru di v1.4 (Ngojol):** jalan sekarang **3 lajur** dengan kendaraan warna-warni di lajur kiri, ada **koin tip Rp500** (maks 12 koin/Rp6.000 per order) yang bisa dikumpulkan di jalan, penumpang/barang terlihat di motor, roda berputar, dan sisa jarak tertulis. Mengambil koin tip menambah penghasilan di luar ongkos.
 
-**Cara nyetir v1.4.2:** sekarang memakai **joystick** seperti jalan-jalan — geser joystick di kiri layar untuk pindah lajur, gas berjalan sendiri. Di kanan ada **tuas REM**: tahan untuk pelan, misalnya saat polisi tidur atau mau menyalip. Makin ngebut, guncangan barang makin terasa. Tampilannya **layar penuh** dengan kamera lebih tinggi, jadi jalan terlihat lebih lega.
+**Cara nyetir v1.4.2:** sekarang memakai **joystick** seperti jalan-jalan, geser joystick di kiri layar untuk pindah lajur, gas berjalan sendiri. Di kanan ada **tuas REM**: tahan untuk pelan, misalnya saat polisi tidur atau mau menyalip. Makin ngebut, guncangan barang makin terasa. Tampilannya **layar penuh** dengan kamera lebih tinggi, jadi jalan terlihat lebih lega.
 
 <div class="galeri">
-<figure><img src="assets/img/game/ui/tuas-rem.webp" alt="Tuas REM ngojol" loading="lazy"><figcaption>Tuas REM</figcaption></figure>
-<figure><img src="assets/img/game/ui/tuas-rem-tekan.webp" alt="Tuas REM ditekan" loading="lazy"><figcaption>Tuas REM ditekan</figcaption></figure>
+<figure><img src="assets/img/game/ui/tuas-rem.webp" alt="Tuas REM ngojol" loading="lazy" width="480" height="189"><figcaption>Tuas REM</figcaption></figure>
+<figure><img src="assets/img/game/ui/tuas-rem-tekan.webp" alt="Tuas REM ditekan" loading="lazy" width="480" height="189"><figcaption>Tuas REM ditekan</figcaption></figure>
 </div>
 
 **Cara main:**
@@ -4860,7 +4860,7 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 
 **Membuka warung (hari 1)**
 
-- Modal awal Rp630.000. Beli **etalase kayu (Rp425.000)** dulu lewat tombol Upgrade warung — ini wajib sebelum bisa belanja stok. Sisanya **Rp205.000** untuk belanja stok. *(Catatan: teks peringatan di game masih menulis "sudah termasuk Rp500.000 untuk etalase", tapi potongan aslinya Rp425.000.)*
+- Modal awal Rp630.000. Beli **etalase kayu (Rp425.000)** dulu lewat tombol Upgrade warung, ini wajib sebelum bisa belanja stok. Sisanya **Rp205.000** untuk belanja stok. *(Catatan: teks peringatan di game masih menulis "sudah termasuk Rp500.000 untuk etalase", tapi potongan aslinya Rp425.000.)*
 - Klik HP, buka Belanja Online, lalu beli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing; yang sudah terbuka wajib minimal 2 stok untuk bisa buka warung) sebelum warung dibuka.
 - 2 tabung gas dan 3 galon sudah dititipkan di rak, tapi belum boleh dijual sebelum izin penyalur gas dan agen air galon keluar.
 
@@ -4880,9 +4880,9 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 - Isi ulang yang laris: mie goreng, mie rebus, air mineral, ciki, biskuit, telur (peluang tinggi, modal murah).
 - Sesuaikan stok dengan jam laris: Granita Cappucino, susu kotak, dan jamu di pagi hari (06.00-09.00; susu kotak juga 12.00-15.00); air mineral dan Granita Teh Tarik di siang hari (11.00-16.00); soda di sore-malam (16.00-21.00).
 - Ambil **kerja sampingan** tiap hari: 1 kerja pagi (07.00-09.00) dan 1 kerja malam (19.00-21.30) bergiliran, 2 kerjaan pertama tiap hari gratis (setelah itu iklan). Energi −10, butuh energi minimal 15. Upahnya Rp35.000 di Level 1-3, Rp40.000 di Level 4-6, Rp50.000 di Level 7+. Kerja brand (Wipol, Rinso, Sunlight, Molto) terbuka sejak Level 1 sesudah cerita pembukanya dan upahnya **+Rp5.000**.
-- Manfaatkan **pukul 05.00-07.00**: energi belum berkurang sebelum pukul 07.00, jadi waktu itu gratis untuk ke Pasar (buka 05.00), keliling kampung, atau kerja pagi. Pasar libur **Selasa & Kamis** — jual ikan/buah hasil mancing dan petik ke Bu Ida di luar hari itu.
+- Manfaatkan **pukul 05.00-07.00**: energi belum berkurang sebelum pukul 07.00, jadi waktu itu gratis untuk ke Pasar (buka 05.00), keliling kampung, atau kerja pagi. Pasar libur **Selasa & Kamis**, jual ikan/buah hasil mancing dan petik ke Bu Ida di luar hari itu.
 - Stok barang brand v1.4 untuk yang tepat: Molto, Wipol, Sunlight, Rinso, dan Garam disukai ibu rumah tangga, nenek, santri, dan Mba Giska. Pelajar, anak kecil, dan siswi sama sekali tidak tertarik pada Molto dan Wipol. Dulu kerupuk dan buku tulis memang untuk mereka.
-- Saat membayar tagihan besar (sewa, cicilan motor, rumah sakit, belanja HP), sekarang bisa **pilih cara bayar: neobank, DANA, atau DANA+**. Kartu yang saldonya kurang tidak bisa dipilih — pilih yang cukup, atau **Gabungan** kalau ketiganya digabung baru cukup (detailnya di 14.12).
+- Saat membayar tagihan besar (sewa, cicilan motor, rumah sakit, belanja HP), sekarang bisa **pilih cara bayar: neobank, DANA, atau DANA+**. Kartu yang saldonya kurang tidak bisa dipilih, pilih yang cukup, atau **Gabungan** kalau ketiganya digabung baru cukup (detailnya di 14.12).
 - Kalau Agus sedang membantu jaga warung (09.00-13.00), warung tetap berjualan meski Pak Misran jalan-jalan keluar. Tetap jaga stok barang laris: Agus hanya melayani paling banyak 70 pembeli sehari, dan hanya barang yang stok atau saldo layanannya cukup.
 - Manfaatkan mancing yang sekarang buka **05.00-22.00**: pagi-pagi sebelum energi berkurang pun sudah bisa melempar kail. Hari Jumat ambil **4 kerja sampingan** selagi ada.
 
@@ -4896,7 +4896,7 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 
 - Buka tab jalan-jalan tiap hari. Cerita warga non-acak muncul di lokasi dan jam tertentu; membantu warga menaikkan reputasi dan membuka barang baru.
 - Baca dialog warga sebelum memilih. Membantu dan menolak membuka jalur berbeda, contoh: menolak "Ucup Ingin Sekolah" membuka jalur Susu Sekolah (setelah "Hadiah Lomba HUT Sekolah" selesai).
-- CCTV memangkas pencurian (peluang 8% per hari turun jadi 2%) dan mengurangi palak preman. Kalau preman tetap datang memalak, kamu juga bisa melawannya lewat duel 3 ronde (butuh energi minimal 40) — lihat Tips Preman di bawah. Untuk tikus, yang membantu adalah hubungan dengan Neo (kucing Bu Ida) di aplikasi HP: minimal "Tetangga akrab". CCTV tidak banyak menolong untuk tikus.
+- CCTV memangkas pencurian (peluang 8% per hari turun jadi 2%) dan mengurangi palak preman. Kalau preman tetap datang memalak, kamu juga bisa melawannya lewat duel 3 ronde (butuh energi minimal 40), lihat Tips Preman di bawah. Untuk tikus, yang membantu adalah hubungan dengan Neo (kucing Bu Ida) di aplikasi HP: minimal "Tetangga akrab". CCTV tidak banyak menolong untuk tikus.
 
 ---
 
@@ -4952,7 +4952,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - **Level 1-3**: fokus jual barang warung, jangan terlalu banyak upgrade.
 - **Level 4-6**: tambah upgrade (spanduk, bangku, QRIS), mulai jual hasil alam.
 - **Level 7-9**: upgrade mahal (CCTV, genset, TV), fokus reputasi tinggi.
-- **Level 10**: WiFi terbuka di level ini. Sesudahnya Level 11 masih "Coming Soon" — kejar endgame-nya: kios milik sendiri (bab 3) dan Naik Haji Plus di Wishlist (mulai Level 6).
+- **Level 10**: WiFi terbuka di level ini. Sesudahnya Level 11 masih "Coming Soon", kejar endgame-nya: kios milik sendiri (bab 3) dan Naik Haji Plus di Wishlist (mulai Level 6).
 
 ### Tips Quest Warga
 
@@ -4961,7 +4961,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - **Program Bantuan Warung (Fariz)**: JANGAN bayar Rp1.000.000! Ini jebakan (tipu_fariz).
 - **Janji**: hanya hari libur warung. Event khusus hanya muncul di hari libur.
 
-### Tips Mini-Game (v1.0–v1.4.1)
+### Tips Mini-Game (v1.0-v1.4.1)
 - **OjekKampung**: ambil order sore-malam setelah warung tutup. Butuh motor (beli di Wishlist). Hujan: ongkos +25% tapi jalan licin. Hindari lubang dan polisi tidur; kendaraan lawan bisa pindah lajur. Plafon malam **Rp120.000-Rp160.000** (Jumat ×2), maksimal **8 order**. Kalau plafon tercapai muncul "Order malam ini sudah sepi".
 - **Bungkus Rapi**: barang bisa diseret lagi (bug fix). Misi yang ditunda selalu muncul.
 - **Tas**: muat **15 barang sejenis per kotak** (ikan, buah, barang grosir) sejak v1.4.1, naik dari 10.
@@ -4969,7 +4969,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - **Cek QRIS**: cukup 4 pembayaran, HP pembeli diperbesar saat mengambil keputusan. Baca nominal, nama warung, dan notifikasi sebelum TERIMA.
 - **Panen padi**: padi hijau akan menguning sendiri; tunggu sebentar, selalu ada minimal 8 rumpun kuning.
 
-### Tips Adu Laris (v1.3–v1.4.1)
+### Tips Adu Laris (v1.3-v1.4.1)
 
 - Duel resmi **10 kali sehari**, butuh energi minimal **15**, dan berhenti pukul **23.30**.
 - Satu duel **60 detik** berisi **40 pembeli** dengan pola borongan kecil, kecil, sedang, sedang, besar. Tiap barang bernilai **Rp6.500**.
@@ -5091,9 +5091,9 @@ Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan 
 Season 2 memakai penjaga **Bu Eni** sebagai pengganti tokoh utama (label Season 1 = Pak Misran Level 1-10, Season 2 = Bu Eni Level 11-20, tampil di akhir epilog).
 
 - **Latar ceritanya berbeda**: suami Bu Eni sudah meninggal dunia; Bu Eni membesarkan Agus, anak satu-satunya, seorang diri, dan semua biaya sekolah/kuliah Agus ia tanggung sendiri. Agus tinggal di kos di kota.
-- Karena itu dialog versi Ibu diganti di banyak tempat (ada 31 bagian dialog yang khusus diganti untuk versi Ibu): misalnya tidak ada lagi latar "bercerai" atau ibu Agus ikut turun dari kendaraan — yang ada oleh-oleh dari kota untuk Agus.
+- Karena itu dialog versi Ibu diganti di banyak tempat (ada 31 bagian dialog yang khusus diganti untuk versi Ibu): misalnya tidak ada lagi latar "bercerai" atau ibu Agus ikut turun dari kendaraan, yang ada oleh-oleh dari kota untuk Agus.
 - **Tanpa Jumatan dan ronda**: momen itu tidak ada di versi Ibu.
-- **Kerja sampingan versi Ibu**: tiga kerja memakai mini-game lain — angkut material menjadi "masak sarapan tukang", antar pesanan menjadi "siapkan pesanan", dan bersih-bersih masjid memakai mode ibu (sajadah saf perempuan). Detailnya di bab 10.
+- **Kerja sampingan versi Ibu**: tiga kerja memakai mini-game lain, angkut material menjadi "masak sarapan tukang", antar pesanan menjadi "siapkan pesanan", dan bersih-bersih masjid memakai mode ibu (sajadah saf perempuan). Detailnya di bab 10.
 
 ### Pindah HP
 - Buat kode di HP lama (Pengaturan > Pindah HP)
@@ -5152,10 +5152,10 @@ Cara main & skor:
 - Kekuatan lawan mengikuti level warungmu (±1 level) plus beruntunmu, dengan kecenderungan jago 25%-92%.
 
 <div class="galeri lebar">
-<figure><img src="assets/img/game/adu/adu-laris.webp" alt="Adu Laris" loading="lazy"><figcaption>Mode Adu Laris</figcaption></figure>
-<figure><img src="assets/img/game/adu/pita-menang.webp" alt="Pita menang" loading="lazy"><figcaption>Menang</figcaption></figure>
-<figure><img src="assets/img/game/adu/pita-kalah.webp" alt="Pita kalah" loading="lazy"><figcaption>Kalah</figcaption></figure>
-<figure><img src="assets/img/game/adu/pita-seri.webp" alt="Pita seri" loading="lazy"><figcaption>Seri</figcaption></figure>
+<figure><img src="assets/img/game/adu/adu-laris.webp" alt="Adu Laris" loading="lazy" width="235" height="206"><figcaption>Mode Adu Laris</figcaption></figure>
+<figure><img src="assets/img/game/adu/pita-menang.webp" alt="Pita menang" loading="lazy" width="220" height="119"><figcaption>Menang</figcaption></figure>
+<figure><img src="assets/img/game/adu/pita-kalah.webp" alt="Pita kalah" loading="lazy" width="220" height="85"><figcaption>Kalah</figcaption></figure>
+<figure><img src="assets/img/game/adu/pita-seri.webp" alt="Pita seri" loading="lazy" width="200" height="92"><figcaption>Seri</figcaption></figure>
 </div>
 
 ### Papan Juara Kerja Sampingan (v1.2)
@@ -5169,11 +5169,11 @@ Mini-game **tidak lagi berhenti di 2x target**, jadi skormu bisa setinggi-tinggi
 Tiga piala untuk warung teratas, dihitung **Senin-Minggu**: top 100 = **emas**, top 10.000 = **perak**, top 100.000 = **perunggu**. Piala tampil di **lemari piala** di kamar dan di papan peringkat.
 
 <div class="galeri">
-<figure><img src="assets/img/game/piala/piala-emas.webp" alt="Piala emas" loading="lazy"><figcaption>Emas (top 100)</figcaption></figure>
-<figure><img src="assets/img/game/piala/piala-perak.webp" alt="Piala perak" loading="lazy"><figcaption>Perak (top 10.000)</figcaption></figure>
-<figure><img src="assets/img/game/piala/piala-perunggu.webp" alt="Piala perunggu" loading="lazy"><figcaption>Perunggu (top 100.000)</figcaption></figure>
-<figure><img src="assets/img/game/piala/medali.webp" alt="Medali" loading="lazy"><figcaption>Medali</figcaption></figure>
-<figure><img src="assets/img/game/piala/mahkota.webp" alt="Mahkota" loading="lazy"><figcaption>Mahkota juara</figcaption></figure>
+<figure><img src="assets/img/game/piala/piala-emas.webp" alt="Piala emas" loading="lazy" width="224" height="400"><figcaption>Emas (top 100)</figcaption></figure>
+<figure><img src="assets/img/game/piala/piala-perak.webp" alt="Piala perak" loading="lazy" width="224" height="400"><figcaption>Perak (top 10.000)</figcaption></figure>
+<figure><img src="assets/img/game/piala/piala-perunggu.webp" alt="Piala perunggu" loading="lazy" width="224" height="400"><figcaption>Perunggu (top 100.000)</figcaption></figure>
+<figure><img src="assets/img/game/piala/medali.webp" alt="Medali" loading="lazy" width="96" height="96"><figcaption>Medali</figcaption></figure>
+<figure><img src="assets/img/game/piala/mahkota.webp" alt="Mahkota" loading="lazy" width="96" height="96"><figcaption>Mahkota juara</figcaption></figure>
 </div>
 
 ### Jempol & Lapor Nama
@@ -5249,7 +5249,7 @@ Dua aplikasi baru di HP Pak Misran:
 | Tenor DANA CICIL | **4 angsuran**, jatuh tempo tiap **14 hari**; minimal belanja grosir **Rp50.000** |
 | Telat cicilan | Sisa ditandai telat; tiap pagi dipotong otomatis **paling banyak setengah** dari (uang laci + saldo DANA) |
 | Riwayat DANA | 40 entri terakhir |
-| Tidak bisa DANA CICIL | Petani, tukang, semua varian Nenek (Nini Onah, Nini Eha, Nini Cucu), Haji Maman (krem), Kang Wawan (pemuda kuning), dan Kang Oding (sales jamu) — pembeli lain bisa |
+| Tidak bisa DANA CICIL | Petani, tukang, semua varian Nenek (Nini Onah, Nini Eha, Nini Cucu), Haji Maman (krem), Kang Wawan (pemuda kuning), dan Kang Oding (sales jamu), pembeli lain bisa |
 
 ### 14.3 Naik Haji Plus (endgame baru)
 
@@ -5314,9 +5314,9 @@ Sebagian balasan punya efek langsung ke warung hari itu (sisanya hanya menambah 
 - **Catatan v2.0:** mini-game duel ketuk di atas diganti **duel tinju** (lihat [17.6](#176-tinju-menggantikan-duel-preman)). Angka-angka duel ketuk di bagian ini adalah versi 1.4.2.
 - **Butuh energi minimal 40** untuk melawan. Menang: energi terkuras **separuh**, preman **kapok 14 hari** (`PREMAN_KAPOK_HARI`). Kalah: setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit** (`PREMAN_DENDA_KALAH`, `PREMAN_NONGKRONG_KALAH`).
 <div class="galeri">
-<figure><img src="assets/img/game/preman-duel/preman-diam.webp" alt="Preman diam" loading="lazy"><figcaption>Preman diam</figcaption></figure>
-<figure><img src="assets/img/game/preman-duel/preman-marah.webp" alt="Preman marah" loading="lazy"><figcaption>Preman marah</figcaption></figure>
-<figure><img src="assets/img/game/preman-duel/preman-kena.webp" alt="Preman kena pukul" loading="lazy"><figcaption>Preman kena pukul</figcaption></figure>
+<figure><img src="assets/img/game/preman-duel/preman-diam.webp" alt="Preman diam" loading="lazy" width="139" height="360"><figcaption>Preman diam</figcaption></figure>
+<figure><img src="assets/img/game/preman-duel/preman-marah.webp" alt="Preman marah" loading="lazy" width="270" height="360"><figcaption>Preman marah</figcaption></figure>
+<figure><img src="assets/img/game/preman-duel/preman-kena.webp" alt="Preman kena pukul" loading="lazy" width="191" height="360"><figcaption>Preman kena pukul</figcaption></figure>
 </div>
 
 - Peluang preman datang **naik**: bobot undian 1,5 → **2,6** (kira-kira 10% per hari buka biasa, 7,5% tanggal muda, 12% sebelum arisan, 3,5% kalau punya CCTV).
@@ -5451,7 +5451,7 @@ Ringkasan resmi dari layar **Yang Baru** di game (versi terpasang **1.4.2**, bui
 - **Agus ikut jaga warung pukul 09.00-13.00**, juga saat Pak Misran jalan-jalan, lengkap dengan hitung mundur jam jaganya. Detailnya di bab 1.
 - **Pilihan cara bayar** untuk banyak tagihan (lihat bawah).
 - **Bayar kios bisa memakai semua sumber uang**: saldo gabungan neobank, cadangan/QRIS, dan DANA+.
-- **Kotak Pesan bisa berisi hadiah** dari Tim NeoPaw Studio — ketuk **Klaim**, hadiah langsung masuk (lihat bawah).
+- **Kotak Pesan bisa berisi hadiah** dari Tim NeoPaw Studio, ketuk **Klaim**, hadiah langsung masuk (lihat bawah).
 
 **Lebih baik**
 - Untung jualan kembali seperti versi 1.3.
@@ -5466,7 +5466,7 @@ Ringkasan resmi dari layar **Yang Baru** di game (versi terpasang **1.4.2**, bui
 - Keyboard kini muncul di Daftar Teman, Pengaturan tidak lagi melebar keluar layar, dan Konter Pulsa tidak menimpa rak.
 - Tautkan akun Google lebih jarang macet di HP Xiaomi dan POCO (Android).
 
-#### Pilih cara bayar: neobank, DANA, atau DANA+
+#### Pilih cara bayar (neobank, DANA, atau DANA+)
 
 Untuk tagihan-tagihan ini, game sekarang menanyakan dulu mau bayar dari mana: **sewa kios** (bayar, cicil, dan tunggakan), **cicilan dan pelunasan motor**, **DANA CICIL**, **biaya rumah sakit** (penuh atau cicilan), **zakat**, **infak**, **THR Agus**, **belanja HP**, dan kejadian acak yang menagih uang.
 
@@ -5495,12 +5495,12 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 **Gambar semua kostum** (sprite asli game v1.4.1; versi "tanpa sandal" tidak ditampilkan):
 
 <div class="galeri">
-<figure><img src="assets/img/game/kostum/baju-bawaan.webp" alt="Baju bawaan Pak Misran" loading="lazy"><figcaption>Baju bawaan</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-sarung.webp" alt="Kaos & sarung" loading="lazy"><figcaption>Kaos & sarung</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-koko.webp" alt="Baju koko putih" loading="lazy"><figcaption>Baju koko putih</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy"><figcaption>Batik Mega Mendung</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy"><figcaption>Kemeja Discord</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" loading="lazy"><figcaption>Juragan Emas</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-bawaan.webp" alt="Baju bawaan Pak Misran" loading="lazy" width="420" height="720"><figcaption>Baju bawaan</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-sarung.webp" alt="Kaos & sarung" loading="lazy" width="420" height="720"><figcaption>Kaos & sarung</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-koko.webp" alt="Baju koko putih" loading="lazy" width="420" height="720"><figcaption>Baju koko putih</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy" width="420" height="720"><figcaption>Batik Mega Mendung</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy" width="420" height="720"><figcaption>Kemeja Discord</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" loading="lazy" width="420" height="720"><figcaption>Juragan Emas</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-pantai.webp" alt="Kemeja pantai Pak Misran" width="420" height="720" loading="lazy"><figcaption>Kemeja pantai (v2.0)</figcaption></figure>
 </div>
 
@@ -5511,7 +5511,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 | Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka finalnya dikirim server dan bisa berbeda |
 | Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
 | Baju Juragan Emas | **Baju event mingguan**: masuk **Top 10.000** papan mingguan (dari 7 Des 2026; dicek server) |
-| Kemeja pantai | **Top 100.000 warung sepanjang 2026** — mulai dikirim ke Kotak Pesan **1 Januari 2027** sesudah peringkat dicek. Ketuk kartunya di lemari untuk membaca info ini (build 68). Sejak build 68 masuk daftar baju hadiah server, bersama Juragan, Batik, dan Discord |
+| Kemeja pantai | **Top 100.000 warung sepanjang 2026**, mulai dikirim ke Kotak Pesan **1 Januari 2027** sesudah peringkat dicek. Ketuk kartunya di lemari untuk membaca info ini (build 68). Sejak build 68 masuk daftar baju hadiah server, bersama Juragan, Batik, dan Discord |
 | Baju koko putih | **Sesudah naik haji** |
 
 Catatan:
@@ -5933,7 +5933,7 @@ Layar **Yang Baru** di game menulis 8 hal untuk 2.0:
 
 Warga/tokoh baru yang ditemui di jalan: **dr. Ferry**, **Suster Wati** (perawat puskesmas), **Teh Aat** (kasir Toserba), **Cak Slamet** (penjaga angkringan), **Pak Galeh** (guru SD di **SD Negeri Sukamaju**, area sekolah di peta jalan-jalan), dan **Mang Jaja** (tukang parkir Toserba). Ada juga penagih **matel** yang berkaitan dengan cicilan motor. Foto kesembilan tokoh ini juga baru bisa dipilih sebagai foto profil (lihat 17.9).
 
-### 17.3 Belanja di Toserba: dus, tas, joran, umpan, akuarium
+### 17.3 Belanja di Toserba (dus, tas, joran, umpan, akuarium)
 
 Di dalam Toserba ada tiga tab belanja. Toserba tutup di luar jam di atas; belanja di sini juga bisa dicicil pakai DANA CICIL.
 
@@ -6040,7 +6040,7 @@ Rilis susulan di hari yang sama dengan build 65. Nomor build naik dari 65 ke 67;
 
 Rilis susulan kedua di hari yang sama. Nomor build naik dari 67 ke 68 (iOS 66); base APK hanya beda nomor versi, perubahan ada di assetpack.
 
-- **Kemeja pantai**: syaratnya kini terang — hadiah untuk **100.000 warung teratas sepanjang 2026**, dikirim ke Kotak Pesan mulai **1 Januari 2027** sesudah peringkat dicek. Kartunya di lemari berlabel "Top 100.000 di 2026", gambarnya redup dengan ikon gembok (bukan lagi "Segera hadir"), dan bisa diketuk untuk baca info. `pantai` juga masuk daftar baju hadiah server; model 3D dan gambarnya sudah ada sejak build 67.
+- **Kemeja pantai**: syaratnya kini terang, hadiah untuk **100.000 warung teratas sepanjang 2026**, dikirim ke Kotak Pesan mulai **1 Januari 2027** sesudah peringkat dicek. Kartunya di lemari berlabel "Top 100.000 di 2026", gambarnya redup dengan ikon gembok (bukan lagi "Segera hadir"), dan bisa diketuk untuk baca info. `pantai` juga masuk daftar baju hadiah server; model 3D dan gambarnya sudah ada sejak build 67.
 - **Pintu warung tutup**: gambar warung saat pintu ditutup sudah ada sejak sebelumnya. Build 68 menambah peta kedalaman (penentu objek yang menutupi karakter) versi tutup untuk warung di dalam dan dari jalan, jadi karakter/efek di depan pintu tidak lagi terpotong oleh objek latar versi pintu terbuka.
 - **Cerita Bravy**: Bravy disebut sebagai anak buah YB yang mulai malak karena kerjaannya sepi setelah Marapthon season 3 selesai; dialog kesempatan kedua juga disesuaikan. Syarat dan hadiah tetap.
 - **Biaya harian lebih jelas**: kartu profit di warung menampilkan "Biaya harian Rp..." kalau ada; aplikasi Kalender menyebut listrik/iuran/perlengkapan dan menjumlah biaya dasar + biaya harian upgrade.

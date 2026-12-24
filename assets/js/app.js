@@ -424,6 +424,8 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     const paragraphs = [...content.querySelectorAll("p, li")];
     paragraphs.forEach((p) => {
       if (!p.isConnected || p.closest(".dlg")) return;
+      // Paragraf kutipan/tautan (mis. "Status data") bukan dialog; jangan ratakan tautannya.
+      if (p.closest("blockquote") || p.querySelector("a")) return;
 
       const nameStrongs = [...p.querySelectorAll(":scope > strong")].filter((s) =>
         /^[^:]{1,80}:$/.test(s.textContent.trim())
@@ -715,6 +717,13 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
   function buildNavigation() {
     const headings = [...content.querySelectorAll("h2")];
     headings.forEach((heading, index) => { heading.id = slugify(plain(heading)) || `section-${index}`; });
+    const usedIds = new Set(headings.map((h) => h.id));
+    content.querySelectorAll("h3, h4").forEach((h, index) => {
+      let id = h.id || slugify(plain(h)) || `sub-${index}`;
+      if (usedIds.has(id)) { let k = 2; while (usedIds.has(id + "-" + k)) k++; id = id + "-" + k; }
+      usedIds.add(id);
+      h.id = id;
+    });
     const items = [
       { key: "beranda", icon: "", label: "Beranda" },
       { key: "daftar-npc-pelanggan", icon: "", label: "Daftar NPC & Pelanggan" },
@@ -768,19 +777,20 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       if (e.key === "Escape") sideNav.querySelectorAll(".nav-group.open").forEach((g) => { g.classList.remove("open"); g.querySelector(".nav-btn").setAttribute("aria-expanded", "false"); });
     });
 
-    const currentH2 = headings.find((h) => PAGE_MATCH[cur] && PAGE_MATCH[cur](h));
+    const matchedH2 = headings.filter((h) => PAGE_MATCH[cur] && PAGE_MATCH[cur](h));
     const h3s = [];
-    if (currentH2) {
-      let n = currentH2.nextElementSibling;
+    matchedH2.forEach((h2) => {
+      let n = h2.nextElementSibling;
       while (n && n.tagName !== "H2") {
-        if (n.tagName === "H3" && !n.id) n.id = slugify(plain(n)) || `h3-${h3s.length}`;
         if (n.tagName === "H3") h3s.push(n);
+        // Accordion (quest/bab/changelog) menyembunyikan h3 di dalam <details>.
+        else if (n.matches && n.matches("details:not(.player-tips)")) h3s.push(...n.querySelectorAll(":scope > summary > h3"));
         n = n.nextElementSibling;
       }
-    }
+    });
     toc.innerHTML = h3s.length
       ? h3s.map((h) => `<a href="#${h.id}">${escapeHtml(plain(h))}</a>`).join("")
-      : (currentH2 ? `<a href="#${currentH2.id}">${escapeHtml(plain(currentH2))}</a>` : "");
+      : matchedH2.map((h) => `<a href="#${h.id}">${escapeHtml(plain(h))}</a>`).join("");
   }
 
   function buildSearchIndex() {
@@ -806,7 +816,14 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       e.preventDefault();
       const targetId = anchor.getAttribute("href").slice(1);
       const target = document.getElementById(targetId);
-      if (target) target.scrollIntoView({ behavior: scrollBehavior() });
+      if (target) {
+        let parent = target.parentElement;
+        while (parent) {
+          if (parent.tagName === "DETAILS") parent.open = true;
+          parent = parent.parentElement;
+        }
+        target.scrollIntoView({ behavior: scrollBehavior() });
+      }
     });
   }
 
@@ -820,9 +837,23 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
   }
 
   function rewriteSectionLinks() {
-    Object.keys(SLUG_TO_PAGE).forEach((slug) => {
-      const page = SLUG_TO_PAGE[slug];
-      content.querySelectorAll("a[href='#" + slug + "']").forEach((a) => a.setAttribute("href", page));
+    const pageById = new Map();
+    let file = null;
+    [...content.children].forEach((el) => {
+      if (el.tagName === "H2") {
+        file = null;
+        for (const key in PAGE_MATCH) if (PAGE_MATCH[key](el)) { file = pageFile(key); break; }
+      }
+      if (!file) return;
+      if (el.id) pageById.set(el.id, file);
+      el.querySelectorAll("[id]").forEach((x) => pageById.set(x.id, file));
+    });
+    content.querySelectorAll('a[href^="#"]').forEach((a) => {
+      const slug = (a.getAttribute("href") || "").slice(1);
+      if (!slug) return;
+      if (SLUG_TO_PAGE[slug]) { a.setAttribute("href", SLUG_TO_PAGE[slug] + "#" + slug); return; }
+      const page = pageById.get(slug);
+      if (page && page !== pageFile(currentPageKey())) a.setAttribute("href", page + "#" + slug);
     });
     document.querySelectorAll(".quick-stats a[href^='#']").forEach((a) => {
       const slug = a.getAttribute("href").slice(1);
@@ -834,6 +865,9 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     const cur = currentPageKey();
     const announce = document.querySelector(".announce");
     if (announce) announce.style.display = cur === "beranda" ? "" : "none";
+    // Beranda sudah punya h1 hero; judul guide diturunkan agar tidak dobel h1.
+    const guideH1 = content.querySelector("h1");
+    if (guideH1) guideH1.style.display = cur === "beranda" ? "none" : "";
     const headings = [...content.querySelectorAll("h2")];
     const navGroups = document.querySelector(".nav-groups");
     if (cur === "beranda") {
@@ -894,13 +928,16 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       const q = searchInput.value.trim().toLowerCase();
       if (q.length < 2) { searchResults.innerHTML = ""; searchResults.hidden = true; return; }
       const hits = searchIndex.filter(item => item.text.toLowerCase().includes(q));
+      const TAG_LABELS = { H2: "Bagian", H3: "Subbagian", H4: "Subbagian", P: "Paragraf", LI: "Daftar", TR: "Tabel", BLOCKQUOTE: "Catatan" };
+      const shown = hits.slice(0, 20);
       searchResults.hidden = false;
-      searchResults.innerHTML = hits.length
-        ? hits.map(hit => {
+      searchResults.innerHTML = shown.length
+        ? shown.map(hit => {
             const targetPage = hit.page || pageFile(currentPageKey());
             const href = (targetPage === pageFile(currentPageKey())) ? `#${hit.id}` : `${targetPage}#${hit.id}`;
-            return `<a class="result-item" href="${href}"><b>${escapeHtml(hit.text.slice(0, 110))}${hit.text.length > 110 ? "…" : ""}</b><small>${escapeHtml(hit.tag)} · Klik untuk menuju bagian</small></a>`;
+            return `<a class="result-item" href="${href}"><b>${escapeHtml(hit.text.slice(0, 110))}${hit.text.length > 110 ? "…" : ""}</b><small>${TAG_LABELS[hit.tag] || "Teks"} · Klik untuk menuju bagian</small></a>`;
           }).join("")
+          + (hits.length > shown.length ? `<div class="muted">Menampilkan 20 dari ${hits.length} hasil. Persempit kata kunci untuk melihat sisanya.</div>` : "")
         : `<div class="muted">Tidak ada hasil. Coba kata kunci lain.</div>`;
     });
     searchResults.addEventListener("click", (e) => {
@@ -1084,7 +1121,12 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     let current = "semua";
 
     function loadTab(id, fresh) {
-      buttons.forEach((b) => b.classList.toggle("active", b.dataset.tab === id));
+      buttons.forEach((b) => {
+        const on = b.dataset.tab === id;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+        b.tabIndex = on ? 0 : -1;
+      });
       body.innerHTML = '<div class="papan-status muted"><div class="spinner"></div>Memuat papan…</div>';
       const badgeJob = (badgeCache && !fresh)
         ? Promise.resolve(badgeCache)
@@ -1127,12 +1169,22 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       });
     }
 
-    WIDGET.innerHTML = `<div class="papan-head"><div class="papan-tabs" role="tablist">${TABS.map((t) => `<button class="papan-tab${t.id === current ? " active" : ""}" data-tab="${t.id}" role="tab" type="button">${t.label}</button>`).join("")}</div><button class="papan-refresh" id="papanRefresh" type="button" title="Ambil data papan terbaru">↻ Segarkan</button></div><div class="papan-note muted">${TABS.find((t) => t.id === current).note}</div><div class="papan-body"></div>`;
+    WIDGET.innerHTML = `<div class="papan-head"><div class="papan-tabs" role="tablist" aria-label="Kategori papan peringkat">${TABS.map((t) => `<button class="papan-tab${t.id === current ? " active" : ""}" data-tab="${t.id}" role="tab" id="papan-tab-${t.id}" aria-selected="${t.id === current}" aria-controls="papanBody" tabindex="${t.id === current ? "0" : "-1"}" type="button">${t.label}</button>`).join("")}</div><button class="papan-refresh" id="papanRefresh" type="button" title="Ambil data papan terbaru">↻ Segarkan</button></div><div class="papan-note muted">${TABS.find((t) => t.id === current).note}</div><div class="papan-body" id="papanBody" role="tabpanel"></div>`;
 
     const buttons = [...WIDGET.querySelectorAll(".papan-tab")];
     const note = WIDGET.querySelector(".papan-note");
     const body = WIDGET.querySelector(".papan-body");
     const refreshBtn = WIDGET.querySelector("#papanRefresh");
+    const tablist = WIDGET.querySelector('[role="tablist"]');
+    if (tablist) tablist.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      const i = buttons.indexOf(document.activeElement);
+      if (i < 0) return;
+      e.preventDefault();
+      const next = buttons[(i + (e.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length];
+      next.focus();
+      next.click();
+    });
 
     buttons.forEach((b) => b.addEventListener("click", () => {
       current = b.dataset.tab;

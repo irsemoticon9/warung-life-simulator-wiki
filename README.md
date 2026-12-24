@@ -30,25 +30,25 @@ Repo GitHub Pages lama (`warung-life-simulator-wiki`) hanya berisi halaman stub 
 Wiki ini sekarang adalah PWA (progressive web app): bisa dipasang dari layar utama HP dan dibaca tanpa internet setelah kunjungan pertama.
 
 - **Android / Chrome desktop:** pengunjung baru melihat pop-up sekali, lalu ada tombol **Install wiki** di bilah atas. Tombol itu memanggil prompt pemasangan browser. Setelah terpasang, tombolnya hilang.
-- **iPhone / iPad (Safari):** Safari tidak punya prompt install otomatis. Tombol **Unduh wiki** tetap tersedia di bilah atas dan membuka instruksi: tekan **Share** (kotak dengan panah ke atas) ? pilih **Add to Home Screen** ? tekan **Add**. Ikon wiki lalu muncul di layar utama.
+- **iPhone / iPad (Safari):** Safari tidak punya prompt install otomatis. Tombol **Unduh wiki** tetap tersedia di bilah atas dan membuka instruksi: tekan **Share** (kotak dengan panah ke atas) → pilih **Add to Home Screen** → tekan **Add**. Ikon wiki lalu muncul di layar utama.
 - Pop-up first-visit hanya muncul sekali per browser. Pilihan disimpan di `localStorage` dengan kunci `warungwiki-install-seen`. Menutup pop-up juga menandainya sudah dilihat.
 - Semua 19 halaman, `data/guide.md`, CSS/JS, gambar, font, dan library Markdown disimpan di cache service worker. Halaman dan panduan tetap bisa dibuka offline. Widget papan peringkat tetap memerlukan internet karena datanya berasal dari server eksternal.
 
 ### Berkas PWA yang ditambahkan
 
-- `manifest.json` ? nama aplikasi, warna tema, `start_url`, dan daftar ikon.
-- `sw.js` ? service worker dengan precache berversi dan strategi network-first untuk navigasi.
-- `assets/img/icons/` ? ikon 192?192, 512?512, maskable 512?512, dan apple-touch-icon 180?180.
-- `assets/vendor/` ? salinan lokal `marked.min.js` dan `purify.min.js` (menggantikan jsDelivr CDN).
-- `assets/fonts/` + `assets/css/fonts.css` ? salinan lokal font DM Sans dan Space Grotesk (menggantikan Google Fonts).
+- `manifest.json` → nama aplikasi, warna tema, `start_url`, dan daftar ikon.
+- `sw.js` → service worker dengan precache berversi dan strategi network-first untuk navigasi.
+- `assets/img/icons/` → ikon 192×192, 512×512, maskable 512×512, dan apple-touch-icon 180×180.
+- `assets/vendor/` → salinan lokal `marked.min.js` dan `purify.min.js` (menggantikan jsDelivr CDN).
+- `assets/fonts/` + `assets/css/fonts.css` → salinan lokal font DM Sans dan Space Grotesk (menggantikan Google Fonts).
 
 ### Preview saat tautan dibagikan
 
-`assets/img/og-preview.png` adalah gambar 1200?630 berisi logo, judul wiki, dan tagline. Tag **Open Graph** dan Twitter Card disuntikkan ke `<head>` kesembilan belas halaman, sehingga Threads, WhatsApp, Facebook, X, dan Discord menampilkan judul, deskripsi, serta gambar yang sama saat tautan ditempel. URL gambar dan `og:url` memakai alamat absolut Vercel (`https://wls-wiki.vercel.app/`); satu gambar dipakai untuk semua halaman. Preview di Threads hanya bisa dipastikan dengan membagikan tautan dari akun sendiri.
+`assets/img/og-preview.png` adalah gambar 1200×630 berisi logo, judul wiki, dan tagline. Tag **Open Graph** dan Twitter Card disuntikkan ke `<head>` kesembilan belas halaman, sehingga Threads, WhatsApp, Facebook, X, dan Discord menampilkan judul, deskripsi, serta gambar yang sama saat tautan ditempel. URL gambar dan `og:url` memakai alamat absolut Vercel (`https://wls-wiki.vercel.app/`); satu gambar dipakai untuk semua halaman. Preview di Threads hanya bisa dipastikan dengan membagikan tautan dari akun sendiri.
 
 ### Aturan penting saat mengubah konten
 
-Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **naikkan nilai `WIKI_CACHE_VERSION` di `sw.js`**. Tanpa itu, pengunjung yang sudah pernah membuka wiki akan terus melihat versi lama dari cache. Format yang dipakai saat ini: `warung-wiki-v2.0-20261224e` (naikkan nomor versi atau tanggalnya setiap ada perubahan).
+Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **naikkan nilai `WIKI_CACHE_VERSION` di `sw.js`**. Tanpa itu, pengunjung yang sudah pernah membuka wiki akan terus melihat versi lama dari cache. Format yang dipakai saat ini: `warung-wiki-v2.0-20261224f` (naikkan nomor versi atau tanggalnya setiap ada perubahan).
 
 ## Catatan
 - Tidak membutuhkan backend, database, build tools, atau server berbayar.
