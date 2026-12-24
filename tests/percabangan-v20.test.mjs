@@ -45,3 +45,11 @@ test("cabang penting tiap cerita baru tercatat", () => {
     assert.ok(guide.includes(needle), `cabang hilang: ${needle}`);
   }
 });
+
+test("halaman Fitur Baru v2.0 hanya menampilkan bagian 17, bukan bagian 14 (v1.4.2)", () => {
+  const app = readFileSync(fileURLToPath(new URL("../assets/js/app.js", import.meta.url)), "utf8");
+  const line = app.split(/\r?\n/).find((l) => l.includes('"fitur-1-4": (h) =>'));
+  assert.ok(line, "PAGE_MATCH fitur-1-4 tidak ditemukan");
+  assert.ok(line.includes("^17\\."), "harus mencocokkan bagian 17");
+  assert.ok(!line.includes("^14\\."), "tidak boleh mencocokkan bagian 14");
+});

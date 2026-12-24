@@ -121,7 +121,7 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "kalender": (h) => /^11\.\s*Kalender/i.test(plain(h)),
     "tips-trik": (h) => /^12\.\s*Tips/i.test(plain(h)),
     "papan-peringkat": (h) => /^13\.\s*Papan Peringkat/i.test(plain(h)),
-    "fitur-1-4": (h) => /^14\.\s*Fitur Baru/i.test(plain(h)) || /^17\.\s*(Rincian\s+)?Fitur Baru v2/i.test(plain(h)),
+    "fitur-1-4": (h) => /^17\.\s*(Rincian\s+)?Fitur Baru v2/i.test(plain(h)),
     "lemari-baju": (h) => /^15\.\s*Lemari Baju/i.test(plain(h)),
     "change-log": (h) => /^16\.\s*Change Log/i.test(plain(h))
   };

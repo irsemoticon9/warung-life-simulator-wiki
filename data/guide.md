@@ -3,7 +3,7 @@
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
-> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 68, 24 Desember 2026)**. Ringkasan v1.4 sampai v1.4.2 ada di [14. Fitur Baru v2.0](#14-fitur-baru-v20), rincian v2.0 di [17. Rincian Fitur Baru v2.0](#17-rincian-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 68, 24 Desember 2026)**. Rincian fitur baru v2.0 ada di [17. Rincian Fitur Baru v2.0](#17-rincian-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
 
 ## 1. Daftar NPC & Pelanggan
 
