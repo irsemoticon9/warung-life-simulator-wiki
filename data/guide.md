@@ -3,7 +3,7 @@
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
-> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, dan v1.4.2 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142).
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, dan v1.4.2 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142). **Catatan beta:** isi **v2.0 (build 65, 24 Desember 2026)** sudah dibongkar dari APK beta-tester dan ditulis di [17. Fitur Baru v2.0 (beta)](#17-fitur-baru-v20-beta); versi ini belum rilis publik, jadi angka di bagian 17 masih bisa berubah. Bagian utama panduan ini tetap v1.4.2.
 
 ## 1. Daftar NPC & Pelanggan
 
@@ -27,6 +27,12 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 | petani | <img class="ikon" src="assets/img/game/warga/petani.webp" alt=""> Abah Karta | Warga desa |
 | pak_rt | <img class="ikon" src="assets/img/game/warga/pak-rt.webp" alt=""> Pak RT | Warga desa |
 | kurir | <img class="ikon" src="assets/img/game/warga/kurir.webp" alt=""> Kang Dadan | Warga desa |
+| dokter | <img class="ikon" src="assets/img/game/warga/dokter.webp" alt=""> dr. Ferry | Warga desa (v2.0 beta) |
+| suster_puskesmas | <img class="ikon" src="assets/img/game/warga/suster-puskesmas.webp" alt=""> Suster Wati | Warga desa (v2.0 beta) |
+| kasir_toserba | <img class="ikon" src="assets/img/game/warga/kasir-toserba.webp" alt=""> Teh Aat | Warga desa (v2.0 beta) |
+| penjaga_angkringan | <img class="ikon" src="assets/img/game/warga/penjaga-angkringan.webp" alt=""> Cak Slamet | Warga desa (v2.0 beta) |
+| pak_galeh | <img class="ikon" src="assets/img/game/warga/pak-galeh.webp" alt=""> Pak Galeh | Warga desa (v2.0 beta) |
+| tukang_parkir | <img class="ikon" src="assets/img/game/warga/tukang-parkir.webp" alt=""> Mang Jaja | Warga desa (v2.0 beta) |
 
 Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama dengan ibu rumah tangga, anak, dan kantoran, tetapi **bukan NPC jalan-jalan** di v1.4.2. Mereka hanya muncul di adegan pamit; mode pengganti penjaga juga masih nonaktif (`PILIH_PENJAGA_AKTIF = false`).
 
@@ -145,7 +151,7 @@ Saat melayani, ada dua batas waktu yang berjalan bersamaan. Lingkaran di atas ke
 - Kalau lingkaran habis, pembeli pulang ("nggak jadi deh"). Pembeli batal tidak dihitung sebagai pelanggan yang dilayani, memutus hitungan beruntun, dan menggagalkan quest "sehari tanpa batal". Peluang dia menulis ulasan bintang 1: 55%.
 - Energi di bawah 30% membuat jendela respon jadi 15% lebih pendek.
 - Upgrade yang menambah kesabaran: kipas +25% (semua situasi), bangku +25% (khusus yang mengantre, plus 1 slot antrean), TV warung +30% (khusus antre, plus 1 slot). Batas total efek kesabaran dari upgrade 85%.
-- Etalase kaca menambah 1 detik jendela respon, QRIS menambah 2 detik.
+- Etalase kayu menambah 1 detik jendela respon, QRIS menambah 2 detik.
 
 ### Pesanan Panjang & Nota Belanjaan
 
@@ -649,7 +655,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
   **Agus:** Tapi uang pendaftarannya harus dibayar sebelum daftar ulang, Pak. Butuh Rp150.000. Ibu nggak punya uang segitu.
   **Pak Misran:** Tenang, Gus. Bapak kumpulkan dulu dari warung, nanti Bapak kirim.
   **Agus:** Paling lambat 12 hari lagi ya, Pak. Makasih, Pak.
-  *Modal Pak Misran Rp630.000: etalase kaca Rp425.000 dibeli pertama (wajib sebelum belanja stok), sisanya Rp205.000 untuk stok. Pangkalan sudah menitipkan 2 tabung gas dan 3 galon di rak, tapi izin penyalur gas dan agen air galon belum keluar, jadi belum boleh dijual. Rak lainnya masih kosong. Klik HP, lalu buka Belanja Online untuk membeli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing) sebelum membuka warung.*
+  *Modal Pak Misran Rp630.000: etalase kayu Rp425.000 dibeli pertama (wajib sebelum belanja stok), sisanya Rp205.000 untuk stok (teks di game menulis modal etalase Rp500.000; potongan aslinya tetap Rp425.000, sama seperti v1.4.2). Pangkalan sudah menitipkan 2 tabung gas dan 3 galon di rak, tapi izin penyalur gas dan agen air galon belum keluar, jadi belum boleh dijual. Rak lainnya masih kosong. Klik HP, lalu buka Belanja Online untuk membeli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing) sebelum membuka warung.*
   *Sewa kios dibayar setiap Minggu malam. Kumpulkan uang dari berjualan, lalu kirim untuk Agus lewat HP, aplikasi Wasap. Kiriman untuk Agus adalah misi utama, jadi dahulukan. Misi utama juga salah satu tugas Level Warung: selesaikan semua tugasnya untuk naik level.*
 
 **Setelah naik level:** *Warung mulai dikenal tetangga. Supplier langganan mau menitipkan barang baru.*
@@ -716,7 +722,7 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
 **Dialog awal bab:**
 
   **Agus:** Pak, tugas kuliah banyak yang harus diketik. Ke warnet terus jadi mahal.
-  **Agus:** Ada teman yang jual laptop bekas, masih bagus. Harganya Rp1.600.000. Aku sudah nabung Rp600.000 dari kerja paruh waktu di kafe, Pak.
+  **Agus:** Ada teman yang jual laptop bekas, masih bagus. Harganya Rp1.600.000. Aku sudah nabung Rp600.000 dari kerja freelance, Pak.
   **Agus:** Kurangnya Rp1.000.000. Bapak bisa bantu?
   **Pak Misran:** Hebat kamu sudah mau nabung sendiri, Gus. Bapak kirim sebelum 26 hari lagi. Rawat baik-baik laptopnya.
 
@@ -750,23 +756,25 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
   **Agus:** Batasnya 24 hari lagi, Pak.
   **Pak Misran:** Bapak sudah siapkan dari jauh hari, Gus. Tinggal sedikit lagi.
 
-### Bab 8 - Gaji Pertama Agus
+### Bab 8 - Hasil Kerja Agus
 
-- **Keperluan:** kiriman gaji pertama dari Agus
+*(di v1.4.2 bernama "Gaji Pertama Agus")*
+
+- **Keperluan:** kiriman hasil kerja dari Agus
 - **Target:** Rp2.000.000
 - **Batas:** 3 hari
 - **Level terkait:** 8
 
 **Dialog awal bab:**
 
-  **Agus:** Pak! Aku diangkat jadi pegawai tetap di kafe, gaji pertamaku sudah cair. Alhamdulillah.
+  **Agus:** Pak! Kerja freelance-ku makin lancar, bayarannya baru saja cair. Alhamdulillah.
   **Agus:** Aku kirim Rp2.000.000 buat Bapak ya. Jangan ditolak, Pak.
   **Pak Misran:** Gus, itu hasil kerjamu sendiri. Simpan saja buat kamu.
   **Agus:** Sudah kupisahkan buat diriku, Pak. Selama ini Bapak yang kirim buat aku. Sekarang gantian, sedikit saja.
   **Pak Misran:** Ya Allah... terima kasih, Nak.
   *Uang Rp2.000.000 dari Agus masuk ke neobank Pak Misran.*
 
-**Setelah naik level:** *Kabar gaji pertama Agus membuat Pak Misran makin semangat mengurus warung.*
+**Setelah naik level:** *Kabar hasil kerja Agus membuat Pak Misran makin semangat mengurus warung.*
 
 ### Bab 9 - Cek Kesehatan Bapak
 
@@ -778,13 +786,13 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
 **Dialog awal bab:**
 
   *Beberapa hari ini Pak Misran sering pegal dan cepat lelah setelah seharian menjaga warung.*
-  **Agus:** Pak, kata Pak RT Bapak sering kelihatan pucat. Bapak sudah periksa ke klinik?
+  **Agus:** Pak, kata Pak RT Bapak sering kelihatan pucat. Bapak sudah periksa ke Puskesmas?
   **Pak Misran:** Cuma capek biasa, Gus. Nanti juga sembuh sendiri.
-  **Agus:** Aku nggak mau Bapak sakit sendirian, Pak. Aku sudah daftarkan Bapak cek kesehatan lengkap di Klinik Sehat.
+  **Agus:** Aku nggak mau Bapak sakit sendirian, Pak. Aku sudah daftarkan Bapak cek kesehatan lengkap di Puskesmas, sama dr. Ferry.
   **Agus:** Biayanya Rp1.500.000. Tolong dibayar ya, Pak. Ini permintaan Agus.
   **Pak Misran:** Iya, Gus. Bapak ikuti kata anak sendiri. Bapak bayar sebelum 21 hari lagi.
 
-**Setelah naik level:** *Pak Misran lebih sehat dan segar. Warung pun makin lancar diurus.*
+**Setelah naik level:** *Pak Misran lebih sehat dan segar. Warung pun makin lancar diurus.* Bantuan biaya ini dibayar ke **Puskesmas Sukamaju** (di v1.4.2: Klinik Sehat Kampung); balasan puskesmas menyebutkan dr. Ferry berjaga Senin sampai Sabtu.
 
 ### Bab 10 - Kios Milik Sendiri
 
@@ -813,16 +821,16 @@ Catatan v1.2: keringanan harga kios tidak lagi turun terlalu jauh - tiap kali le
 
 **Dialog penutup (bab terakhir lunas):**
 
-  *Hari itu, sebuah bus berhenti di depan warung. Seorang pemuda bersweter merah turun membawa tas ransel, dan di belakangnya ibunya ikut turun membawa rantang.*
+  *Hari itu, sebuah bus berhenti di depan warung. Seorang pemuda bersweter merah turun membawa tas ransel dan sekotak oleh-oleh dari kota.*
   **Agus:** Assalamualaikum, Pak!
   **Pak Misran:** Waalaikumsalam, Gus! Ya Allah... Sini, sini, Nak.
-  **Agus:** Pak, kafe kasih aku jadwal tetap, dan kampus kasih aku beasiswa buat semester depan!
+  **Agus:** Pak, kerja freelance-ku lancar, dan kampus kasih aku beasiswa buat semester depan!
   **Pak Misran:** Masya Allah. Bapak bangga sekali sama kamu, Gus. Semua capek ini rasanya hilang.
-  *Warga kampung berdatangan menyalami Agus. Ibu Agus tersenyum, lalu meletakkan rantang di meja warung.*
-  **Pak Misran:** Terima kasih sudah menemani Agus sampai sejauh ini, Bu.
-  *Ibu Agus tersenyum dan mengangguk. Tidak ada kata lagi yang perlu diucapkan.*
+  *Warga kampung berdatangan menyalami Agus. Agus meletakkan oleh-olehnya di meja warung, lalu lama memandangi kios itu.*
+  **Pak Misran:** Oleh-olehnya banyak sekali, Gus. Sampaikan terima kasih Bapak buat ibumu di kota, ya.
+  *Agus tersenyum dan mengangguk. Tidak ada kata lagi yang perlu diucapkan.*
   **Agus:** Pak, ini kios Bapak sendiri sekarang. Selama libur aku bantu jaga warung ya.
-  **Pak Misran:** Ayo, Gus. Ambil celemek itu. Pelanggan sudah antre.
+  **Pak Misran:** Ayo, Gus. Kita layani bareng-bareng. Pelanggan sudah antre.
   *Cerita utama selesai. Semua barang sudah terbuka. Level 11 segera hadir. Warung tetap buka, silakan lanjut berdagang sesukamu.*
 
 **Balasan WA setelah uang dikirim (acak):**
@@ -846,7 +854,7 @@ Mulai v1.0, sesudah kios dibeli dari Pak Haji Rasyid, aturan jam berubah total:
 
 ## 4. Epilog: Tiga Tahun Kemudian
 
-Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)).
+Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)). Di build beta v2.0, file musik pamitnya sudah dihapus dari game dan script adegan pamitnya diganti kerangka sinema yang baru (`sinema_dasar` + `sinema_agus`); isi naskah di bawah adalah versi v1.4.2.
 
 ### Cerita
 Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) jadi guru TIK SD kampung. Neo (kucing) sudah tua. Kang Dedi istirahat di rumah. Raka jadi kasir baru.
@@ -867,7 +875,7 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
 - Neo masih menoleh ke arah jalan, seolah menunggu angkot itu kembali
 
 ### Musik & Animasi
-- Musik: musik_pamit.mp3
+- Musik: musik_pamit.mp3 (v1.4.2; di beta v2.0 file ini sudah tidak ada di game)
 - Animasi: lengan_peluk (peluk), lengan_salim (salim)
 
 ### Naskah Lengkap Epilog
@@ -1912,7 +1920,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 2. **"Maaf, tidak bisa"**
 
-  **Pak Misran:** Maaf, Kang Dadan. Uang saya lagi habis buat sewa kios.
+  **Pak Misran:** Maaf, Kang Dadan. Uang saya lagi habis buat kulakan stok.
   **Kang Dadan:** Iya, Pak... Saya coba pinjam ke bos saja.
 
 **HASIL - BANTU:**
@@ -2112,7 +2120,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 2. **"Maaf, belum bisa"**
 
-  **Pak Misran:** Maaf, Pak RT. Bulan ini saya lagi berat, sewa kios naik.
+  **Pak Misran:** Maaf, Pak RT. Bulan ini saya lagi berat, belanja stok lagi banyak.
   **Pak RT:** Iya, nggak apa-apa, Pak. Kami tunggu sumbangan warga lain dulu.
 
 3. **"Nanti saya pikirkan"**
@@ -3676,11 +3684,11 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
 #### Tahap 1 - Masjid · Kang Hasan (07.00-17.00)
 
-  *Kang Hasan mengepel serambi masjid dengan seember air biasa. Lantainya masih lengket, lalat beterbangan di mana-mana.*
-  **Pak Misran:** Assalamualaikum, Kang Hasan. Pagi-pagi sudah ngepel?
-  **Kang Hasan:** Waalaikumsalam, Pak Misran. Besok ada pengajian akbar, Kiai minta masjid kinclong. Tapi dipel air saja nggak bersih-bersih, Pak.
-  **Kang Hasan:** Kang Fadil lagi setoran hafalan, jadi saya sendirian. Lalatnya juga bandel, diusir balik lagi.
-  **Pak Misran:** Pakai pembersih lantai, Kang. Di warung ada Wipol, wangi cemara. Lantai bersih, lalat juga malas mampir.
+  *Semalam hujan deras, got di samping masjid meluap. Serambi penuh lumpur, dan beberapa tikus got ikut naik ke dalam. Kang Hasan mengepel sendirian dengan seember air biasa.*
+  **Pak Misran:** Assalamualaikum, Kang Hasan. Masyaallah, masjidnya kebanjiran?
+  **Kang Hasan:** Waalaikumsalam, Pak Misran. Iya, Pak, airnya baru surut subuh tadi. Padahal nanti malam ada pengajian akbar, Kiai minta masjid sudah bersih sebelum Magrib.
+  **Kang Hasan:** Dipel air biasa lantainya tetap kusam, Pak. Tikusnya juga lari-lari di serambi. Kalau begini, jamaah bisa nggak betah.
+  **Pak Misran:** Pakai pembersih lantai, Kang. Di warung ada Wipol. Lantai kinclong lagi, serangga dan tikus juga malas mampir.
   **Kang Hasan:** Wah, kas DKM lagi tipis, Pak. Uang saya juga pas-pasan...
 
 **Pertanyaan:**
@@ -3691,20 +3699,20 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 1. **"Bawakan Wipol & bantu ngepel (Rp10.000)"**
 
   **Pak Misran:** Tunggu sebentar, Kang. Bapak ambilkan Wipol di warung, nanti kita pel bareng.
-  *Pak Misran kembali membawa Wipol. Satu sachet dituang ke ember, lalu mereka mengepel serambi sampai ujung.*
-  **Kang Hasan:** Masyaallah, Pak, kinclong! Wangi cemaranya enak, lalatnya pada kabur.
-  **Kang Hasan:** Pak, kalau Bapak ada waktu pagi-pagi, bantu saya ngepel lagi, ya. Nanti saya mintakan upah dari kas DKM.
+  *Pak Misran kembali membawa Wipol. Satu kemasan dituang ke ember, lalu mereka mengepel serambi dari ujung ke ujung.*
+  **Kang Hasan:** Masyaallah, Pak, kinclong! Lumpurnya hilang, wangi lagi, tikusnya pada kabur.
+  **Kang Hasan:** Pak, kalau Bapak ada waktu pagi-pagi, bantu saya ngepel lagi, ya. Habis hujan pasti becek lagi. Nanti saya mintakan upah dari kas DKM.
   **Pak Misran:** Insyaallah, Kang. Panggil saja Bapak.
 
 2. **"Maaf, belum sempat"**
 
-  **Pak Misran:** Maaf, Kang, Bapak harus jaga warung. Bapak doakan lancar ngepelnya.
+  **Pak Misran:** Maaf, Kang, Bapak harus jaga warung. Bapak doakan masjidnya cepat bersih sebelum pengajian.
   **Kang Hasan:** Iya, Pak. Kalau nanti Bapak ada waktu pagi-pagi, bantu saya ngepel, ya. Ada upah dari kas DKM.
 
 3. **"Nanti saja"**
 
   **Pak Misran:** Kang, Bapak ke warung dulu sebentar, ya.
-  **Kang Hasan:** Iya, Pak. Saya ngepel di sini sampai sore.
+  **Kang Hasan:** Iya, Pak. Saya ngepel di sini sampai sore. Jangan lama-lama, ya, Pak, keburu Magrib.
 
 **HASIL - BANTU:**
 
@@ -3714,7 +3722,7 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
   **Pop-up "Masjid Kinclong"**
 
-  Serambi masjid bersih dan wangi cemara. Kang Hasan mengajak Pak Misran ngepel masjid bareng pagi-pagi.
+  Lumpur sisa banjir hilang, serambi masjid kinclong dan wangi, tikusnya pun kabur. Kang Hasan mengajak Pak Misran ngepel masjid bareng pagi-pagi.
 
   - Kerja sampingan baru: Pel masjid pakai Wipol bareng Kang Hasan (pagi)
   - Santri lebih sering belanja di warung
@@ -3724,7 +3732,7 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
   **Pop-up "Cerita Selesai"**
 
-  Kang Hasan mengepel masjid sendirian, tapi tetap mengajak Pak Misran membantu kapan-kapan.
+  Kang Hasan membersihkan sisa banjir sendirian, tapi tetap mengajak Pak Misran membantu kapan-kapan.
 
   - Kerja sampingan baru: Pel masjid pakai Wipol bareng Kang Hasan (pagi)
 
@@ -3732,7 +3740,7 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
 *Cabang bantu:*
 
-- **Warga:** Pak, jamaah pada nanya lantai masjid pakai apa. Wangi banget, katanya. / **Pak Misran:** Wipol, Kang. Ada di warung.
+- **Warga:** Pak, jamaah pada nanya lantai masjid pakai apa. Habis kebanjiran malah lebih wangi, katanya. / **Pak Misran:** Wipol, Kang. Ada di warung.
 
 ---
 
@@ -3872,16 +3880,16 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
 ---
 
-#### Laundry Wangi Mba Giska (`molto_giska`)
+#### Laundry Wangi Mewah (`molto_giska`)
 
 - **Syarat muncul:** Level ≥ 1 · Hari ≥ 2 · **setelah** quest "Laundry Mba Giska" selesai (hasil apa pun)
 
 #### Tahap 1 - Rumah Warga · Mba Giska (09.00-18.00)
 
-  *Di teras rumah Mba Giska, tumpukan baju laundry menggunung. Dua mesin cuci berputar tanpa henti.*
+  *Di teras rumah Mba Giska, tumpukan baju laundry menggunung. Mesin cucinya berputar tanpa henti.*
   **Mba Giska:** Pak Misran, laundry saya makin ramai. Tapi ada pelanggan yang protes, katanya bajunya bersih tapi baunya apek kalau dijemur pas mendung.
   **Mba Giska:** Saya mau pelanggan saya pulang bawa baju yang wanginya beda. Yang bikin orang nanya, 'pakai apa sih?'
-  **Pak Misran:** Coba Molto Luxury Parfum yang Red Diamond Rose, Mba. Wangi mawarnya mewah, kayak parfum. Awet sampai sore.
+  **Pak Misran:** Coba Molto Luxury Parfum yang Red Diamond Rose, Mba. Wanginya mewah, kayak parfum. Awet sampai sore.
   **Mba Giska:** Wah, boleh! Tapi saya kewalahan, Pak. Baju putih sama baju warna harus dipisah dulu, salah sedikit bisa luntur.
 
 **Pertanyaan:**
@@ -3892,7 +3900,7 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 1. **"Bawakan Molto & bantu cuci (Rp500)"**
 
   **Pak Misran:** Sebentar, Mba. Saya ambilkan Molto di warung, kita cuci bareng.
-  *Pak Misran memilah baju putih dan baju warna ke dua mesin, lalu menuang Molto ke laci pewangi. Teras jadi wangi mawar.*
+  *Pak Misran memasukkan baju ke mesin cuci, lalu menuang Molto ke laci pewangi. Teras jadi wangi mewah.*
   **Mba Giska:** Ya ampun, wanginya mewah banget, Pak! Kayak baru keluar dari toko baju.
   **Mba Giska:** Pak Misran, kalau pagi-pagi sempat, bantu saya cuci, ya. Nanti saya kasih upah. Deal?
   **Pak Misran:** Deal, Mba. Kabari saja.
@@ -3913,9 +3921,9 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 - Reputasi: +3
 - Pelanggan: Mba Giska 1,3x lebih sering, Kang Fadil 1,1x lebih sering, Pak Rudi 1,1x lebih sering
 
-  **Pop-up "Laundry Wangi Mawar"**
+  **Pop-up "Laundry Wangi Mewah"**
 
-  Baju dari laundry Mba Giska sekarang wangi mawar Molto. Mba Giska mengajak Pak Misran membantu mencuci pagi-pagi.
+  Baju dari laundry Mba Giska sekarang wangi mewah Molto. Mba Giska mengajak Pak Misran membantu mencuci pagi-pagi.
 
   - Kerja sampingan baru: Bantu laundry Mba Giska (pagi)
   - Mba Giska, santri & pekerja kantoran lebih sering belanja
@@ -3933,9 +3941,9 @@ Empat cerita baru (6 Des 2026) yang membuka **kerja sampingan brand**. Semua sya
 
 *Cabang bantu:*
 
-- **Pak Misran:** Kang, baju kokonya wangi mawar. Pakai apa? / **Warga:** Dari laundry Mba Giska, Pak. Katanya pakai Molto. Teman sekamar sampai pinjam baju saya, hehe.
+- **Pak Misran:** Kang, baju kokonya wangi mewah. Pakai apa? / **Warga:** Dari laundry Mba Giska, Pak. Katanya pakai Molto. Teman sekamar sampai pinjam baju saya, hehe.
 - **Pak Misran:** Mas, kemejanya wangi sekali. Pakai apa? / **Warga:** Molto, Pak, dari laundry Mba Giska. Wanginya mewah, awet dari pagi sampai pulang kantor. Teman kantor pada nanya.
-- **Warga:** Pak, pelanggan laundry saya nambah terus. Katanya wangi mawarnya bikin nagih, hehe. / **Pak Misran:** Alhamdulillah, Mba. Stok Molto saya siapkan terus.
+- **Warga:** Pak, pelanggan laundry saya nambah terus. Katanya wanginya bikin nagih, hehe. / **Pak Misran:** Alhamdulillah, Mba. Stok Molto saya siapkan terus.
 
 ---
 
@@ -4313,18 +4321,18 @@ Saldo bisa ditarik ke laci **sebagian**, tidak harus semuanya:
 ## 9. Daftar Upgrade
 
 
-Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (sekali beli, permanen). **Mulai v1.2, semua harga upgrade naik 25% kecuali Etalase kaca.**
+Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (sekali beli, permanen). **Mulai v1.2, semua harga upgrade naik 25% kecuali etalase (di v2.0 bernama Etalase kayu).**
 
 | Nama | Level | Harga | Biaya/hari |
 |---|---|---|---|
-| <img class="ikon" src="assets/img/game/upgrade/etalase.webp" alt=""> Etalase kaca | 1 | Rp425.000 | - |
+| <img class="ikon" src="assets/img/game/upgrade/etalase.webp" alt=""> Etalase kayu | 1 | Rp425.000 | - |
 | <img class="ikon" src="assets/img/game/upgrade/kipas.webp" alt=""> Kipas angin | 2 | Rp520.000 | Rp1.000 |
 | <img class="ikon" src="assets/img/game/upgrade/lampu.webp" alt=""> Lampu LED terang | 2 | Rp620.000 | Rp1.000 |
 | <img class="ikon" src="assets/img/game/upgrade/spanduk.webp" alt=""> Spanduk baru | 3 | Rp830.000 | - |
 | <img class="ikon" src="assets/img/game/upgrade/bangku.webp" alt=""> Bangku tunggu | 3 | Rp940.000 | - |
 | <img class="ikon" src="assets/img/game/upgrade/kurir-cepat.webp" alt=""> Langganan kurir cepat | 4 | Rp1.040.000 | - |
 | <img class="ikon" src="assets/img/game/upgrade/radio.webp" alt=""> Radio | 5 | Rp1.245.000 | Rp500 |
-| <img class="ikon" src="assets/img/game/upgrade/qris.webp" alt=""> Pembayaran QRIS DANA | 6 | Rp1.455.000 | Rp500 |
+| <img class="ikon" src="assets/img/game/upgrade/qris.webp" alt=""> QRIS Soundbox DANA | 6 | Rp1.455.000 | Rp500 |
 | <img class="ikon" src="assets/img/game/upgrade/cctv.webp" alt=""> CCTV | 7 | Rp2.490.000 | Rp1.000 |
 | <img class="ikon" src="assets/img/game/upgrade/genset.webp" alt=""> Genset | 8 | Rp2.075.000 | Rp1.500 |
 | TV warung | 9 | Rp3.190.000 | Rp2.000 |
@@ -4334,7 +4342,7 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 
 **Detail tiap upgrade:**
 
-- **Etalase kaca** (level 1, Rp425.000): Etalase kaca berisi jajanan di depan Pak Misran. Wajib dibeli di hari pertama (modal awal sudah termasuk). Waktu melayani +1 detik, 5% lebih sering memesan beberapa barang. Pembeli 6% lebih ramai.
+- **Etalase kayu** (level 1, Rp425.000): Etalase kayu berisi jajanan di depan Pak Misran (sejak v2.0 mejanya sudah ada di gambar latar warung, model 3D etalase dihilangkan). Wajib dibeli di hari pertama (modal awal sudah termasuk). Waktu melayani +1 detik, 5% lebih sering memesan beberapa barang. Pembeli 6% lebih ramai.
 - **Kipas angin** (level 2, Rp520.000 + biaya harian Rp1.000): Warung jadi sejuk. Semua pelanggan 25% lebih sabar, dan tidak ada lagi keluhan "gerah" di ulasan. Pembeli 6% lebih ramai. Listrik +Rp1.000/hari.
 - **Lampu LED terang** (level 2, Rp620.000 + biaya harian Rp1.000): Warung terang benderang, menarik pembeli sore dan malam. Pembeli 5% lebih ramai sepanjang hari (mulai pukul 15.00 +20% lagi), dan tidak ada lagi keluhan "lampu redup" di ulasan. Listrik +Rp1.000/hari.
 - **Spanduk baru** (level 3, Rp830.000): Spanduk mencolok di bawah papan nama warung. Sepanjang hari pembeli 8% lebih ramai.
@@ -4342,7 +4350,7 @@ Daftar upgrade warung. Level = level tugas yang dibutuhkan. Harga = harga beli (
 - **Radio** (level 5, Rp1.245.000 + biaya harian Rp500): Lagu dangdut menemani pelanggan. Pelanggan yang puas 50% lebih sering menulis ulasan bagus. Tidak ada lagi keluhan "warungnya sepi" di ulasan. Pembeli 4% lebih ramai. Listrik +Rp500/hari.
 - **WiFi gratis** (level 10, Rp1.105.000 + biaya harian Rp3.000): Router WiFi untuk pembeli. Anak muda dan tukang ojek senang mampir sambil online: sepanjang hari pembeli 6% lebih ramai. Internet +Rp3.000/hari.
 - **Langganan kurir cepat** (level 4, Rp1.040.000): Supplier memakai kurir langganan: waktu antar kurir reguler dan cepat 30% lebih singkat. Pembeli 3% lebih ramai.
-- **Pembayaran QRIS DANA** (level 6, Rp1.455.000 + biaya harian Rp500): Sekitar 1 dari 3 pelanggan bayar pakai scan QR, uangnya masuk **saldo DANA** (tarik ke laci lewat neobank di aplikasi DANA; sejak v1.0 bisa sebagian - lihat 8.10). Sejak v1.4.1 namanya "Pembayaran QRIS DANA" dan ada stiker DANA di etalase. Waktu melayani +2 detik, peluang tip +10%, tidak ada lagi keluhan "belum bisa QRIS" di ulasan. Pembeli 2% lebih ramai. Biaya layanan QRIS Rp500/hari.
+- **QRIS Soundbox DANA** (level 6, Rp1.455.000 + biaya harian Rp500): Soundbox DANA dengan kode QR di meja warung. Sekitar 1 dari 3 pelanggan bayar pakai scan QR, uangnya masuk **saldo DANA** (tarik ke laci lewat neobank di aplikasi DANA; sejak v1.0 bisa sebagian - lihat 8.10). Di v1.4.2 namanya "Pembayaran QRIS DANA". Waktu melayani +2 detik, peluang tip +10%, tidak ada lagi keluhan "belum bisa QRIS" di ulasan. Pembeli 2% lebih ramai. Biaya layanan QRIS Rp500/hari.
 - **Genset** (level 8, Rp2.075.000 + biaya harian Rp1.500): Listrik cadangan. Saat mati listrik, warung tetap terang dan kulkas tetap dingin. Pembeli 2% lebih ramai. Bensin & perawatan Rp1.500/hari.
 - **CCTV** (level 7, Rp2.490.000 + biaya harian Rp1.000): Kamera pengawas. Kejadian buruk (pencurian, palak) jauh berkurang. Pembeli 1% lebih ramai. Listrik +Rp1.000/hari.
 - **TV warung** (level 9, Rp3.190.000 + biaya harian Rp2.000): TV tabung di atas meja kecil: pembeli betah menunggu sambil menonton. Kesabaran saat antre +30% dan antrean boleh 1 orang lebih panjang. Listrik +Rp2.000/hari.
@@ -4847,7 +4855,7 @@ Untuk pemain baru, dari hari pertama sampai kebiasaan harian (disesuaikan dengan
 
 **Membuka warung (hari 1)**
 
-- Modal awal Rp630.000. Beli **etalase kaca (Rp425.000)** dulu lewat tombol Upgrade warung — ini wajib sebelum bisa belanja stok. Sisanya **Rp205.000** untuk belanja stok. *(Catatan: teks peringatan di game masih menulis "sudah termasuk Rp500.000 untuk etalase", tapi potongan aslinya Rp425.000.)*
+- Modal awal Rp630.000. Beli **etalase kayu (Rp425.000)** dulu lewat tombol Upgrade warung — ini wajib sebelum bisa belanja stok. Sisanya **Rp205.000** untuk belanja stok. *(Catatan: teks peringatan di game masih menulis "sudah termasuk Rp500.000 untuk etalase", tapi potongan aslinya Rp425.000.)*
 - Klik HP, buka Belanja Online, lalu beli mie goreng, mie rebus, telur, biskuit, air mineral, kopi sachet, ciki, dan permen (minimal 2 masing-masing; yang sudah terbuka wajib minimal 2 stok untuk bisa buka warung) sebelum warung dibuka.
 - 2 tabung gas dan 3 galon sudah dititipkan di rak, tapi belum boleh dijual sebelum izin penyalur gas dan agen air galon keluar.
 
@@ -5298,6 +5306,7 @@ Sebagian balasan punya efek langsung ke warung hari itu (sisanya hanya menambah 
 - Saat palak, preman bisa dilawan lewat **duel 3 ronde** (mini-game ketuk). Menang = tidak setor; kalah = tetap bayar.
 - **Cara duel:** preman memunculkan titik pukulan (badan, dua tangan, dua kaki). Ketuk titik itu sebelum lingkarannya habis. Ronde 1/2/3 minta **10/11/12 pukulan**, minimal **8/9/10** harus kena, jeda makin rapat (**0,85 / 0,7 / 0,58 detik**), jendela ketuk makin sempit (**0,13 / 0,12 / 0,105 detik**). Ketukan paling pas (selisih di bawah **0,05 detik**) dapat tanda **PAS**.
 - Kamu punya **3 nyawa**. Tiga kali meleset = kalah duel. Menang duel cukup **2 ronde** dari 3.
+- **Catatan beta v2.0:** mini-game duel ketuk di atas diganti **duel tinju** (lihat [17.6](#176-tinju-menggantikan-duel-preman)). Angka-angka duel ketuk di bagian ini adalah versi 1.4.2.
 - **Butuh energi minimal 40** untuk melawan. Menang: energi terkuras **separuh**, preman **kapok 14 hari** (`PREMAN_KAPOK_HARI`). Kalah: setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit** (`PREMAN_DENDA_KALAH`, `PREMAN_NONGKRONG_KALAH`).
 <div class="galeri">
 <figure><img src="assets/img/game/preman-duel/preman-diam.webp" alt="Preman diam" loading="lazy"><figcaption>Preman diam</figcaption></figure>
@@ -5487,6 +5496,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 <figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy"><figcaption>Batik Mega Mendung</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy"><figcaption>Kemeja Discord</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" loading="lazy"><figcaption>Juragan Emas</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-pantai.webp" alt="Kemeja pantai Pak Misran" width="420" height="720" loading="lazy"><figcaption>Kemeja pantai (v2.0 beta)</figcaption></figure>
 </div>
 
 | Kostum | Cara membuka |
@@ -5496,6 +5506,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 | Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka finalnya dikirim server dan bisa berbeda |
 | Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
 | Baju Juragan Emas | **Baju event mingguan**: masuk **Top 10.000** papan mingguan (dari 7 Des 2026; dicek server) |
+| Kemeja pantai | **Segera hadir** — di build beta 2.0 kemeja ini sudah ada di lemari tetapi masih terkunci dengan keterangan "Segera hadir" |
 | Baju koko putih | **Sesudah naik haji** |
 
 Catatan:
@@ -5798,3 +5809,125 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 ### v0.38 (versi dasar wiki ini)
 
 Wiki ini pertama kali ditulis untuk versi 0.38, jadi sebagian besar bagian di atas menggambarkan kondisi game saat v0.38, lengkap dengan pembaruan v0.39, v0.40, dan v1.0 yang disebut di halaman ini. Riwayat perubahan lengkap v0.38 terhadap versi sebelumnya tidak bisa direkonstruksi dari file yang tersedia, karena build v0.37 tidak tersedia untuk dibandingkan.
+## 17. Fitur Baru v2.0 (beta)
+
+Bagian ini ditulis dari APK **v2.0 (versionCode 65)** yang ditarik dari emulator beta-tester tanggal 24 Desember 2026. Versi ini **belum rilis publik**, jadi namanya masih bisa berubah sebelum rilis resmi. Inti jualan, harga barang, misi level, dan angka mini-game lama tidak berubah, yang baru adalah tempat, cerita, belanja di Toserba, dan beberapa perubahan tampilan.
+
+### 17.1 Ringkasan resmi dari game
+
+Layar **Yang Baru** di game menulis 8 hal untuk 2.0:
+
+- Peta kampung lebih ramai: jalan-jalan ke puskesmas, alun-alun, angkringan, dan Toserba dengan banyak warga baru.
+- Cerita warga baru sampai Level 10, termasuk Pak Galeh dan puisinya, dr. Ferry di puskesmas, dan Bravy yang datang meminta maaf.
+- Impian baru di Wishlist: beli sawah sendiri dan nikmati hasil panennya.
+- Hadiah Harian punya kalender kedua dengan hadiah baru, termasuk bingkai Warung Rajin di hari ke-30.
+- Belanja kardusan di Toserba lebih hemat, dan satu dus Rinso sedang promo 30%.
+- Tampilan mini-game dan kerja sampingan dibuat baru, lebih rapi dan lebih nyata.
+- Lagu piano baru yang santai, suara baru di seluruh game, dan logo baru.
+- Simpanan lama yang tertimpa bisa dibuka lagi dari Load Save, ukuran game lebih kecil, dan banyak perbaikan lainnya.
+
+### 17.2 Tempat dan warga baru
+
+- **Puskesmas** (bisa masuk ke ruang dalam): ada loket dan ranjang pasien. Di sini dr. Ferry dan Suster Wati berjaga.
+- **Toserba Cianjur** (bisa masuk ke dalam): buka **07.00-22.00**, libur **Senin dan Rabu**. Di dalamnya ada rak minuman dan kasir.
+- **Angkringan Pecel Ayam**: buka **16.00-24.00**, libur **Jumat**. Penjaganya Cak Slamet; bisa jajan di sini (lihat 17.8).
+- **Alun-Alun Cianjur**: tempat berkumpul, terutama malam tahun baru (lihat 17.7).
+- Semua tempat lama kini juga punya tampilan malam-basah sesudah hujan.
+
+<div class="galeri peta">
+<figure><img src="assets/img/game/peta/alun-alun.webp" alt="Alun-Alun Cianjur" width="760" height="365" loading="lazy"><figcaption>Alun-Alun Cianjur</figcaption></figure>
+<figure><img src="assets/img/game/peta/angkringan.webp" alt="Angkringan Pecel Ayam" width="760" height="365" loading="lazy"><figcaption>Angkringan Pecel Ayam</figcaption></figure>
+<figure><img src="assets/img/game/peta/puskesmas.webp" alt="Puskesmas" width="760" height="365" loading="lazy"><figcaption>Puskesmas</figcaption></figure>
+<figure><img src="assets/img/game/peta/toserba.webp" alt="Toserba Cianjur" width="760" height="365" loading="lazy"><figcaption>Toserba Cianjur</figcaption></figure>
+</div>
+
+Warga/tokoh baru yang ditemui di jalan: **dr. Ferry**, **Suster Wati** (perawat puskesmas), **Teh Aat** (kasir Toserba), **Cak Slamet** (penjaga angkringan), **Pak Galeh** (guru SD di **SD Negeri Sukamaju**, area sekolah di peta jalan-jalan), dan **Mang Jaja** (tukang parkir Toserba). Ada juga penagih **matel** yang berkaitan dengan cicilan motor. Foto kesembilan tokoh ini juga baru bisa dipilih sebagai foto profil (lihat 17.9).
+
+### 17.3 Belanja di Toserba: dus, tas, joran, umpan, akuarium
+
+Di dalam Toserba ada tiga tab belanja. Toserba tutup di luar jam di atas; belanja di sini juga bisa dicicil pakai DANA CICIL.
+
+Tab Kardusan: beli barang per dus, lebih murah daripada beli satuan online:
+
+- Isi per dus: permen 50, kerupuk 36, deterjen 36, sachet 40, ciki 40, teh botol 24, kopi susu 24, dan barang dus lain.
+- Harga per biji dipotong **3%-10%** dari harga online, makin banyak makin besar potongannya. Dus yang dibeli **promo 30%: deterjen (Rinso)**.
+- Barang dus masuk **Tas Dagangan** <img class="ikon" src="assets/img/game/barang/kardus.webp" alt=""> (kapasitas 16 kotak). Tas bisa di-upgrade: Tas Ransel Rp75.000 (+4 kotak), Tas Keranjang Motor Rp175.000 (+4), Tas Jumbo Rp350.000 (+8). Begitu masuk warung, isi dus langsung menjadi stok.
+- Syarat: etalase kayu sudah dibeli dulu.
+
+Tab Tas, joran, akuarium: sekali beli, dipakai seterusnya, dibeli berurutan dari atas:
+
+- Joran pancing: <img class="ikon" src="assets/img/game/barang/pancing-1.webp" alt=""> Joran Fiber Rp50.000, <img class="ikon" src="assets/img/game/barang/pancing-2.webp" alt=""> Joran Karbon Rp125.000, <img class="ikon" src="assets/img/game/barang/pancing-3.webp" alt=""> Joran Juragan Rp300.000 (senar makin kuat, waktu menarik ikan lebih lama, berpengaruh di mini-game mancing). Tas juga bisa di-upgrade: <img class="ikon" src="assets/img/game/barang/tas-1.webp" alt=""> Tas Ransel, <img class="ikon" src="assets/img/game/barang/tas-2.webp" alt=""> Tas Keranjang Motor, <img class="ikon" src="assets/img/game/barang/tas-3.webp" alt=""> Tas Jumbo.
+- **Akuarium Rp200.000** <img class="ikon" src="assets/img/game/barang/akuarium.webp" alt="">, ditaruh di kamar, muat **10 ikan** dari Tas. Ikan di akuarium **tidak ikut terjual** di Pasar. Akuarium terkunci sampai punya Tanpa Iklan **atau** Hadiah Harian sampai hari ke-30.
+
+Tab Umpan: 1 bungkus isi 10, satu lemparan memakai satu umpan, stok paling banyak 200. Umpan dipasang saat mancing di sawah:
+
+| Umpan | Harga | Efek |
+|---|---|---|
+| <img class="ikon" src="assets/img/game/barang/umpan-cacing.webp" alt=""> Cacing | Rp1.500 | Ikan lebih cepat datang |
+| <img class="ikon" src="assets/img/game/barang/umpan-pelet.webp" alt=""> Pelet Wangi | Rp4.000 | Ikan langka mulai tertarik |
+| <img class="ikon" src="assets/img/game/barang/umpan-udang.webp" alt=""> Udang Emas | Rp10.000 | Kesukaan ikan dewa dan Ikan Mustika Naga |
+
+### 17.4 Vitamin dr. Ferry
+
+Cerita Dokter Push Rank terbuka mulai **Level Warung minimal 4** dan **hari ke-7**. Pada hari **Minggu pukul 09.00-16.00**, dr. Ferry muncul di warung (duduk numpang Wi-Fi sambil main HP); ajak bicara beliau untuk memulai. Cerita berjalan **3 tahap**, masing-masing hanya pada hari Minggu pukul 09.00-16.00 di warung, jadi selesai kurang lebih dalam 3 hari Minggu. Sesudah cerita selesai, vitamin bisa dibeli dari dr. Ferry di Puskesmas seharga **Rp35.000**. Efeknya: **energi turun 15% lebih lambat selama 7 hari**. Vitamin tidak bisa dibeli lagi selagi efeknya masih bekerja. Ini hanya menekan boros energi karena waktu berjalan dan lari, potongan energi tetap (kerja sampingan, ojek, lemparan pancing) tidak ikut dikurangi.
+
+### 17.5 Sawah milik sendiri (Wishlist baru)
+
+- Harga **Rp150.000.000**, terbuka mulai **Level 6**, di aplikasi Wishlist.
+- Sesudah punya sawah, Abah Karta yang menggarapnya: tiap **7 hari** padi dipanen dan hasil **Rp1.800.000-Rp2.200.000** langsung disetor ke Pak Misran.
+- Hati-hati lewat sawah: menginjak padi berkali-kali membuat Abah marah dan menurunkan keakraban dengan Abah Karta. Lewatlah di jalan/pematang.
+
+### 17.6 Tinju menggantikan duel preman
+
+Mini-game duel ketuk melawan preman **diganti duel tinju** (melawan Bravy):
+Lihat arah pukulan lawan, **geser** ke arah itu untuk menangkis, lalu **ketuk** untuk membalas. Menang **2 dari 3 ronde**. Satu duel 30 detik sungguhan berisi 12 pukulan yang makin lama makin cepat. Cara duel lama ada di 14.7.
+
+Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy Minta Maaf** bisa muncul: kalau ditolong, reputasi naik, diberi Rp100.000, dan Bravy berhenti memalak, ia bahkan ikut menjaga warung malam hari. Kalau ditolak, ia datang lagi 14 hari kemudian untuk kesempatan kedua.
+
+### 17.7 Malam tahun baru dan iseng kampung
+
+- **Malam tahun baru di alun-alun:** warga berkumpul mulai pukul 21.00, hitung mundur bersama pukul 00.00, lalu kembang api. Datanglah ke Alun-Alun pada malam tahun baru untuk melihatnya.
+- **Iseng di kampung:** saat jalan-jalan ada kejadian kecil yang bisa dilakukan, memukul **bedug** masjid (ditegur Pak Haji Doni karena bedug adalah tanda waktu sholat), memukul **kentongan** (untuk tanda bahaya; ditegur Pak RT), memetik **mangga**, bersantai di **saung**, sampai warga yang belanja masuk Toserba. Tiap jenis terbatas per hari.
+
+### 17.8 Jajan di angkringan, atur rak, dan duduk di bangku
+
+- **Jajan di Angkringan Pecel Ayam** (sekali per jenis per hari): <img class="ikon" src="assets/img/game/barang/jajan-ak-teh.webp" alt=""> es teh manis Rp5.000, <img class="ikon" src="assets/img/game/barang/jajan-ak-jeruk.webp" alt=""> es jeruk Rp7.000, <img class="ikon" src="assets/img/game/barang/jajan-ak-lele.webp" alt=""> pecel lele + nasi Rp18.000, <img class="ikon" src="assets/img/game/barang/jajan-ak-ayam.webp" alt=""> pecel ayam + nasi Rp22.000. Menu jajan lama di warung tidak berubah: <img class="ikon" src="assets/img/game/barang/jajan-gorengan.webp" alt=""> gorengan, <img class="ikon" src="assets/img/game/barang/jajan-teh-manis.webp" alt=""> teh manis, <img class="ikon" src="assets/img/game/barang/jajan-kue.webp" alt=""> kue, <img class="ikon" src="assets/img/game/barang/jajan-lontong.webp" alt=""> lontong sayur, <img class="ikon" src="assets/img/game/barang/jajan-pecel.webp" alt=""> nasi pecel.
+- **Atur rak** (tombol baru di dock warung): klik satu barang lalu klik barang lain untuk bertukar tempat, hanya bisa **di rak yang sama**, barang yang masih terkunci belum bisa dipindah. Di panel yang sama bisa memilih **gaya warna rak** yang langsung dipakai di warung.
+- **Bangku panjang**: pelanggan yang mengantre kini bisa duduk di bangku (model bangku diperbarui), dan Pak Misran juga bisa duduk di bangku.
+
+### 17.9 Hadiah Harian kalender kedua, foto profil, dan bingkai
+
+Hadiah Harian kini punya **kalender kedua 30 hari** di samping kalender pertama. Isinya bergantian: uang Rp25.000-Rp50.000, umpan (cacing/pelet/udang ×5), barang (sachet/mi rebus/teh botol/mi_goreng ×10), vitamin di hari ke-6/13/20/27, bebas iklan di hari ke-14/28, hadiah besar di hari ke-7 (Rp150.000), 21 (Rp300.000), dan 28. Hari ke-30: **bingkai Warung Rajin** untuk foto profil.
+
+Kostum baru **Kemeja pantai** juga sudah ada gambarnya di lemari (lihat Bab 15), tetapi di build beta masih terkunci "Segera hadir". Foto profil juga bertambah 9 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin.
+
+### 17.10 Kejadian dan permintaan baru
+
+- **Borongan khusus (25% dari borongan):** Mba Giska memesan 25 deterjen untuk cucian laundry yang menumpuk, Kang Hasan 20 deterjen untuk cuci karpet masjid, Bu RT 30 deterjen untuk kerja bakti cuci selimut.
+- **Buku tulis laris habis hujan:** sesudah hujan, buku tulis diburu warga (2,5× lebih laris), dialog permintaannya khusus menyebut lantai becek dan semut masuk rumah.
+- **Motor pakai bensin:** sebelum berkendara kini ada pilihan tujuan dan bar bensin; bensin habis bisa beli bensin eceran, dan motor yang mogok bisa didorong pulang (60 menit).
+- Cerita warga baru (selain Bravy di 17.6 dan dr. Ferry di 17.4): **Puisi Pak Galeh** (mulai Level 3, hari ke-5; temui Pak Galeh di SD Negeri Sukamaju pukul 08.00-16.00) dan **Surat untuk Bumi** (isi puisi Pak Galeh sendiri; ketemu beliau di SD pada jam yang sama), **Parkir Gratis** (Mang Jaja di Toserba), **Matahari dan Bulan** (obat Nenek Sumi dibantu Suster Wati), **Sambal Ibu** (Level 10), dan **Selisih Lima Puluh Ribu** (Teh Aat menutup selisih kas Toserba dari gajinya).
+
+### 17.11 Energi, mini-game, dan Adu Laris (tetap seperti v1.4.2)
+
+Angka energi dan waktu mini-game **tidak berubah** dari v1.4.2; rinciannya di 10 dan 12. Pengingat pentingnya untuk 2.0:
+
+- Mini-game **tidak memajukan jam game** dari dalam permainannya. Energi dan menit dipotong oleh aktivitasnya sesudah selesai: kerja sampingan (energi tetap 10 + menit kerja 75-180, upah Rp35.000-Rp50.000 menurut level × pengali hasil mini-game 25%-100%, gratis 2× sehari), ojek (energi tetap 10 per order + menit menurut jarak), mancing (5 energi dan 3 menit per lemparan, jam 05.00-22.00), petik buah (0 energi, 20 menit).
+- **Adu Laris tidak mengganggu jam permainan:** duel resmi 60 detik itu tidak memotong energi maupun menit, omzetnya tidak masuk kas (hanya trofi menang 3/seri 1), dan kuotanya **10× sehari mengikuti jam nyata (reset tengah malam WIB)**, bukan hari game. Syarat mulai: jam game sebelum 23.30 dan energi minimal 15 (hanya syarat, tidak dipotong). Latihan bebas tanpa kuota.
+- Skor 2× target di mini-game memberi bonus Rp3.000 dan permainan dilanjutkan.
+
+### 17.12 Pengingat, HP, dan simpanan
+
+- **Pengingat warung (baru):** bila warung lama tidak dibuka, game bisa mengirim pengingat ke HP pukul **19.30** (sesudah 7/14/21/30/45 hari tidak bermain; teksnya bergilir, termasuk dari Neo). Izin ditanyakan paling banyak 2 kali. Bisa dimatikan kapan saja di Pengaturan.
+- Aplikasi DANA kini punya **papan angka** untuk mengetik nominal bebas (selain pilihan nominal cepat), dan DANA+ dipakai otomatis bila saldo lain kurang untuk membayar (ada kabarnya di layar).
+- Daftar chat Wasap dikelompokkan (penting/Agus, lalu neobank, lalu lainnya).
+- **Simpanan lama yang tertimpa bisa dibuka lagi dari Load Save**, ada peringatan bila simpanan cloud lebih baru dari warung di HP, jadi warung tidak tertimpa tanpa sengaja.
+- Etalase menjadi **etalase kayu** (meja sudah ada di gambar latar), upgrade QRIS menjadi **QRIS Soundbox DANA** <img class="ikon" src="assets/img/game/upgrade/soundbox-dana.webp" alt="">, dan TV menjadi TV meja. Harga dan efek ketiganya sama seperti v1.4.2.
+
+### 17.13 Cerita utama yang berubah
+
+- Bab 8 berganti nama dan isi: bukan lagi gaji pertama dari kafe, melainkan **hasil kerja freelance Agus** (lihat Bab 3).
+- Adegan tamat berubah: yang turun dari bus hanya Agus (membawa tas ransel dan sekotak oleh-oleh); ibu Agus tidak ikut turun lagi.
+- Bab 9 (cek kesehatan Rp1.500.000, Level 9) sama, hanya tujuannya kini **Puskesmas Sukamaju** dengan dr. Ferry.
+- Musik dan suara baru di seluruh game (termasuk 6 lagu latar siang baru, musik malam, bunyi hujan, kembang api, pintu, bedug, kentongan, dan efek tinju), semua latar punya versi malam-basah, dan logo game diperbarui.
+
