@@ -20,7 +20,7 @@ function walk(dir) {
 test("sw.js ada dan memakai versi cache yang ditentukan", () => {
   assert.equal(existsSync(swPath), true, "sw.js belum ada");
   const sw = readFileSync(swPath, "utf8");
-  assert.ok(sw.includes('const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261224m"'), "versi cache salah");
+  assert.ok(sw.includes('const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261224n"'), "versi cache salah");
   assert.ok(sw.includes("caches.open(WIKI_CACHE_VERSION)"), "cache tidak dibuka dengan versi");
 });
 
@@ -76,4 +76,9 @@ test("navigasi network-first dan aset cache-first", () => {
   const assetPos = fetchHandler.indexOf("url.origin", navigatePos);
   const cacheFirstPos = fetchHandler.indexOf("caches.match(request,", assetPos);
   assert.ok(assetPos >= 0 && cacheFirstPos > assetPos, "aset tidak cache-first");
+});
+
+test("sw.js valid secara sintaks JavaScript", () => {
+  const sw = readFileSync(fileURLToPath(new URL("../sw.js", import.meta.url)), "utf8");
+  assert.doesNotThrow(() => new Function(sw), "sw.js memiliki SyntaxError");
 });
