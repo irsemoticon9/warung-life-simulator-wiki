@@ -5,21 +5,23 @@ import { fileURLToPath } from "node:url";
 
 const guide = readFileSync(fileURLToPath(new URL("../data/guide.md", import.meta.url)), "utf8");
 
-test("guide memuat bagian 17.16 percabangan 9 cerita warga baru v2.0", () => {
+test("guide memuat 9 cerita warga baru v2.0 di halaman Quest Warga", () => {
   assert.ok(guide.includes("### 17.16 Percabangan 9 cerita warga baru v2.0"));
-  for (const title of [
-    "Parkir Gratis",
-    "Matahari dan Bulan",
-    "Selisih Lima Puluh Ribu",
-    "Sambal Ibu",
-    "Puisi Pak Galeh",
-    "Surat untuk Bumi",
-    "Bravy Minta Maaf",
-    "Bravy Datang Lagi",
-    "Dokter Push Rank"
+  for (const heading of [
+    "### 4.41 Parkir Gratis",
+    "### 4.42 Matahari dan Bulan",
+    "### 4.43 Selisih Lima Puluh Ribu",
+    "### 4.44 Sambal Ibu",
+    "### 4.45 Puisi Pak Galeh",
+    "### 4.46 Surat untuk Bumi",
+    "### 4.47 Bravy Minta Maaf",
+    "### 4.48 Bravy Datang Lagi",
+    "### 4.49 Dokter Push Rank"
   ]) {
-    assert.ok(guide.includes(`#### ${title}`), `subbagian ${title} hilang`);
+    assert.ok(guide.includes(heading), `subbagian ${heading} hilang`);
   }
+  const bab5 = guide.slice(guide.indexOf("## 5. Quest Warga"), guide.indexOf("## 6. Daftar Kejadian Acak"));
+  assert.ok(bab5.includes("Cerita warga baru v2.0"), "ringkasan tabel tidak ada di Bab 5");
 });
 
 test("cabang penting tiap cerita baru tercatat", () => {
