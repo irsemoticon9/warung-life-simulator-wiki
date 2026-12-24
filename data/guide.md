@@ -6118,6 +6118,9 @@ Sembilan cerita warga baru v2.0 semuanya punya pilihan bercabang. Polanya sama d
 - Tanpa pilihan. Pak Galeh menunjukkan puisinya sendiri "Surat Terbuka Asteroid kepada Bumi" karya Galeh Pramudianto (pernah terbit di Jurnal Sastra dan Bahasa Stanford University, tautan https://mantis.stanford.edu/galeh-pramudianto).
 - Tidak ada perubahan reputasi, pelanggan, atau akrab.
 
+> **Fun Fact: Pak Galeh di dunia nyata**
+> Menurut kreator, Pak Galeh aslinya guru beneran di dunia nyata dan dia kakaknya Mba Giska. Puisi "Surat Terbuka Asteroid kepada Bumi" yang muncul di game adalah karya aslinya, dimasukkan dengan izin beliau, dan ada di website Stanford University. Menurut kreator, beliau satu-satunya orang Indonesia yang puisinya ada di sana.
+
 #### Bravy Minta Maaf
 
 - Tahap 1 di depan warung pukul 18.00-22.00:
