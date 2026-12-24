@@ -1,6 +1,6 @@
-# Warung Life Wiki - v1.4.2
+# Warung Life Wiki - v2.0
 
-Website wiki statis untuk panduan Warung Life Simulator v1.4.2. Dibuat dengan HTML, CSS, dan JavaScript; siap dipublikasikan menggunakan GitHub Pages.
+Website wiki statis untuk panduan Warung Life Simulator v2.0. Dibuat dengan HTML, CSS, dan JavaScript; siap dipublikasikan menggunakan GitHub Pages.
 
 ## Isi
 - Quest Level (10 level)
@@ -48,7 +48,7 @@ Wiki ini sekarang adalah PWA (progressive web app): bisa dipasang dari layar uta
 
 ### Aturan penting saat mengubah konten
 
-Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **naikkan nilai `WIKI_CACHE_VERSION` di `sw.js`**. Tanpa itu, pengunjung yang sudah pernah membuka wiki akan terus melihat versi lama dari cache. Format yang dipakai saat ini: `warung-wiki-v1.4.2-20261224r` (naikkan nomor versi atau tanggalnya setiap ada perubahan).
+Setiap kali mengubah file HTML, CSS, JS, gambar, font, atau `data/guide.md`, **naikkan nilai `WIKI_CACHE_VERSION` di `sw.js`**. Tanpa itu, pengunjung yang sudah pernah membuka wiki akan terus melihat versi lama dari cache. Format yang dipakai saat ini: `warung-wiki-v2.0-20261224a` (naikkan nomor versi atau tanggalnya setiap ada perubahan).
 
 ## Catatan
 - Tidak membutuhkan backend, database, build tools, atau server berbayar.

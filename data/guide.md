@@ -1,9 +1,9 @@
-# Warung Life Simulator Wiki - Fanmade (v1.4.2)
+# Warung Life Simulator Wiki - Fanmade (v2.0)
 > Sebuah Wiki Fanmade untuk Warung Life Simulator.
 > Fanmade by [Irse Surya Bagaskara](https://www.threads.com/@irsemoticon_?igshid=NTc4MTIwNjQ2YQ==).
 > Panduan ini dibuat dengan bantuan AI. Segala Informasi Bertujuan untuk Membuat Game Menjadi Lebih Informatif. Selalu Support Neo Paw Studio selaku Developer.
 >
-> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, dan v1.4.2 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Ringkasan semua perubahan ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142). **Catatan beta:** isi **v2.0 (build 65, 24 Desember 2026)** sudah dibongkar dari APK beta-tester dan ditulis di [17. Fitur Baru v2.0 (beta)](#17-fitur-baru-v20-beta); versi ini belum rilis publik, jadi angka di bagian 17 masih bisa berubah. Bagian utama panduan ini tetap v1.4.2.
+> **Status data:** isi panduan v1.3.1 dipertahankan. Bagian yang berubah di v1.4, v1.4.1, v1.4.2, dan v2.0 ditulis ulang, dan nama lama tetap ditampilkan dengan keterangan **diganti** supaya pemain versi lama tidak bingung. Panduan ini sudah memakai data **v2.0 resmi (build 67, 24 Desember 2026)**. Ringkasan perubahan v1.4.2 ada di [14. Fitur Baru v1.4.2](#14-fitur-baru-v142), fitur v2.0 di [17. Fitur Baru v2.0](#17-fitur-baru-v20), dan riwayat lengkap di [16. Change Log](#16-change-log).
 
 ## 1. Daftar NPC & Pelanggan
 
@@ -27,12 +27,12 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 | petani | <img class="ikon" src="assets/img/game/warga/petani.webp" alt=""> Abah Karta | Warga desa |
 | pak_rt | <img class="ikon" src="assets/img/game/warga/pak-rt.webp" alt=""> Pak RT | Warga desa |
 | kurir | <img class="ikon" src="assets/img/game/warga/kurir.webp" alt=""> Kang Dadan | Warga desa |
-| dokter | <img class="ikon" src="assets/img/game/warga/dokter.webp" alt=""> dr. Ferry | Warga desa (v2.0 beta) |
-| suster_puskesmas | <img class="ikon" src="assets/img/game/warga/suster-puskesmas.webp" alt=""> Suster Wati | Warga desa (v2.0 beta) |
-| kasir_toserba | <img class="ikon" src="assets/img/game/warga/kasir-toserba.webp" alt=""> Teh Aat | Warga desa (v2.0 beta) |
-| penjaga_angkringan | <img class="ikon" src="assets/img/game/warga/penjaga-angkringan.webp" alt=""> Cak Slamet | Warga desa (v2.0 beta) |
-| pak_galeh | <img class="ikon" src="assets/img/game/warga/pak-galeh.webp" alt=""> Pak Galeh | Warga desa (v2.0 beta) |
-| tukang_parkir | <img class="ikon" src="assets/img/game/warga/tukang-parkir.webp" alt=""> Mang Jaja | Warga desa (v2.0 beta) |
+| dokter | <img class="ikon" src="assets/img/game/warga/dokter.webp" alt=""> dr. Ferry | Warga desa (v2.0) |
+| suster_puskesmas | <img class="ikon" src="assets/img/game/warga/suster-puskesmas.webp" alt=""> Suster Wati | Warga desa (v2.0) |
+| kasir_toserba | <img class="ikon" src="assets/img/game/warga/kasir-toserba.webp" alt=""> Teh Aat | Warga desa (v2.0) |
+| penjaga_angkringan | <img class="ikon" src="assets/img/game/warga/penjaga-angkringan.webp" alt=""> Cak Slamet | Warga desa (v2.0) |
+| pak_galeh | <img class="ikon" src="assets/img/game/warga/pak-galeh.webp" alt=""> Pak Galeh | Warga desa (v2.0) |
+| tukang_parkir | <img class="ikon" src="assets/img/game/warga/tukang-parkir.webp" alt=""> Mang Jaja | Warga desa (v2.0) |
 
 Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama dengan ibu rumah tangga, anak, dan kantoran, tetapi **bukan NPC jalan-jalan** di v1.4.2. Mereka hanya muncul di adegan pamit; mode pengganti penjaga juga masih nonaktif (`PILIH_PENJAGA_AKTIF = false`).
 
@@ -786,13 +786,13 @@ Mulai v1.2, besar sewa tetap dikunci di awal minggu dan **pembayaran otomatis me
 **Dialog awal bab:**
 
   *Beberapa hari ini Pak Misran sering pegal dan cepat lelah setelah seharian menjaga warung.*
-  **Agus:** Pak, kata Pak RT Bapak sering kelihatan pucat. Bapak sudah periksa ke Puskesmas?
+  **Agus:** Pak, kata Pak RT Bapak sering kelihatan pucat. Bapak sudah periksa ke klinik?
   **Pak Misran:** Cuma capek biasa, Gus. Nanti juga sembuh sendiri.
-  **Agus:** Aku nggak mau Bapak sakit sendirian, Pak. Aku sudah daftarkan Bapak cek kesehatan lengkap di Puskesmas, sama dr. Ferry.
+  **Agus:** Aku nggak mau Bapak sakit sendirian, Pak. Aku sudah daftarkan Bapak cek kesehatan lengkap di Klinik Sehat.
   **Agus:** Biayanya Rp1.500.000. Tolong dibayar ya, Pak. Ini permintaan Agus.
   **Pak Misran:** Iya, Gus. Bapak ikuti kata anak sendiri. Bapak bayar sebelum 21 hari lagi.
 
-**Setelah naik level:** *Pak Misran lebih sehat dan segar. Warung pun makin lancar diurus.* Bantuan biaya ini dibayar ke **Puskesmas Sukamaju** (di v1.4.2: Klinik Sehat Kampung); balasan puskesmas menyebutkan dr. Ferry berjaga Senin sampai Sabtu.
+**Setelah naik level:** *Pak Misran lebih sehat dan segar. Warung pun makin lancar diurus.* Bantuan biaya ini dibayar ke **Klinik Sehat Kampung**; balasan pelunasannya: "Pembayaran cek kesehatan Pak Misran sudah kami terima. Silakan datang kapan saja untuk diperiksa." (Di build 65 sempat diganti ke Puskesmas Sukamaju/dr. Ferry, lalu dikembalikan ke Klinik Sehat Kampung di build 67.)
 
 ### Bab 10 - Kios Milik Sendiri
 
@@ -854,7 +854,7 @@ Mulai v1.0, sesudah kios dibeli dari Pak Haji Rasyid, aturan jam berubah total:
 
 ## 4. Epilog: Tiga Tahun Kemudian
 
-Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)). Di build beta v2.0, file musik pamitnya sudah dihapus dari game dan script adegan pamitnya diganti kerangka sinema yang baru (`sinema_dasar` + `sinema_agus`); isi naskah di bawah adalah versi v1.4.2.
+Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)). Di v2.0, file musik pamitnya sudah dihapus dari game dan script adegan pamitnya diganti kerangka sinema yang baru (`sinema_dasar` + `sinema_agus`); isi naskah di bawah adalah versi v1.4.2.
 
 ### Cerita
 Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) jadi guru TIK SD kampung. Neo (kucing) sudah tua. Kang Dedi istirahat di rumah. Raka jadi kasir baru.
@@ -875,7 +875,7 @@ Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) j
 - Neo masih menoleh ke arah jalan, seolah menunggu angkot itu kembali
 
 ### Musik & Animasi
-- Musik: musik_pamit.mp3 (v1.4.2; di beta v2.0 file ini sudah tidak ada di game)
+- Musik: musik_pamit.mp3 (v1.4.2; sejak v2.0 file ini sudah tidak ada di game)
 - Animasi: lengan_peluk (peluk), lengan_salim (salim)
 
 ### Naskah Lengkap Epilog
@@ -4796,54 +4796,59 @@ Seminggu sekali (hari dipilih acak), Pak Misran bangun pukul **03.00**, sholat t
 
 | Doa | Efek |
 |---|---|
-| Semoga warung ramai pembeli besok | Pembeli lebih ramai di hari buka berikutnya |
+| Semoga warung ramai pembeli besok | Pembeli lebih ramai **+25%** di hari buka berikutnya |
 | Semoga 3 hari ini tidak ada yang berhutang dulu | 3 hari tidak ada warga yang minta berhutang |
-| Semoga dijauhkan dari musibah 3 hari ini | 3 hari kejadian buruk lebih jarang |
+| Semoga dijauhkan dari musibah 3 hari ini | 3 hari kejadian buruk **×0,2** (turun 80%) |
 | Semoga diringankan bayar sewa kios | Sewa kios berikutnya **setengah harga** (sekali; tidak tersedia kalau kios sudah milik sendiri) |
 | Semoga makin akrab dengan warga besok | Semua warga akrab penuh di hari buka berikutnya (sekali) |
-| Semoga warga yang berhutang segera membayar | Warga yang berhutang datang membayar di hari buka berikutnya (hanya muncul kalau ada hutang) |
-| Semoga badan sehat dan kuat besok | Energi berkurang lebih lambat seharian besok (×0,75) |
-| Semoga negeri ini baik-baik saja | Sama seperti doa musibah, plus doa untuk negeri |
+| Semoga warga yang berhutang segera membayar | Warga yang berhutang datang membayar di hari buka berikutnya; kalau lunas di hari itu dapat tip acak **Rp1.000/Rp2.000/Rp3.000** |
+| Semoga badan sehat dan kuat besok | Energi berkurang lebih lambat seharian besok (**×0,6**, hemat 40%) |
+| Semoga negeri ini baik-baik saja | Semua warga lebih ramah **+25 keakraban** selama **3 hari** (sejak v2.0) |
 
-**Hitungan lengkap semua doa (dari kode v1.4.2):**
+**Hitungan lengkap semua doa (dari kode v2.0 build 67):**
 
 | Doa | Angka kode | Efek hitungan | Lama |
 |---|---|---|---|
-| Ramai | `RAMAI_DOA=1,05`; jeda ×`1/1,05=0,952381` | Pembeli datang **+5%** | 1 hari buka |
+| Ramai | `RAMAI_DOA=1,25`; jeda ×`1/1,25=0,8` | Pembeli datang **+25%** | 1 hari buka |
 | Tanpa hutang | `tawar_hutang()` → `false` | Peluang minta hutang jadi **0** | 3 hari |
-| Nasib / Negeri | `NASIB_DOA=0,5`; `pengali_sial()×0,5` | **Semua kejadian buruk setengah** | 3 hari |
+| Nasib | `NASIB_DOA=0,2`; `pengali_sial()×0,2` | **Semua kejadian buruk ×0,2** | 3 hari |
+| Negeri (ramah) | `AKRAB_DOA_RAMAH=25,0` | Keakraban semua warga **+25** | 3 hari |
 | Sewa | `ceil(sewa/2/1000)×1000` | Sewa **setengah harga** | sekali |
 | Akrab | `akrab()=100` → `pengali_akrab=1+0,6×100/100` | Peluang tiap warga **×1,6 (+60%)** | 1 hari, sekali |
-| Hutang lancar | `tempo=besok`, `tak_bayar=false` | Hutang "belum" **pasti dibayar besok** | 1 hari |
-| Sehat | `PENGALI_DOA_SEHAT=0,75` | Energi berkurang **×0,75 (hemat 25%)** | 1 hari |
+| Hutang lancar | `tempo=besok`, `tak_bayar=false` | Hutang "belum" **pasti dibayar besok**; tip `TIP_DOA_HUTANG` Rp1.000-3.000 kalau lunas hari itu | 1 hari |
+| Sehat | `PENGALI_DOA_SEHAT=0,6` | Energi berkurang **×0,6 (hemat 40%)** | 1 hari |
 
-**Doa ramai - detail.** Pengali `1/1,05=0,952381` dikalikan paling akhir ke rumus jeda, jadi **bertumpuk** dengan promosi, upgrade ramai, dan faktor lain. Contoh (Casual, jeda dasar 5-11 detik, tanpa faktor lain):
+**Doa ramai - detail.** Pengali `1/1,25=0,8` dikalikan paling akhir ke rumus jeda, jadi **bertumpuk** dengan promosi, upgrade ramai, dan faktor lain. Contoh (Casual, tanpa faktor lain):
 
 | Jam | Tanpa doa | Dengan doa | Tambah |
 |---|---|---|---|
-| 09.00-10.00 (pengali jam 0,55) | 3,85-8,47 dtk, rata 6,16 → **9,74 pembeli/menit** | 3,67-8,07 dtk, rata 5,87 → **10,23/menit** | +0,49/menit |
-| 13.00-15.30 (pengali jam 1,3) | 9,10-20,02 dtk, rata 14,56 → **4,12/menit** | 8,67-19,07 dtk, rata 13,87 → **4,33/menit** | +0,21/menit |
-| 21.00-24.00 (pengali jam 3,5) | 24,5-53,9 dtk, rata 39,2 → **1,53/menit** | 23,33-51,33 dtk, rata 37,33 → **1,61/menit** | +0,08/menit |
+| 09.00-10.00 (pengali jam 0,55) | 3,85-8,47 dtk, rata 6,16 → **9,74 pembeli/menit** | 3,08-6,78 dtk, rata 4,93 → **12,17/menit** | +2,43/menit |
+| 13.00-15.30 (pengali jam 1,3) | 9,10-20,02 dtk, rata 14,56 → **4,12/menit** | 7,28-16,02 dtk, rata 11,65 → **5,15/menit** | +1,03/menit |
+| 21.00-24.00 (pengali jam 3,5) | 24,5-53,9 dtk, rata 39,2 → **1,53/menit** | 19,6-43,12 dtk, rata 31,36 → **1,91/menit** | +0,38/menit |
 
-Efeknya **+5% relatif**, bukan +5 pembeli. Makin ramai jamnya, makin besar tambahan mutlaknya (jam 09.00 +0,49/menit vs malam +0,08/menit). Berlaku **1 hari buka berikutnya**; kalau besoknya Jumat/libur, geser ke hari buka setelahnya.
+Efeknya **+25% relatif**, bukan +25 pembeli. Makin ramai jamnya, makin besar tambahan mutlaknya. Berlaku **1 hari buka berikutnya**; kalau besoknya Jumat/libur, geser ke hari buka setelahnya.
 
-**Doa musibah (Nasib/Negeri) - detail.** Pengali sial 0,5 dikalikan ke peluang kejadian buruk:
+**Doa musibah (Nasib) - detail.** Pengali sial 0,2 dikalikan ke peluang kejadian buruk:
 
 | Kejadian | Normal | Dengan doa | + sholat 5 waktu (×0,9) |
 |---|---|---|---|
-| Pencurian | 8% | **4%** | 3,6% |
-| Uang palsu | 5% | **2,5%** | 2,25% |
-| Tikus | 7% | **3,5%** | 3,15% |
-| Warga tak bayar hutang | 10% | **5%** | 4,5% |
-| Palak (bobot) | ×1 | **×0,5** | ×0,45 |
+| Pencurian | 8% | **1,6%** | 1,44% |
+| Uang palsu | 5% | **1%** | 0,9% |
+| Tikus | 7% | **1,4%** | 1,26% |
+| Warga tak bayar hutang | 10% | **2%** | 1,8% |
+| Palak (bobot) | ×1 | **×0,2** | ×0,18 |
 
-Bertumpuk dengan infak: Rp20rb/50rb/100rb → ×0,95/0,90/0,85. Contoh doa + infak 100rb: pencurian 8% × 0,5 × 0,85 = **3,4%**.
+Bertumpuk dengan infak: Rp20rb/50rb/100rb → ×0,95/0,90/0,85. Contoh doa + infak 100rb: pencurian 8% × 0,2 × 0,85 = **1,36%**.
+
+**Doa negeri - detail.** Sejak v2.0, doa "Semoga negeri ini baik-baik saja" tidak lagi memakai pengali musibah. Efeknya semua warga (kecuali Neo) mendapat **+25 keakraban** selama 3 hari, dibatasi maksimal 100.
 
 **Doa sewa - detail.** Setengah harga, dibulatkan ke Rp1.000 atas: Rp500.000→**Rp250.000** (Level 9-10), Rp400.000→Rp200.000, Rp300.000→Rp150.000, Rp200.000→Rp100.000, Rp100.000→Rp50.000. Tidak muncul kalau kios sudah milik sendiri.
 
 **Doa akrab - detail.** `akrab()=100` → tingkat "Sudah seperti keluarga" → `×1,6`. Bonus peran ikut: kurir & Haji Doni `0,05 × (tingkat-1) = 0,15` → kurir **15% lebih cepat**, Haji Doni **+15%**.
 
-**Doa sehat - detail.** 09.00-21.00 = 720 menit × 0,039 = 28,08 poin → dengan doa **21,06 poin** (hemat 7,02). Kalau rumah renovasi: 0,85 × 0,75 = **0,6375** (hemat 36,25%).
+**Doa sehat - detail.** 09.00-21.00 = 720 menit × 0,039 = 28,08 poin → dengan doa **16,85 poin** (hemat 11,23). Kalau rumah renovasi: 0,85 × 0,6 = **0,51** (hemat 49%).
+
+**Tampilan v2.0:** judul "Doa malam ini", kartu lebih ringkas, label "Sekali pakai", tiap doa punya nama pendek, dan tulisan "Aamiin, ya rabbal alamin." Saat tahajud ada cahaya bulan di jendela kamar plus partikel debu lembut.
 
 Teks di game tidak menampilkan angka-angka ini - semuanya dari dekompilasi.
 
@@ -5306,7 +5311,7 @@ Sebagian balasan punya efek langsung ke warung hari itu (sisanya hanya menambah 
 - Saat palak, preman bisa dilawan lewat **duel 3 ronde** (mini-game ketuk). Menang = tidak setor; kalah = tetap bayar.
 - **Cara duel:** preman memunculkan titik pukulan (badan, dua tangan, dua kaki). Ketuk titik itu sebelum lingkarannya habis. Ronde 1/2/3 minta **10/11/12 pukulan**, minimal **8/9/10** harus kena, jeda makin rapat (**0,85 / 0,7 / 0,58 detik**), jendela ketuk makin sempit (**0,13 / 0,12 / 0,105 detik**). Ketukan paling pas (selisih di bawah **0,05 detik**) dapat tanda **PAS**.
 - Kamu punya **3 nyawa**. Tiga kali meleset = kalah duel. Menang duel cukup **2 ronde** dari 3.
-- **Catatan beta v2.0:** mini-game duel ketuk di atas diganti **duel tinju** (lihat [17.6](#176-tinju-menggantikan-duel-preman)). Angka-angka duel ketuk di bagian ini adalah versi 1.4.2.
+- **Catatan v2.0:** mini-game duel ketuk di atas diganti **duel tinju** (lihat [17.6](#176-tinju-menggantikan-duel-preman)). Angka-angka duel ketuk di bagian ini adalah versi 1.4.2.
 - **Butuh energi minimal 40** untuk melawan. Menang: energi terkuras **separuh**, preman **kapok 14 hari** (`PREMAN_KAPOK_HARI`). Kalah: setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit** (`PREMAN_DENDA_KALAH`, `PREMAN_NONGKRONG_KALAH`).
 <div class="galeri">
 <figure><img src="assets/img/game/preman-duel/preman-diam.webp" alt="Preman diam" loading="lazy"><figcaption>Preman diam</figcaption></figure>
@@ -5496,7 +5501,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 <figure><img src="assets/img/game/kostum/baju-batik.webp" alt="Kemeja batik Mega Mendung" loading="lazy"><figcaption>Batik Mega Mendung</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-discord.webp" alt="Kemeja Discord" loading="lazy"><figcaption>Kemeja Discord</figcaption></figure>
 <figure><img src="assets/img/game/kostum/baju-juragan.webp" alt="Baju Juragan Emas" loading="lazy"><figcaption>Juragan Emas</figcaption></figure>
-<figure><img src="assets/img/game/kostum/baju-pantai.webp" alt="Kemeja pantai Pak Misran" width="420" height="720" loading="lazy"><figcaption>Kemeja pantai (v2.0 beta)</figcaption></figure>
+<figure><img src="assets/img/game/kostum/baju-pantai.webp" alt="Kemeja pantai Pak Misran" width="420" height="720" loading="lazy"><figcaption>Kemeja pantai (v2.0)</figcaption></figure>
 </div>
 
 | Kostum | Cara membuka |
@@ -5506,7 +5511,7 @@ Dekati lemari di kamar, lalu ketuk **Lemari baju**. Di lemari yang sama ada tomb
 | Kemeja batik Mega Mendung | **Layani sejumlah pembeli** (dihitung server mulai update 1.4, bukan dari awal main; perlu internet supaya bertambah). Target bawaan di kode **50.000 pembeli**, tapi angka finalnya dikirim server dan bisa berbeda |
 | Kemeja Discord | **Kode promo** dari server Discord NeoPaw Studio → Pengaturan > Kode promo |
 | Baju Juragan Emas | **Baju event mingguan**: masuk **Top 10.000** papan mingguan (dari 7 Des 2026; dicek server) |
-| Kemeja pantai | **Segera hadir** — di build beta 2.0 kemeja ini sudah ada di lemari tetapi masih terkunci dengan keterangan "Segera hadir" |
+| Kemeja pantai | **Segera hadir** — di v2.0 kemeja ini sudah ada di lemari tetapi masih terkunci dengan keterangan "Segera hadir" |
 | Baju koko putih | **Sesudah naik haji** |
 
 Catatan:
@@ -5516,6 +5521,76 @@ Catatan:
 - **Piala mingguan**: top 100 = emas, top 10.000 = perak, top 100.000 = perunggu, dihitung **Senin-Minggu**. Piala tampil di lemari piala dan di papan peringkat.
 
 ## 16. Change Log
+
+### v2.0 (build 67, 24 Desember 2026)
+
+Diverifikasi dari APK resmi `com.neopawstudio.warunglife` versionName **2.0**, versionCode **67** (iOS 65), terpasang 24 Desember 2026 19.37 WIB. Rilis susulan di hari yang sama. Base APK identik dengan build 65 kecuali nomor build (versionCode 65 menjadi 67); semua perubahan ada di assetpack (naik sekitar 2,6 MB). Versi di dalam game tetap tertulis "2.0".
+
+**Fitur baru**
+- **Rekap 2026**: tombol di menu utama (sebelah Yang Baru) dan di layar Peringkat Warung (kanan atas, kecuali saat duel/latihan). Isinya nama warung, umur warung, omzet total, jumlah hutang lunas, jumlah pembeli, dan ajakan "Kalau warungmu, sudah sejauh mana?". Gambar 1080x1350 disimpan sebagai `rekap_warung_2026.png` lalu dibagikan; popup dalam game 690x650 dengan tombol "Bagikan rekapku".
+  - Syarat muncul: sudah melayani minimal 1 pembeli dan tanggal masih sebelum 16 Januari 2027.
+  - Kalau warung dibuat 8 Desember 2026 sampai sebelum 1 Januari 2027, umur ditulis "N Desember / warung pertama kali buka"; di luar itu "Hari ke-N / umur warung".
+- **8 gaya rak** lewat Atur Rak, tab "Gaya rak": Kaca Bening (bawaan), Solid, Tanpa Rak, Kotak Kecil, Papan Kayu, Rak Kayu, Anyaman Bambu, Etalase Kaca. Kartu pilihan 4 kolom. Gaya hanya mengubah tampilan saat berjualan, panel saat jalan-jalan tetap sama. Kaca Bening otomatis buram kalau RAM HP di bawah 7 GB.
+- **Baju koko putih untuk bapak**: model 3D baru (pakai sandal dan tanpa sandal), dipakai bapak saat wisuda Fadil dan sesudah naik haji; potret cerita ikut.
+- **Layar Yang Baru 2.0** dirombak jadi 7 kotak gambar (Tampilan Baru, Map Baru, NPC Baru, Story Baru, Fitur Baru, Rekap 2026, Gaya Rak) dengan tombol "Oke, ayo jualan!". Kotak Rekap 2026 disembunyikan setelah 16 Januari 2027.
+- **Hadiah foto profil**: panel "BONUS GRATIS!" Rp100.000 dan tombol "Pakai & ambil bonus" untuk pemain yang belum pernah memilih foto.
+- **Konfirmasi baru**: "Keluar warung untuk narik ojek?" di aplikasi ojol dan konfirmasi "Isi bensin motor".
+- **Lampu bulan saat sholat tahajud**: gambar bulan di jendela kamar (lama dan baru) plus partikel debu lembut.
+
+**Perubahan**
+- **Doa Malam Ini dirombak**: tampilan baru (kolom kanan 540 px, judul "Doa malam ini", kartu 64 px, label "Sekali pakai", tulisan "Aamiin, ya rabbal alamin."), tiap doa punya nama pendek. Angka berubah: peluang "nasib" 0,5 menjadi 0,2; efek "ramai" 1,05 menjadi 1,25; pengali "sehat" 0,75 menjadi 0,6. Doa "Negeri baik-baik saja" sekarang membuat semua warga lebih ramah (+25 keakraban) selama 3 hari. Doa "Utang dibayar" memberi tip acak Rp1.000/Rp2.000/Rp3.000 kalau utang dilunasi di hari yang sama.
+- **Ngojol dan parkir motor**: motor diparkir di depan rumah Pak Misran. Narik ojek bisa dari mana saja asal motor ada di tempat yang sama; kalau beda tempat muncul alasan "Datangi dulu motornya". Ruang dalam (kamar, puskesmas dalam, toserba dalam) dihitung mengikuti tempat luarnya.
+- **Bab 9 (Cek Kesehatan Bapak) kembali ke Klinik Sehat Kampung**: nama penerima, balasan pelunasan, kontak "klinik" (ikon "K"), dan foto cerita tidak lagi memakai Puskesmas Sukamaju/dr. Ferry.
+- **Jadwal warga**: dokter beli di toserba Minggu sepanjang hari plus Senin/Rabu/Kamis 12.00-14.00; kasir toserba dan tukang parkir libur saat toserba libur; Pak Galeh Minggu 14.00-24.00; Suster Wati libur Sabtu. Dokter punya jeda 1 hari antar-kunjungan.
+- **Peta**: papan nama warung diperbesar, zebra cross dipindah, parkiran motor pindah ke depan rumah Pak Misran, pedagang pasar dipisah, alun-alun lebih lebar pandangannya (800 menjadi 900) dan kamera diangkat, titik muncul baru untuk puskesmas/toserba, layar TV kamar disesuaikan.
+- **Minigame**: Bersih-bersih dapat gelembung, tanda centang dan kilau, hitungan "Sisa noda: N", noda lebih pekat; sajadah diganti versi baru. Molto memakai gambar bunga. Ikan legendaris yang tidak memenuhi syarat langsung kabur saat kail dilempar. Sunlight overlay lebih tebal (0,45 menjadi 0,72). Panah akrab jadi lencana "Makin akrab!" plus peringkat.
+- **Toserba**: total belanja dihitung dari jumlah pembelian, bukan selisih uang awal.
+- **Jual pasar**: teks pasar tutup berubah dari jam 7 malam menjadi jam 9 malam.
+- **Tampilan**: kotak pesan warung pindah ke area kiri dock, tombol Atur Rak masuk dock, huruf papan nama warung lebih besar, TV cuaca lebih jelas, papan peringkat dan papan online dirapikan, lengan Salim dan pose pukul Iseng Kampung diperbaiki.
+- **TV kamar**: bingkai dan ketajaman layar TV dirapikan.
+
+**Perbaikan**
+- Matel hanya menandai hari penagihan setelah Pak Misran memilih bayar atau motor disita, jadi matel tidak hilang kalau dialog ditutup.
+- Iklan klakson kendaraan tetap berbunyi saat mau menyeberang walau belum pernah tertabrak; peringatan AWAS tetap muncul setelah pernah tertabrak.
+- Kewajiban ronda dicek setelah jam kumpul ronda; tidur tidak dobel saat sedang istirahat.
+- Cerita warga: biaya pilihan baru dipotong setelah dialog selesai; warga yang sedang membawa barang melepas barangnya setelah misi selesai; NPC tidak muncul di jam malam untuk event.
+- Motor: naik motor tidak bisa dobel; bayangan motor muncul di peta; label jadwal Minggu menulis "Hari Minggu depan" kalau hari ini Minggu.
+- Foto profil, login harian, papan nama, dan beberapa teks kecil dirapikan.
+
+### v2.0 (build 65, 24 Desember 2026)
+
+Diverifikasi dari APK resmi `com.neopawstudio.warunglife` versionName **2.0**, versionCode **65** (iOS 63), terpasang 24 Desember 2026 10.50 WIB. Ini rilis resmi pertama 2.0. Ukuran assetpack naik dari sekitar 172 MB (1.4.2) ke sekitar 230 MB (+57,8 MB). Base APK 14,18 MB.
+
+**Fitur baru**
+- **Tempat baru**: Puskesmas (bisa masuk), Toserba Cianjur (buka 07.00-22.00, libur Senin & Rabu), Angkringan Pecel Ayam (buka 16.00-24.00, libur Jumat), dan alun-alun.
+- **Warga baru**: dr. Ferry, Suster Wati, Teh Aat (kasir toserba), penjaga angkringan, Mang Jaja (tukang parkir), Pak Galeh (guru SD), Bravy, Fariz, dan matel leasing.
+- **Cerita warga sampai Level 10**: 9 event baru, termasuk Bravy Minta Maaf, Dokter Push Rank, Matahari dan Bulan, Parkir Gratis, puisi Pak Galeh, Surat untuk Bumi, Sambal Ibu, dan Selisih Lima Puluh Ribu.
+- **Toserba**: belanja kardusan (diskon 3-10% sesuai jumlah, dus Rinso promo 30%), alat pancing (Joran Fiber/Karbon/Juragan), umpan (cacing, pelet, udang emas), dan akuarium Rp200.000 untuk 10 ikan di kamar.
+- **Sawah sendiri** di Wishlist: Rp150.000.000, panen tiap 7 hari Rp1.800.000-2.200.000.
+- **Vitamin dr. Ferry**: Rp35.000, energi turun 15% lebih lambat selama 7 hari (terbuka setelah event Dokter Push Rank).
+- **Duel tinju** menggantikan duel preman lama: tangkis lalu balas, menang 2 dari 3 ronde.
+- **Atur Rak**: tukar posisi barang di rak yang sama; **3 gaya warna rak** (biru, hitam, coklat) dan HUD bergaya kaca.
+- **Bangku panjang**: pelanggan dan Pak Misran bisa duduk.
+- **Hadiah Harian kalender kedua** (30 hari): hadiah uang, umpan, barang, vitamin, bebas iklan, dan bingkai Warung Rajin di hari ke-30.
+- **Malam tahun baru di alun-alun**: kumpul 21.00, hitung mundur, kembang api.
+- **Iseng kampung**: bedug, kentongan, petik mangga, saung, dan NPC belanja ke Toserba.
+- **Pengingat HP**: notifikasi saat warung lama tidak dibuka (hari ke-7, 14, 21, 30, 45 jam 19.30); bisa dimatikan di Pengaturan.
+- **Jajan angkringan**: es teh Rp5.000, es jeruk Rp7.000, pecel lele Rp18.000, pecel ayam Rp22.000.
+- **Foto profil**: 9 tokoh baru, termasuk dr. Ferry, Bravy, Suster Wati, Pak Galeh, Mang Jaja, dan Neo si kucing.
+
+**Perubahan**
+- **Cerita tamat ditulis ulang**: Agus pulang sendiri naik mobil, tidak lagi ikut ibu membawa rantang; "Gaji Pertama Agus" menjadi "Hasil Kerja Agus".
+- **Modal awal**: etalase kaca menjadi **etalase kayu Rp500.000**.
+- **Upgrade berganti nama/model**: Etalase kayu (model 3D dihilangkan), QRIS Soundbox DANA, bangku panjang, TV meja.
+- **Simpanan lama yang tertimpa** bisa dibuka lagi dari Load Save.
+- **DANA+** dipakai otomatis kalau saldo lain kurang.
+- **Peta dan latar digambar ulang**: semua area punya 4 suasana (siang, malam, basah, malam basah); warung bisa ditutup dari menu dan Pak Misran keluar lewat pintu.
+- **Musik dan suara baru**: 6 lagu latar siang, musik malam, ambience baru, dan suara baru di seluruh game; logo baru.
+- **Kotak pesan HP** dan pengelompokan chat Wasap (penting/Agus dulu); aplikasi DANA bisa ketik nominal bebas.
+- **Hujan**: suara hujan ikut ambience; Wipol laku saat habis hujan.
+
+**Perbaikan**
+- Berbagai perbaikan kecil pada tampilan, peta, dan alur cerita; ukuran game diklaim lebih kecil (assetpack justru naik karena 101 latar 3D baru).
 
 ### Ringkasan Fitur & Perubahan v1.4.2
 
@@ -5809,9 +5884,9 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 ### v0.38 (versi dasar wiki ini)
 
 Wiki ini pertama kali ditulis untuk versi 0.38, jadi sebagian besar bagian di atas menggambarkan kondisi game saat v0.38, lengkap dengan pembaruan v0.39, v0.40, dan v1.0 yang disebut di halaman ini. Riwayat perubahan lengkap v0.38 terhadap versi sebelumnya tidak bisa direkonstruksi dari file yang tersedia, karena build v0.37 tidak tersedia untuk dibandingkan.
-## 17. Fitur Baru v2.0 (beta)
+## 17. Fitur Baru v2.0
 
-Bagian ini ditulis dari APK **v2.0 (versionCode 65)** yang ditarik dari emulator beta-tester tanggal 24 Desember 2026. Versi ini **belum rilis publik**, jadi namanya masih bisa berubah sebelum rilis resmi. Inti jualan, harga barang, misi level, dan angka mini-game lama tidak berubah, yang baru adalah tempat, cerita, belanja di Toserba, dan beberapa perubahan tampilan.
+Bagian ini ditulis dari APK resmi **v2.0 (build 67, versionCode 67, iOS 65)** yang terpasang 24 Desember 2026. Rilis 2.0 sudah resmi; build 65 dan build 67 dirilis di hari yang sama. Inti jualan, harga barang, misi level, dan angka mini-game lama tidak berubah, yang baru adalah tempat, cerita, belanja di Toserba, beberapa perubahan tampilan, dan penyempurnaan di build 67 (lihat 17.14).
 
 ### 17.1 Ringkasan resmi dari game
 
@@ -5883,6 +5958,7 @@ Mini-game duel ketuk melawan preman **diganti duel tinju** (melawan Bravy):
 Lihat arah pukulan lawan, **geser** ke arah itu untuk menangkis, lalu **ketuk** untuk membalas. Menang **2 dari 3 ronde**. Satu duel 30 detik sungguhan berisi 12 pukulan yang makin lama makin cepat. Cara duel lama ada di 14.7.
 
 Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy Minta Maaf** bisa muncul: kalau ditolong, reputasi naik, diberi Rp100.000, dan Bravy berhenti memalak, ia bahkan ikut menjaga warung malam hari. Kalau ditolak, ia datang lagi 14 hari kemudian untuk kesempatan kedua.
+- **CCTV dan preman:** setelah pernah menang duel, selama cerita Bravy Minta Maaf belum muncul, preman yang datang selalu nekat walau warung punya CCTV (CCTV tidak menurunkan peluang dan tetap dimintai uang). Sesudah cerita Bravy dimulai, palak preman berhenti.
 
 ### 17.7 Malam tahun baru dan iseng kampung
 
@@ -5892,14 +5968,14 @@ Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy M
 ### 17.8 Jajan di angkringan, atur rak, dan duduk di bangku
 
 - **Jajan di Angkringan Pecel Ayam** (sekali per jenis per hari): <img class="ikon" src="assets/img/game/barang/jajan-ak-teh.webp" alt=""> es teh manis Rp5.000, <img class="ikon" src="assets/img/game/barang/jajan-ak-jeruk.webp" alt=""> es jeruk Rp7.000, <img class="ikon" src="assets/img/game/barang/jajan-ak-lele.webp" alt=""> pecel lele + nasi Rp18.000, <img class="ikon" src="assets/img/game/barang/jajan-ak-ayam.webp" alt=""> pecel ayam + nasi Rp22.000. Menu jajan lama di warung tidak berubah: <img class="ikon" src="assets/img/game/barang/jajan-gorengan.webp" alt=""> gorengan, <img class="ikon" src="assets/img/game/barang/jajan-teh-manis.webp" alt=""> teh manis, <img class="ikon" src="assets/img/game/barang/jajan-kue.webp" alt=""> kue, <img class="ikon" src="assets/img/game/barang/jajan-lontong.webp" alt=""> lontong sayur, <img class="ikon" src="assets/img/game/barang/jajan-pecel.webp" alt=""> nasi pecel.
-- **Atur rak** (tombol baru di dock warung): klik satu barang lalu klik barang lain untuk bertukar tempat, hanya bisa **di rak yang sama**, barang yang masih terkunci belum bisa dipindah. Di panel yang sama bisa memilih **gaya warna rak** yang langsung dipakai di warung.
+- **Atur rak** (tombol baru di dock warung): klik satu barang lalu klik barang lain untuk bertukar tempat, hanya bisa **di rak yang sama**, barang yang masih terkunci belum bisa dipindah. Tab **Gaya rak** berisi 8 pilihan: Kaca Bening (bawaan), Solid, Tanpa Rak, Kotak Kecil, Papan Kayu, Rak Kayu, Anyaman Bambu, dan Etalase Kaca. Gaya hanya mengubah tampilan saat berjualan; panel saat jalan-jalan tetap sama. Kaca Bening otomatis buram kalau RAM HP di bawah 7 GB.
 - **Bangku panjang**: pelanggan yang mengantre kini bisa duduk di bangku (model bangku diperbarui), dan Pak Misran juga bisa duduk di bangku.
 
 ### 17.9 Hadiah Harian kalender kedua, foto profil, dan bingkai
 
 Hadiah Harian kini punya **kalender kedua 30 hari** di samping kalender pertama. Isinya bergantian: uang Rp25.000-Rp50.000, umpan (cacing/pelet/udang ×5), barang (sachet/mi rebus/teh botol/mi_goreng ×10), vitamin di hari ke-6/13/20/27, bebas iklan di hari ke-14/28, hadiah besar di hari ke-7 (Rp150.000), 21 (Rp300.000), dan 28. Hari ke-30: **bingkai Warung Rajin** untuk foto profil.
 
-Kostum baru **Kemeja pantai** juga sudah ada gambarnya di lemari (lihat Bab 15), tetapi di build beta masih terkunci "Segera hadir". Foto profil juga bertambah 9 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin.
+Kostum baru **Kemeja pantai** juga sudah ada gambarnya di lemari (lihat Bab 15), tetapi di v2.0 masih terkunci "Segera hadir". Foto profil juga bertambah 9 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin. Pemain yang belum pernah memilih foto mendapat bonus **Rp100.000** lewat panel "BONUS GRATIS!" dan tombol "Pakai & ambil bonus".
 
 ### 17.10 Kejadian dan permintaan baru
 
@@ -5928,6 +6004,20 @@ Angka energi dan waktu mini-game **tidak berubah** dari v1.4.2; rinciannya di 10
 
 - Bab 8 berganti nama dan isi: bukan lagi gaji pertama dari kafe, melainkan **hasil kerja freelance Agus** (lihat Bab 3).
 - Adegan tamat berubah: yang turun dari bus hanya Agus (membawa tas ransel dan sekotak oleh-oleh); ibu Agus tidak ikut turun lagi.
-- Bab 9 (cek kesehatan Rp1.500.000, Level 9) sama, hanya tujuannya kini **Puskesmas Sukamaju** dengan dr. Ferry.
+- Bab 9 (cek kesehatan Rp1.500.000, Level 9) kembali memakai **Klinik Sehat Kampung** seperti v1.4.2. Di build 65 sempat diganti ke Puskesmas Sukamaju/dr. Ferry, lalu dikembalikan di build 67 (termasuk balasan pelunasan, kontak "klinik" dengan ikon "K", dan foto cerita).
 - Musik dan suara baru di seluruh game (termasuk 6 lagu latar siang baru, musik malam, bunyi hujan, kembang api, pintu, bedug, kentongan, dan efek tinju), semua latar punya versi malam-basah, dan logo game diperbarui.
+
+### 17.14 Perubahan build 67 (24 Desember 2026)
+
+Rilis susulan di hari yang sama dengan build 65. Nomor build naik dari 65 ke 67; semua perubahan ada di assetpack.
+
+- **Rekap 2026**: tombol di menu utama (sebelah Yang Baru) dan di kanan atas layar Peringkat Warung (kecuali saat duel/latihan). Isinya nama warung, umur warung, omzet total, jumlah hutang lunas, jumlah pembeli, dan ajakan "Kalau warungmu, sudah sejauh mana?". Tampil kalau sudah melayani minimal 1 pembeli dan tanggal masih sebelum **16 Januari 2027**. Warung yang dibuat 8 Desember 2026 sampai sebelum 1 Januari 2027 ditulis "N Desember / warung pertama kali buka"; di luar itu "Hari ke-N / umur warung". Gambar 1080x1350 disimpan sebagai `rekap_warung_2026.png`, tombol "Bagikan rekapku".
+- **Layar Yang Baru 2.0** jadi 7 kotak gambar (Tampilan Baru, Map Baru, NPC Baru, Story Baru, Fitur Baru, Rekap 2026, Gaya Rak) dengan tombol "Oke, ayo jualan!". Kotak Rekap 2026 hilang setelah 16 Januari 2027.
+- **Doa Malam Ini dirombak**: judul "Doa malam ini", kartu lebih ringkas, label "Sekali pakai", tulisan "Aamiin, ya rabbal alamin.", tiap doa punya nama pendek. Angka berubah: peluang "nasib" 0,5 menjadi 0,2; efek "ramai" 1,05 menjadi 1,25; pengali "sehat" 0,75 menjadi 0,6. Doa "Negeri baik-baik saja" membuat semua warga lebih ramah (+25 keakraban) selama 3 hari. Doa "Utang dibayar" memberi tip acak Rp1.000/Rp2.000/Rp3.000 kalau utang dilunasi di hari yang sama. Saat sholat tahajud ada cahaya bulan di jendela kamar (lama dan baru) plus partikel debu lembut.
+- **Ngojol dan parkir motor**: motor diparkir di depan rumah Pak Misran. Narik ojek bisa dari mana saja asal motor ada di tempat yang sama; kalau beda tempat muncul alasan "Datangi dulu motornya". Ruang dalam (kamar, puskesmas dalam, toserba dalam) dihitung mengikuti tempat luarnya. Aplikasi ojol menanyakan "Keluar warung untuk narik ojek?", dan isi bensin pakai konfirmasi "Isi bensin motor".
+- **Baju koko putih untuk bapak**: model 3D baru (pakai sandal dan tanpa sandal), dipakai bapak saat wisuda Fadil dan sesudah naik haji; potret cerita ikut.
+- **Jadwal warga**: dr. Ferry beli di Toserba Minggu sepanjang hari plus Senin/Rabu/Kamis 12.00-14.00 (jeda 1 hari antar-kunjungan); Teh Aat dan Mang Jaja libur saat Toserba libur; Pak Galeh Minggu 14.00-24.00; Suster Wati libur Sabtu.
+- **Peta dan tampilan**: papan nama warung diperbesar, zebra cross dipindah, parkiran motor pindah ke depan rumah Pak Misran, pedagang pasar dipisah, alun-alun lebih lebar pandangannya (800 menjadi 900) dan kamera diangkat, titik muncul baru untuk puskesmas/toserba, TV kamar lebih tajam, TV cuaca lebih jelas, kotak pesan warung pindah ke kiri dock, tombol Atur Rak masuk dock, papan peringkat dan papan online dirapikan, lengan Salim dan pose pukul Iseng Kampung diperbaiki.
+- **Minigame**: Bersih-bersih dapat gelembung, tanda centang dan kilau, hitungan "Sisa noda: N", noda lebih pekat, sajadah versi baru. Molto memakai gambar bunga. Ikan legendaris yang tidak memenuhi syarat langsung kabur saat kail dilempar. Overlay Sunlight lebih tebal (0,45 menjadi 0,72). Panah akrab jadi lencana "Makin akrab!" plus peringkat.
+- **Lain-lain**: total belanja Toserba dihitung dari jumlah pembelian; teks pasar tutup berubah dari jam 7 malam menjadi jam 9 malam; iklan klakson kendaraan tetap berbunyi walau belum pernah tertabrak (peringatan AWAS tetap setelah pernah tertabrak); matel baru menandai hari penagihan setelah pilih bayar/sita; biaya pilihan cerita dipotong setelah dialog selesai; kewajiban ronda dicek setelah jam kumpul ronda; lagu latar siang mengecil dari 1,49 MB ke 0,86 MB.
 
