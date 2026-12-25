@@ -4409,6 +4409,46 @@ Saldo bisa ditarik ke laci **sebagian**, tidak harus semuanya:
 - Tombol tarik ada di aplikasi **DANA** (v1.4: tarik ke neobank), atau **Warga Bank** untuk versi lama.
 - Penarikan semua memakai konfirmasi singkat supaya tidak terpencet tanpa sengaja.
 
+### 8.11 Harga Dus Toserba
+
+Harga per dus di Toserba **berubah tiap hari** karena potongannya ikut harga grosir Haji Maman hari itu. Potongan 3%-10% dari modal online, kecuali **Rinso yang selalu promo 30%**. Angka di bawah memakai modal dasar 8.1 tanpa promo harian/agen; harga dus di layar bisa beda tipis kalau barang sedang promo atau kena harga agen. Satu dus masuk Tas Dagangan (kapasitas 16 kotak), stoknya baru masuk warung setelah Pak Misran masuk. Detail belanja dus ada di [17.3 Belanja di Toserba](#173-belanja-di-toserba-dus-tas-joran-umpan-akuarium).
+
+| Barang | Isi per dus | Modal satuan | Harga dus (kisaran) | Potongan |
+|---|---:|---:|---:|---:|
+| Rinso | 36 | Rp800 | Rp20.160 | 30% |
+| Permen | 50 | Rp100 | Rp4.500 | 3,0%-10,0% |
+| Molto | 36 | Rp350 | Rp11.160-Rp11.880 | 3,0%-10,0% |
+| Kopi sachet | 40 | Rp900 | Rp32.400-Rp34.800 | 3,0%-10,0% |
+| Ciki | 40 | Rp1.250 | Rp44.000-Rp48.000 | 3,0%-10,0% |
+| Granita Teh Tarik | 24 | Rp1.500 | Rp32.400-Rp34.800 | 3,0%-10,0% |
+| Granita Cappucino | 24 | Rp1.500 | Rp32.400-Rp34.800 | 3,0%-10,0% |
+| Sunlight | 24 | Rp1.500 | Rp32.400-Rp34.800 | 3,0%-10,0% |
+| Biskuit | 24 | Rp1.750 | Rp37.200-Rp39.600 | 3,0%-10,0% |
+| Telur | 30 | Rp1.900 | Rp51.000-Rp54.000 | 3,0%-10,0% |
+| Air mineral 600 ml | 24 | Rp2.100 | Rp44.400-Rp48.000 | 3,0%-10,0% |
+| Garam Segitiga Emas | 24 | Rp2.100 | Rp45.600-Rp48.000 | 3,0%-9,5% |
+| Mie goreng | 40 | Rp2.250 | Rp80.000-Rp86.000 | 3,0%-10,0% |
+| Mie rebus | 40 | Rp2.250 | Rp80.000-Rp86.000 | 3,0%-10,0% |
+| Obat warung | 24 | Rp2.250 | Rp48.000-Rp51.600 | 3,0%-10,0% |
+| Rengginang Nenek Sumi | 20 | Rp2.500 | Rp45.000-Rp48.000 | 3,0%-10,0% |
+| Es krim | 24 | Rp2.500 | Rp54.000-Rp57.600 | 3,0%-10,0% |
+| Roti | 20 | Rp2.750 | Rp49.000-Rp53.000 | 3,0%-10,0% |
+| Susu kotak | 24 | Rp3.100 | Rp66.000-Rp72.000 | 3,0%-10,0% |
+| Jamu kunyit asam | 24 | Rp3.100 | Rp66.000-Rp72.000 | 3,0%-10,0% |
+| Sayuran (cabai, bawang, tomat) | 20 | Rp3.750 | Rp67.000-Rp72.000 | 3,0%-10,0% |
+| Wipol | 12 | Rp4.000 | Rp43.200-Rp46.200 | 3,0%-10,0% |
+| Minuman soda kaleng | 24 | Rp4.500 | Rp97.200-Rp104.400 | 3,0%-10,0% |
+| Minuman energi | 24 | Rp4.500 | Rp97.200-Rp104.400 | 3,0%-10,0% |
+| Makanan kucing | 12 | Rp5.500 | Rp59.400-Rp63.600 | 3,0%-10,0% |
+| Gula pasir 1/2 kg | 20 | Rp8.100 | Rp145.000-Rp157.000 | 3,0%-10,0% |
+| Kurma 250 g | 12 | Rp11.250 | Rp121.200-Rp130.800 | 3,0%-10,0% |
+| Sirup botol | 12 | Rp12.250 | Rp132.000-Rp142.200 | 3,0%-10,0% |
+| Beras 1 kg | 10 | Rp12.500 | Rp112.500-Rp121.000 | 3,0%-10,0% |
+| Minyak Segitiga Emas 1L | 12 | Rp18.750 | Rp217.200-Rp217.800 | 3,0%-3,3% |
+
+Harga satuan per biji di dalam dus = harga dus dibagi isi, dibulatkan ke Rp10 (modal di bawah Rp1.000) atau Rp50 (modal Rp1.000 ke atas). Contoh: Kerupuk/Molto isi 36, harga dus Rp11.160-Rp11.880 (Rp310-Rp330 per sachet, online Rp350).
+
+
 ## 9. Daftar Upgrade
 
 
