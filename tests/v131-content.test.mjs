@@ -111,6 +111,25 @@ test("app.js memetakan judul soft navigation ke v2.0", () => {
 });
 
 test("cache PWA dan README memakai versi v2.0", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261225f"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v2.0-20261225f"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261225g"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v2.0-20261225g"], "README.md");
+});
+
+test("tabel perbandingan harga Online, Pasar, dan Toserba konsisten dengan 8.11", () => {
+  const guide = read("data/guide.md");
+  const start = guide.indexOf("### 8.12 Perbandingan Harga Online, Pasar, dan Toserba");
+  assert.ok(start > -1, "bagian 8.12 hilang");
+  const block = guide.slice(start, guide.indexOf("## 9. Daftar Upgrade", start));
+  const rows = block.split(/\r?\n/).filter((line) => /^\| .+ \|$/.test(line) && !line.startsWith("| Barang ") && !line.startsWith("|---"));
+  assert.equal(rows.length, 28);
+  for (const row of [
+    "| Permen | Rp100 | Rp50-Rp150 | Rp90 | Rp4.500 (isi 50) |",
+    "| Molto | Rp350 | Rp300-Rp400 | Rp320-Rp330 | Rp11.520-Rp11.880 (isi 36) |",
+    "| Rinso | Rp800 | Rp700-Rp950 | Rp560 | Rp20.160 (isi 36) |",
+    "| Minyak Segitiga Emas 1L | Rp18.750 | Rp15.900-Rp22.500 | Rp18.100-Rp18.150 | Rp217.200-Rp217.800 (isi 12) |"
+  ]) assert.ok(block.includes(row), `baris tabel salah: ${row}`);
+  const toserba = guide.slice(guide.indexOf("### 8.11 Harga Dus Toserba"), start);
+  assert.ok(toserba.includes("| Molto | 36 | Rp350 | Rp11.520-Rp11.880 | 3%-8% |"));
+  assert.ok(!toserba.includes("| Roti |"), "Roti tidak dijual di Toserba");
+  assert.ok(!toserba.includes("| Jamu kunyit asam |"), "Jamu tidak dijual di Toserba");
 });
