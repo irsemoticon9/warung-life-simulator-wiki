@@ -4109,9 +4109,9 @@ Lanjut ke tahap 3 dengan cabang karet.
 
   **Pop-up "Penjaga Malam"**
 
-**HASIL - Belum bisa memaafkan:**
+**HASIL - TOLAK:**
 
-- Bravy berhenti memalak dan tidak mengganggu warung lagi. Kesempatan kedua muncul 14 hari kemudian sebagai Bravy Datang Lagi
+- "Belum bisa memaafkan": Bravy berhenti memalak dan tidak mengganggu warung lagi. Kesempatan kedua muncul 14 hari kemudian sebagai Bravy Datang Lagi
 
   **Pop-up "Belum Sekarang"**
 
@@ -4124,9 +4124,9 @@ Lanjut ke tahap 3 dengan cabang karet.
 
 - Hasil sama seperti di atas (reputasi +3, Rp100.000, Bravy jaga warung)
 
-**HASIL - Tetap belum bisa:**
+**HASIL - TOLAK:**
 
-- Cerita selesai permanen. Bravy tetap bekerja di pasar; kadang ia lewat di depan warung, mengangguk, lalu jalan terus. Bravy tetap tidak memalak
+- "Tetap belum bisa": cerita selesai permanen. Bravy tetap bekerja di pasar; kadang ia lewat di depan warung, mengangguk, lalu jalan terus. Bravy tetap tidak memalak
 
   **Pop-up "Jalan Masing-masing"**
 
@@ -4142,9 +4142,9 @@ Lanjut ke tahap 3 dengan cabang karet.
 
   **Pop-up "Vitamin dari dr. Ferry"**
 
-**HASIL - Diam saja:**
+**HASIL - TOLAK:**
 
-- Tanpa reputasi dan tanpa vitamin gratis; vitamin tetap bisa dibeli Rp35.000 di Puskesmas
+- "Diam saja": tanpa reputasi dan tanpa vitamin gratis; vitamin tetap bisa dibeli Rp35.000 di Puskesmas
 
   **Pop-up "Cerita Selesai"**
 ## 6. Daftar Kejadian Acak

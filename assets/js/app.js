@@ -372,11 +372,13 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
 
       const grid = document.createElement("div");
       grid.className = "outcome-grid" + (groups.length === 1 ? " single" : "");
-      grid.style.setProperty("--oc", String(groups.length === 3 ? 3 : groups.length >= 2 ? 2 : 1));
+      grid.style.setProperty("--oc", String(groups.length >= 2 ? 2 : 1));
       groups.forEach((g, idx) => {
-        const kind = kindOf(g.name);
+        const rawKind = kindOf(g.name);
+        const kind = groups.length > 2 && rawKind !== "reject" ? "alt" : rawKind;
         const card = document.createElement("div");
         card.className = "outcome-card " + kind;
+        if (groups.length > 2 && kind === "reject") card.style.gridColumn = "1 / -1";
         const label = document.createElement("p");
         label.className = "outcome-label";
         const icon = document.createElement("span");
