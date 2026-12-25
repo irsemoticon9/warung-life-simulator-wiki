@@ -12,7 +12,7 @@ const pages = [
   "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
   "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
   "kalender.html", "karakter-kasbon.html", "leaderboard.html",
-  "lemari-baju.html", "lemari-baju.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
+  "lemari-baju.html", "fitur-1-4.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
   "tips-trik.html"
 ];
 
@@ -89,7 +89,7 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
       "Guide v2.0",
       "VERSION 2.0",
       "Update v2.0",
-      "assets/js/app.js?v=88",
+      "assets/js/app.js?v=89",
       "assets/css/style.css?v=65",
       "favicon.png?v=41",
       "warung-life-logo.png?v=41",
@@ -111,6 +111,6 @@ test("app.js memetakan judul soft navigation ke v2.0", () => {
 });
 
 test("cache PWA dan README memakai versi v2.0", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261225e"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v2.0-20261225e"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261225f"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v2.0-20261225f"], "README.md");
 });

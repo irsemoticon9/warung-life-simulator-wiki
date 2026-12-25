@@ -102,9 +102,29 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "panduan-mini-game": "Warung Life Simulator Wiki: Panduan Mini-Game v2.0",
     "kalender": "Warung Life Simulator Wiki: Kalender v2.0",
     "tips-trik": "Warung Life Simulator Wiki: Tips & Trik v2.0",
-    "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat",
+    "papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat v2.0",
+    "fitur-1-4": "Warung Life Simulator Wiki: Fitur Baru v2.0",
     "lemari-baju": "Warung Life Simulator Wiki: Lemari Baju dan Kostum v2.0",
     "change-log": "Warung Life Simulator Wiki: Change Log v2.0"
+  };
+  const PAGE_LABELS = {
+    "beranda": "Beranda",
+    "daftar-npc-pelanggan": "Daftar NPC & Pelanggan",
+    "quest-level": "Quest Level",
+    "cerita-utama": "Cerita Utama",
+    "epilog": "Epilog: Tiga Tahun Kemudian",
+    "quest-warga": "Quest Warga",
+    "daftar-kejadian-acak": "Daftar Kejadian Acak",
+    "karakter-kasbon": "Karakter Kasbon (Hutang)",
+    "daftar-harga": "Daftar Harga",
+    "daftar-upgrade": "Daftar Upgrade",
+    "panduan-mini-game": "Panduan Mini-Game",
+    "kalender": "Kalender",
+    "lemari-baju": "Lemari Baju & Kostum",
+    "tips-trik": "Tips & Trik",
+    "papan-peringkat": "Papan Peringkat",
+    "fitur-1-4": "Fitur Baru v2.0",
+    "change-log": "Change Log"
   };
   const PAGE_MATCH = {
     "beranda": (h) => /^Isi$/i.test(plain(h)),
@@ -881,11 +901,23 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
 
   function showOnlyCurrentSection() {
     const cur = currentPageKey();
+    const isBeranda = cur === "beranda";
     const announce = document.querySelector(".announce");
-    if (announce) announce.style.display = cur === "beranda" ? "" : "none";
-    // Beranda sudah punya h1 hero; judul guide diturunkan agar tidak dobel h1.
+    if (announce) announce.style.display = isBeranda ? "" : "none";
+    // Beranda sudah punya h1 hero; halaman isi memakai nama halamannya sebagai h1.
     const guideH1 = content.querySelector("h1");
-    if (guideH1) guideH1.style.display = cur === "beranda" ? "none" : "";
+    const guideLead = guideH1 && guideH1.nextElementSibling && guideH1.nextElementSibling.tagName === "BLOCKQUOTE" ? guideH1.nextElementSibling : null;
+    if (guideLead) guideLead.style.display = "none";
+    if (guideH1) {
+      guideH1.style.display = isBeranda ? "none" : "";
+      if (!isBeranda) guideH1.textContent = PAGE_LABELS[cur] || guideH1.textContent;
+    }
+    const layout = document.querySelector(".content-layout");
+    if (layout) layout.style.display = isBeranda ? "none" : "";
+    const toolbar = document.querySelector(".content-toolbar");
+    if (toolbar) toolbar.style.display = isBeranda ? "" : "none";
+    const brand = document.querySelector(".brand");
+    if (brand) brand.setAttribute("href", isBeranda ? "#top" : "index.html");
     const headings = [...content.querySelectorAll("h2")];
     const navGroups = document.querySelector(".nav-groups");
     if (cur === "beranda") {
@@ -1241,24 +1273,7 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
   function updateCrumb() {
     if (!crumb) return;
     const cur = currentPageKey();
-    const labels = {
-      "beranda": "Beranda",
-      "daftar-npc-pelanggan": "Daftar NPC & Pelanggan",
-      "quest-level": "Quest Level",
-      "cerita-utama": "Cerita Utama",
-      "quest-warga": "Quest Warga",
-      "daftar-kejadian-acak": "Daftar Kejadian Acak",
-      "daftar-harga": "Daftar Harga",
-      "daftar-upgrade": "Daftar Upgrade",
-      "panduan-mini-game": "Panduan Mini-Game",
-      "kalender": "Kalender",
-      "tips-trik": "Tips & Trik",
-      "papan-peringkat": "Papan Peringkat",
-      "fitur-1-4": "Fitur Baru v2.0",
-      "lemari-baju": "Lemari Baju & Kostum",
-      "change-log": "Change Log"
-    };
-    crumb.textContent = labels[cur] || cur;
+    crumb.textContent = PAGE_LABELS[cur] || cur;
   }
 
   function initInstallUI() {
