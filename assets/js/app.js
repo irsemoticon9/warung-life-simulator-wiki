@@ -301,93 +301,113 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
   }
 
   function formatOutcomeColumns() {
-    // Group HASIL - BANTU and HASIL - TOLAK into outcome-grid
-    const labels = [...content.querySelectorAll("p")];
-    const bantuLabels = labels.filter((el) => {
+    const hasilOf = (el) => {
+      if (!el || el.tagName !== "P") return null;
       const st = el.querySelector("strong");
-      return st && /HASIL\s*-\s*BANTU/i.test(st.textContent || "");
-    });
-    bantuLabels.forEach((bantuLabel) => {
-      if (bantuLabel.closest(".outcome-card")) return;
-      // Find the tolak label
-      let tolakLabel = null;
-      let n = bantuLabel.nextElementSibling;
-      while (n) {
-        if (n.tagName === "P") {
-          const st = n.querySelector("strong");
-          if (st && /HASIL\s*-\s*TOLAK/i.test(st.textContent || "")) {
-            tolakLabel = n;
-            break;
-          }
+      if (!st) return null;
+      const m = (st.textContent || "").trim().match(/^HASIL\s*-\s*(.+?)\s*:?$/i);
+      return m ? m[1].trim() : null;
+    };
+    const sapaanOf = (el) =>
+      !!el && el.tagName === "P" && /Sapaan warga setelah cerita selesai/i.test(el.textContent || "");
+    const isStop = (el) => !el || ["H2", "H3", "H4", "HR"].includes(el.tagName);
+    const POS = ["BANTU", "JUJUR", "MAAFKAN", "KERJA", "SETUJU", "TOLONG"];
+    const NEG = ["TOLAK", "MENOLAK", "BELUM BISA", "TETAP BELUM BISA", "AMBIL UANG", "MINTA IMBALAN", "MARAH", "MENGELAK"];
+    const kindOf = (name) => {
+      const up = name.toUpperCase();
+      if (POS.some((p) => up.startsWith(p))) return "accept";
+      if (NEG.some((p) => up.startsWith(p))) return "reject";
+      return "alt";
+    };
+    const norm = (s) => s.toLowerCase().replace(/[^a-z0-9 ]/g, "").trim();
+    const matchCard = (cabang, groups) => {
+      const key = norm(cabang) === "menolak" ? "tolak" : norm(cabang);
+      if (!key) return -1;
+      return groups.findIndex((g) => {
+        const n = norm(g.name.replace(/\([^)]*\)/g, ""));
+        return n === key || n.startsWith(key) || key.startsWith(n);
+      });
+    };
+
+    let guard = 0;
+    while (guard++ < 200) {
+      const start = [...content.querySelectorAll("p")].find(
+        (el) => hasilOf(el) && !el.closest(".outcome-card")
+      );
+      if (!start) return;
+
+      const groups = [];
+      let cur = null;
+      let n = start;
+      while (n && !isStop(n) && !sapaanOf(n)) {
+        const h = hasilOf(n);
+        if (h) {
+          cur = { label: n, name: h, content: [] };
+          groups.push(cur);
+        } else if (cur) {
+          cur.content.push(n);
         }
-        if (n.tagName === "H2" || n.tagName === "H3") break;
         n = n.nextElementSibling;
       }
-      if (!tolakLabel) return;
-      // Collect bantu content (between bantuLabel and tolakLabel)
-      const bantuContent = [];
-      n = bantuLabel.nextElementSibling;
-      while (n && n !== tolakLabel) {
-        bantuContent.push(n);
+
+      const sapaanByCard = groups.map(() => []);
+      const sapaanLeft = [];
+      let sapaanLabel = null;
+      let afterSapaan = null;
+      if (sapaanOf(n)) {
+        sapaanLabel = n;
         n = n.nextElementSibling;
+        let target = -1;
+        while (n && !isStop(n)) {
+          const em = n.tagName === "P" ? n.querySelector("em") : null;
+          const cm = em && (em.textContent || "").trim().match(/^Cabang\s+(.+?):$/i);
+          if (cm) target = matchCard(cm[1], groups);
+          else if (target >= 0) sapaanByCard[target].push(n);
+          else sapaanLeft.push(n);
+          n = n.nextElementSibling;
+        }
+        afterSapaan = n;
+        if (!sapaanLeft.length) sapaanLabel.remove();
       }
-      // Collect tolak content (after tolakLabel until next h2/h3 or end)
-      const tolakContent = [];
-      n = tolakLabel.nextElementSibling;
-      while (n && n.tagName !== "H2" && n.tagName !== "H3") {
-        tolakContent.push(n);
-        n = n.nextElementSibling;
-      }
-      // Create outcome grid
+
       const grid = document.createElement("div");
-      grid.className = "outcome-grid";
-      // Accept card
-      const acceptCard = document.createElement("div");
-      acceptCard.className = "outcome-card accept";
-      const acceptLabel = document.createElement("p");
-      acceptLabel.className = "outcome-label";
-      const acceptSpan = document.createElement("span");
-      acceptSpan.textContent = "✓";
-      acceptLabel.appendChild(acceptSpan);
-      const acceptStrong = bantuLabel.querySelector("strong");
-      const acceptText = acceptStrong
-        ? acceptStrong.textContent.replace(/HASIL\s*-\s*/i, "").replace(/:$/, "").trim()
-        : "BANTU";
-      const acceptLabelSpan = document.createElement("span");
-      acceptLabelSpan.textContent = acceptText;
-      acceptLabel.appendChild(acceptLabelSpan);
-      acceptCard.appendChild(acceptLabel);
-      bantuContent.forEach((el) => acceptCard.appendChild(el));
-      // Reject card
-      const rejectCard = document.createElement("div");
-      rejectCard.className = "outcome-card reject";
-      const rejectLabel = document.createElement("p");
-      rejectLabel.className = "outcome-label";
-      const rejectSpan = document.createElement("span");
-      rejectSpan.textContent = "✗";
-      rejectLabel.appendChild(rejectSpan);
-      const rejectStrong = tolakLabel.querySelector("strong");
-      const rejectText = rejectStrong
-        ? rejectStrong.textContent.replace(/HASIL\s*-\s*/i, "").replace(/:$/, "").trim()
-        : "TOLAK";
-      const rejectLabelSpan = document.createElement("span");
-      rejectLabelSpan.textContent = rejectText;
-      rejectLabel.appendChild(rejectLabelSpan);
-      rejectCard.appendChild(rejectLabel);
-      tolakContent.forEach((el) => rejectCard.appendChild(el));
-      grid.appendChild(acceptCard);
-      grid.appendChild(rejectCard);
-      // Replace bantuLabel with grid
-      const parent = bantuLabel.parentElement;
+      grid.className = "outcome-grid" + (groups.length === 1 ? " single" : "");
+      grid.style.setProperty("--oc", String(groups.length === 3 ? 3 : groups.length >= 2 ? 2 : 1));
+      groups.forEach((g, idx) => {
+        const kind = kindOf(g.name);
+        const card = document.createElement("div");
+        card.className = "outcome-card " + kind;
+        const label = document.createElement("p");
+        label.className = "outcome-label";
+        const icon = document.createElement("span");
+        icon.setAttribute("aria-hidden", "true");
+        icon.textContent = kind === "accept" ? "✓" : kind === "reject" ? "✗" : "•";
+        const txt = document.createElement("span");
+        txt.textContent = g.name;
+        label.append(icon, txt);
+        card.appendChild(label);
+        g.content.forEach((el) => card.appendChild(el));
+        if (sapaanByCard[idx].length) {
+          const head = document.createElement("p");
+          head.className = "outcome-sapaan-title";
+          head.textContent = "Sapaan setelah cerita selesai";
+          card.appendChild(head);
+          sapaanByCard[idx].forEach((el) => card.appendChild(el));
+        }
+        grid.appendChild(card);
+      });
+
+      const parent = start.parentElement;
       if (!parent) return;
-      parent.insertBefore(grid, bantuLabel);
-      // Remove original elements
-      bantuLabel.remove();
-      tolakLabel.remove();
-      // Remove bantu content (already moved)
-      // Remove tolak content (already moved)
-    });
+      parent.insertBefore(grid, start);
+      groups.forEach((g) => g.label.remove());
+      sapaanLeft.forEach((el) => {
+        if (afterSapaan && afterSapaan.parentElement === parent) parent.insertBefore(el, afterSapaan);
+        else parent.appendChild(el);
+      });
+    }
   }
+
 
   const DIALOGUE_CHARS = new Set(["Abah Karta","Agus","Bu Ida","Dimas","Haji Doni","Kang Asep","Kang Dadan","Kang Fadil","Kang Hasan","Mang Ujang","Mas Fariz","Mba Giska","Nenek Sumi","Neng Shinta","Pak Misran","Pak RT","Pak Rudi","Ucup","Warga","Arab","Bu Guru","Bu Ningsih","Bu RT","Bu Yati","Mas Fajar","Pak Darto","Pak Slamet","Nenek","Shinta"]);
 

@@ -3967,48 +3967,127 @@ Catatan: `laundry_giska` (cerita lama "Laundry Mba Giska") sekarang terbuka **Le
 
 - Tahap 1 di Toserba: "Tanya ke Suster Wati" lanjut, "Tidak ikut campur" tolak, "Nanti saja" tunda.
 - Tahap 2: tanya Suster Wati di Puskesmas dalam pukul 07.00-22.00, lanjut otomatis.
-- Tahap 3 di Toserba pukul 07.00-22.00:
-  - "Tata jalur darurat bersama" (+45 menit): reputasi +3, Mang Jaja makin akrab, +3 ulasan bintang 5. Pop-up "Jalur yang Selalu Kosong".
-  - "Ceritakan ke para pembeli" (+20 menit): reputasi +2, Mang Jaja makin akrab, +2 ulasan bintang 5. Pop-up "Mereka Cuma Belum Tahu".
-- Tolak: Mang Jaja tetap menggeser motor sendirian sampai toserba tutup; tidak ada perubahan.
+- Tahap 3 di Toserba pukul 07.00-22.00.
+
+**HASIL - Tata jalur darurat bersama (+45 menit):**
+
+- Reputasi +3, Mang Jaja makin akrab, +3 ulasan bintang 5
+
+  **Pop-up "Jalur yang Selalu Kosong"**
+
+**HASIL - Ceritakan ke para pembeli (+20 menit):**
+
+- Reputasi +2, Mang Jaja makin akrab, +2 ulasan bintang 5
+
+  **Pop-up "Mereka Cuma Belum Tahu"**
+
+**HASIL - TOLAK:**
+
+- "Tidak ikut campur": Mang Jaja tetap menggeser motor sendirian sampai toserba tutup; tidak ada perubahan
 
 ### 4.42 Matahari dan Bulan
 
 - Tahap 1 di Puskesmas dalam: "Tengok Nenek Sumi" lanjut, "Sarankan Suster istirahat" tolak, "Nanti saja" tunda.
-- Tahap 2 di Rumah Nenek Sumi pukul 07.00-22.00:
-  - "Ajak Ucup menggambar di bungkusnya" (+20 menit): lanjut ke tahap 3 dengan cabang gambar. Hasil: reputasi +3, Nenek Sumi 1,3? dan Ucup/anak 1,2? lebih sering belanja, Suster Wati makin akrab, +3 ulasan bintang 5. Pop-up "Matahari dan Bulan".
-  - "Ikat karet kuning dan karet hitam" (+10 menit): lanjut ke tahap 3 dengan cabang karet. Hasil: reputasi +2, Nenek Sumi 1,3? lebih sering belanja, Suster Wati makin akrab, +2 ulasan bintang 5. Pop-up "Karet Kuning, Karet Hitam".
+- Tahap 2 di Rumah Nenek Sumi pukul 07.00-22.00, dengan dua cara menyelesaikan gambar.
 - Tahap 3: kabari Suster Wati di Puskesmas dalam pukul 07.00-22.00.
-- Tolak ("Sarankan Suster istirahat"): cerita selesai di tahap 1. Suster Wati tetap mampir ke rumah Nenek Sumi tiap malam; kopinya sekarang empat gelas. Tidak ada perubahan.
+
+**HASIL - Ajak Ucup menggambar di bungkusnya (+20 menit):**
+
+Lanjut ke tahap 3 dengan cabang gambar.
+
+- Reputasi +3, Nenek Sumi 1,3x dan Ucup/anak 1,2x lebih sering belanja, Suster Wati makin akrab, +3 ulasan bintang 5
+
+  **Pop-up "Matahari dan Bulan"**
+
+**HASIL - Ikat karet kuning dan karet hitam (+10 menit):**
+
+Lanjut ke tahap 3 dengan cabang karet.
+
+- Reputasi +2, Nenek Sumi 1,3x lebih sering belanja, Suster Wati makin akrab, +2 ulasan bintang 5
+
+  **Pop-up "Karet Kuning, Karet Hitam"**
+
+**HASIL - TOLAK:**
+
+- "Sarankan Suster istirahat": cerita selesai di tahap 1. Suster Wati tetap mampir ke rumah Nenek Sumi tiap malam; kopinya sekarang empat gelas. Tidak ada perubahan
 
 ### 4.43 Selisih Lima Puluh Ribu
 
 - Tahap 1 di Toserba dalam: "Bantu periksa struknya" lanjut (+20 menit), "Maaf, saya buru-buru" tolak, "Nanti saja" tunda.
 - Tahap 2: tanya Kang Dadan di depan warung pukul 07.00-22.00, lanjut otomatis.
-- Tahap 3 di Toserba dalam pukul 07.00-22.00:
-  - "Jujur ke atasan, saya temani" (+20 menit): reputasi +3, Teh Aat makin akrab, +3 ulasan bintang 5. Pop-up "Kotak Susu Teh Aat".
-  - "Catat di Buku Hutang saya" (Pak Misran membayar Rp50.000): reputasi +1, utang Kang Dadan Rp50.000 dicatat di Buku Hutang dan dibayar 5 hari lagi, +1 ulasan bintang 5. Pop-up "Dicatat, Bukan Diberi".
-  - "Ganti uangnya Rp50.000" (bayar Rp50.000): reputasi +1, Teh Aat makin akrab, +1 ulasan bintang 5. Pop-up "Kasnya Pas Lagi".
-- Tolak: Teh Aat menutup kekurangannya dari gajinya sendiri lagi; tidak ada perubahan.
+- Tahap 3 di Toserba dalam pukul 07.00-22.00.
+
+**HASIL - Jujur ke atasan, saya temani (+20 menit):**
+
+- Reputasi +3, Teh Aat makin akrab, +3 ulasan bintang 5
+
+  **Pop-up "Kotak Susu Teh Aat"**
+
+**HASIL - Catat di Buku Hutang saya (Pak Misran membayar Rp50.000):**
+
+- Reputasi +1, utang Kang Dadan Rp50.000 dicatat di Buku Hutang dan dibayar 5 hari lagi, +1 ulasan bintang 5
+
+  **Pop-up "Dicatat, Bukan Diberi"**
+
+**HASIL - Ganti uangnya Rp50.000 (bayar Rp50.000):**
+
+- Reputasi +1, Teh Aat makin akrab, +1 ulasan bintang 5
+
+  **Pop-up "Kasnya Pas Lagi"**
+
+**HASIL - TOLAK:**
+
+- "Maaf, saya buru-buru": Teh Aat menutup kekurangannya dari gajinya sendiri lagi; tidak ada perubahan
 
 ### 4.44 Sambal Ibu
 
 - Tahap 1 di Angkringan: "Bantu Cak Slamet" lanjut, "Maaf, saya harus ke warung" tolak, "Nanti saja" tunda.
 - Tahap 2: minta cabai segar ke Abah Karta di sawah pukul 07.00-22.00, lanjut otomatis.
-- Tahap 3 di Angkringan pukul 16.00-22.00:
-  - "Terima Rp250.000": uang +Rp250.000, reputasi +1, Cak Slamet makin akrab, +1 ulasan bintang 5. Pop-up "Sambal Ibu".
-  - "Ambil separuh, sisanya buat Ibu": uang +Rp125.000, reputasi +3, Cak Slamet makin akrab, +3 ulasan bintang 5. Pop-up "Buat Jajan Ibu".
-  - "Jadi pemasok bahan angkringan": uang +Rp100.000, warung sedikit lebih ramai, reputasi +1, +1 ulasan bintang 5. Pop-up "Pemasok Angkringan".
-- Tolak: pesanan jadi juga dengan sambal beli jadi; seorang ibu tua hanya makan sedikit lalu pulang tanpa bilang apa-apa. Tidak ada perubahan.
+- Tahap 3 di Angkringan pukul 16.00-22.00.
+
+**HASIL - Terima Rp250.000:**
+
+- Uang +Rp250.000, reputasi +1, Cak Slamet makin akrab, +1 ulasan bintang 5
+
+  **Pop-up "Sambal Ibu"**
+
+**HASIL - Ambil separuh, sisanya buat Ibu:**
+
+- Uang +Rp125.000, reputasi +3, Cak Slamet makin akrab, +3 ulasan bintang 5
+
+  **Pop-up "Buat Jajan Ibu"**
+
+**HASIL - Jadi pemasok bahan angkringan:**
+
+- Uang +Rp100.000, warung sedikit lebih ramai, reputasi +1, +1 ulasan bintang 5
+
+  **Pop-up "Pemasok Angkringan"**
+
+**HASIL - TOLAK:**
+
+- "Maaf, saya harus ke warung": pesanan jadi juga dengan sambal beli jadi; seorang ibu tua hanya makan sedikit lalu pulang tanpa bilang apa-apa. Tidak ada perubahan
 
 ### 4.45 Puisi Pak Galeh
 
 - Tahap 1 di SD Negeri Sukamaju: "Cari di kertas bungkus warung" lanjut, "Sarankan minta murid menulis lagi" tolak, "Nanti saja" tunda.
 - Tahap 2: cari puisi bersama Neng Shinta di depan warung pukul 07.00-22.00, lanjut otomatis.
-- Tahap 3 di SD Negeri Sukamaju pukul 07.00-22.00:
-  - "Telepon Agus malam ini": reputasi +2, dapat chat dari Agus (puisi itu masih ada; Lebaran Agus pulang dan mematikan lampu warung), Pak Galeh makin akrab, +2 ulasan bintang 5. Pop-up "Lampu yang Padam Terakhir".
-  - "Pajang puisi anak-anak di warung" (+20 menit): reputasi +2, warung sedikit lebih ramai, pelanggan siswi 1,2? dan anak 1,2?, Pak Galeh makin akrab, +2 ulasan bintang 5. Pop-up "Dinding Puisi".
-- Tolak: Pak Galeh mencari sampai sore lalu pulang dengan tangan kosong; besoknya ia membuka kardus baru. Tidak ada perubahan.
+- Tahap 3 di SD Negeri Sukamaju pukul 07.00-22.00.
+
+**HASIL - Telepon Agus malam ini:**
+
+- Reputasi +2, dapat chat dari Agus (puisi itu masih ada; Lebaran Agus pulang dan mematikan lampu warung), Pak Galeh makin akrab, +2 ulasan bintang 5
+
+  **Pop-up "Lampu yang Padam Terakhir"**
+
+**HASIL - Pajang puisi anak-anak di warung (+20 menit):**
+
+- Reputasi +2, warung sedikit lebih ramai, pelanggan siswi 1,2x dan anak 1,2x, Pak Galeh makin akrab, +2 ulasan bintang 5
+
+  **Pop-up "Dinding Puisi"**
+
+**HASIL - TOLAK:**
+
+- "Sarankan minta murid menulis lagi": Pak Galeh mencari sampai sore lalu pulang dengan tangan kosong; besoknya ia membuka kardus baru. Tidak ada perubahan
 
 ### 4.46 Surat untuk Bumi
 
@@ -4021,25 +4100,53 @@ Catatan: `laundry_giska` (cerita lama "Laundry Mba Giska") sekarang terbuka **Le
 
 ### 4.47 Bravy Minta Maaf
 
-- Tahap 1 di depan warung pukul 18.00-22.00:
-  - "Maafkan, ajak jaga warung": reputasi +3, dapat Rp100.000, chat dari Pak RT, pop-up "Penjaga Malam". Bravy berhenti memalak selamanya dan pencurian malam jauh lebih jarang. Sesudah itu Bravy berdiri di depan warung pukul 18.00-22.00 dan bisa disapa.
-  - "Belum bisa memaafkan": Bravy berhenti memalak dan tidak mengganggu warung lagi. Pop-up "Belum Sekarang". Kesempatan kedua muncul 14 hari kemudian sebagai Bravy Datang Lagi.
-  - "Beri saya waktu berpikir": tunda, bisa disapa lagi.
+- Tahap 1 di depan warung pukul 18.00-22.00.
+- Pilihan tunda: "Beri saya waktu berpikir", cerita bisa disapa lagi.
+
+**HASIL - Maafkan, ajak jaga warung:**
+
+- Reputasi +3, dapat Rp100.000, chat dari Pak RT. Bravy berhenti memalak selamanya dan pencurian malam jauh lebih jarang. Sesudah itu Bravy berdiri di depan warung pukul 18.00-22.00 dan bisa disapa
+
+  **Pop-up "Penjaga Malam"**
+
+**HASIL - Belum bisa memaafkan:**
+
+- Bravy berhenti memalak dan tidak mengganggu warung lagi. Kesempatan kedua muncul 14 hari kemudian sebagai Bravy Datang Lagi
+
+  **Pop-up "Belum Sekarang"**
 
 ### 4.48 Bravy Datang Lagi
 
 - Muncul 14 hari setelah Bravy Minta Maaf ditolak, diundang Pak RT lewat pesan. Lokasi dan jam sama, depan warung pukul 18.00-22.00.
-- "Maafkan, ajak jaga warung": hasil sama seperti di atas (reputasi +3, Rp100.000, Bravy jaga warung).
-- "Tetap belum bisa": cerita selesai permanen. Bravy tetap bekerja di pasar; kadang ia lewat di depan warung, mengangguk, lalu jalan terus. Bravy tetap tidak memalak. Pop-up "Jalan Masing-masing".
-- "Beri saya waktu berpikir": tunda.
+- Pilihan tunda: "Beri saya waktu berpikir", cerita bisa disapa lagi.
+
+**HASIL - Maafkan, ajak jaga warung:**
+
+- Hasil sama seperti di atas (reputasi +3, Rp100.000, Bravy jaga warung)
+
+**HASIL - Tetap belum bisa:**
+
+- Cerita selesai permanen. Bravy tetap bekerja di pasar; kadang ia lewat di depan warung, mengangguk, lalu jalan terus. Bravy tetap tidak memalak
+
+  **Pop-up "Jalan Masing-masing"**
 
 ### 4.49 Dokter Push Rank
 
 - Tahap 1 di warung hari Minggu pukul 09.00-16.00: "Boleh, tiap Minggu juga boleh" lanjut, "Nanti saja, Dok" tunda. Tidak ada pilihan tolak di tahap ini.
 - Tahap 2: Minggu berikutnya, otomatis lanjut.
 - Tahap 3: Minggu berikutnya, dr. Ferry keselek mie.
-  - "Tolong dr. Ferry": reputasi +1, dapat vitamin (energi turun 15% lebih lambat selama 7 hari), vitamin bisa dibeli Rp35.000 di Puskesmas, +1 ulasan bintang 5. Pop-up "Vitamin dari dr. Ferry".
-  - "Diam saja": tanpa reputasi dan tanpa vitamin gratis; vitamin tetap bisa dibeli Rp35.000 di Puskesmas. Pop-up "Cerita Selesai".
+
+**HASIL - Tolong dr. Ferry:**
+
+- Reputasi +1, dapat vitamin (energi turun 15% lebih lambat selama 7 hari), vitamin bisa dibeli Rp35.000 di Puskesmas, +1 ulasan bintang 5
+
+  **Pop-up "Vitamin dari dr. Ferry"**
+
+**HASIL - Diam saja:**
+
+- Tanpa reputasi dan tanpa vitamin gratis; vitamin tetap bisa dibeli Rp35.000 di Puskesmas
+
+  **Pop-up "Cerita Selesai"**
 ## 6. Daftar Kejadian Acak
 
 Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap siang diundi apakah ada satu kejadian (peluang 45% per hari). Kalau ada, satu kejadian dipilih dari kejadian yang memenuhi syarat hari itu (jam, tanggal, level), dan kolom Bobot Undian menentukan mana yang paling sering muncul: angka besar = lebih sering.
