@@ -111,8 +111,8 @@ test("app.js memetakan judul soft navigation ke v2.0", () => {
 });
 
 test("cache PWA dan README memakai versi v2.0", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261226b"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v2.0-20261226b"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261226c"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v2.0-20261226c"], "README.md");
 });
 
 test("tabel perbandingan harga Online, Pasar, dan Toserba konsisten dengan 8.11", () => {
