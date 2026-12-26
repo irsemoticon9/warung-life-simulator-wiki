@@ -90,7 +90,7 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
       "VERSION 2.0",
       "Update v2.0",
       "assets/js/app.js?v=89",
-      "assets/css/style.css?v=66",
+      "assets/css/style.css?v=67",
       "favicon.png?v=42",
       "warung-life-logo.png?v=42",
       "assets/img/game/peta/peta-desa.webp",
@@ -111,8 +111,8 @@ test("app.js memetakan judul soft navigation ke v2.0", () => {
 });
 
 test("cache PWA dan README memakai versi v2.0", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261225h"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v2.0-20261225h"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261226a"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v2.0-20261226a"], "README.md");
 });
 
 test("tabel perbandingan harga Online, Pasar, dan Toserba konsisten dengan 8.11", () => {

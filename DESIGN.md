@@ -8,7 +8,8 @@ visual; `assets/css/style.css` adalah implementasinya.
 
 Situs dokumentasi permainan untuk pemain Indonesia, mayoritas membaca
 di HP sambil memainkan game. Bahasa visualnya sehari-hari warung:
-krem hangat, hijau lapak, emas stiker harga. Bukan bahasa SaaS.
+krem hangat, navy dan biru royal dari logo, kuning stiker harga. Bukan
+bahasa SaaS.
 Dial: **ENERGY 2 / RHYTHM 1 / MOTION 1** — sambutan jelas tapi tenang,
 ritme seragam yang disengaja untuk situs referensi, gerak hanya
 transisi halaman dan hover seperlunya.
@@ -16,13 +17,16 @@ transisi halaman dan hover seperlunya.
 ## Keputusan dan alasannya
 
 - **Tema terang (cerah) adalah default.** Pemain membuka wiki di sela
-  bermain di siang hari; krem-hijau langsung terasa seperti poster
+  bermain di siang hari; krem dan navy langsung senada dengan logo resmi
   game dan thumbnail sosial medianya. Tema gelap tetap tersedia lewat
-  tombol tema, sebagai varian hijau hutan yang senada, bukan cokelat lama.
-- **Palet:** krem `#fff6e3` sebagai latar, hijau lapak `#14532d` untuk
-  kepala tabel dan aksen penting, emas `#e9a84c`/`#8a580e` untuk aksi
-  dan penekanan. Satu aksen utama per tema; warna status (hijau/redup)
-  hanya untuk hasil terima/tolak dan papan peringkat.
+  tombol tema, sebagai varian biru malam yang senada, bukan cokelat lama.
+- **Palet (tone logo, 26 Des 2026):** krem `#fff6e3` sebagai latar,
+  navy `#0a2a66` untuk header, biru royal `#0f4db5` untuk kepala tabel
+  dan aksen penting, kuning `#ffc61a` untuk pil aktif dan penanda versi,
+  oranye `#f26b1d`/`#b84f0d` untuk aksen tipis dan kode. Satu aksen utama
+  per tema; warna status (hijau/merah) hanya untuk hasil terima/tolak dan
+  papan peringkat. Mode gelap memakai navy dalam `#07162e` dengan aksen
+  biru terang `#8fb8ff` dan kuning `#ffc61a`.
 - **Tipografi:** Space Grotesk untuk judul dan angka (karakter geometris
   yang dekat dengan logo game), DM Sans untuk isi (mudah dibaca panjang).
   Ukuran lantai label chrome 10-11px; isi panduan 14px.
@@ -68,3 +72,12 @@ Main, Versi sebagai dropdown, Papan Peringkat langsung. Di desktop
 dropdown terbuka saat diarahkan kursor atau diklik dan bisa ditutup
 Esc; di HP semua kelompok tampil sebagai daftar di panel menu yang
 dibuka tombol hamburger di header. Search tetap di topbar.
+
+## Revisi tone (26 Des 2026)
+
+Layout, tipografi, dan komponen tidak berubah. Hanya token warna yang
+diganti mengikuti logo resmi game: header navy, aksen biru royal, pil
+aktif dan penanda versi kuning, garis aksen oranye, latar tetap krem.
+Versi gelap ikut disesuaikan ke navy malam. `theme-color` halaman dan
+`manifest.json` memakai navy header, sedangkan `background_color`
+memakai krem.
