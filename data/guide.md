@@ -4948,6 +4948,23 @@ Mulai v1.0 lebih mudah dibaca: HP pembeli **diperbesar 1,45×** saat mengambil k
 - **Jam ramai**: 09.00-10.00 dan 15.30-17.00. **Jam sepi**: 13.00-15.30.
 - **Kecepatan waktu** di Pengaturan: **Lambat 1,04 / Normal 1,52 / Cepat 2,4** menit game per detik nyata. Jam buka 09.00-17.00 = 480 menit game, jadi sekitar **7,7 / 5,3 / 3,3 menit nyata**. Waktu (dan semua orang) berhenti saat HP atau jendela lain terbuka.
 
+### Jam Operasional Tempat
+
+Ringkasan jam tiap tempat. Tempat tanpa jam khusus tetap bisa didatangi saat jalan-jalan; yang diatur jamnya biasanya orang atau layanannya di dalam tempat itu.
+
+| Tempat | Jam | Libur / catatan |
+|---|---|---|
+| Warung | 09.00-17.00 (Ramadan sampai 19.00) | Sesudah kios milik buka kapan saja sampai 24.00; Kamis ronda wajib tutup 22.00; sebelum kios milik libur Jumat |
+| Pasar (Bu Ida, grosir Haji Maman) | 05.00-21.00 | Libur Selasa & Kamis. Angkot dari pos ronda juga jalan 05.00-21.00 |
+| Toserba Cianjur | 07.00-22.00 | Libur Senin & Rabu |
+| Angkringan Pecel Ayam | 16.00-24.00 | Libur Jumat |
+| Puskesmas | Tidak ada jam buka gedung khusus | Suster libur Sabtu; dokter libur Minggu dan istirahat Senin, Rabu, Kamis pukul 12.00-14.00 |
+| Masjid Al-Ikhlas | Pintu selalu terbuka | Jumat sekitar 12.30 Pak Misran jalan sendiri ke masjid untuk Jumatan |
+| SD | Tidak ada jam buka khusus | Misi di SD berlangsung pagi hari, sekitar 08.00-13.00 |
+| Pesantren | Tidak ada jam buka khusus | Misi Kang Fadil berlangsung 08.00-17.00 |
+| Sawah (mancing) | 05.00-22.00 | Sesudah 22.00 sudah gelap, mancing berhenti sampai besok pagi |
+| Alun-alun, Saung, Pos Ronda | Terbuka, tidak ada jam khusus | Datang kapan saja saat jalan-jalan |
+
 ### Motor ke Pasar (v1.3)
 
 Kalau sudah punya motor sendiri (Wishlist, terbuka Level 3), dekati motor yang diparkir di **samping warung** lalu pilih **Naik motor ke Pasar**.

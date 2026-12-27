@@ -45,10 +45,10 @@ test("beranda menautkan 16 kartu termasuk empat halaman yang dulu hilang", () =>
   }
 });
 
-test("halaman isi memakai brand ke beranda, tanpa quick-stats, dan app.js v90", () => {
+test("halaman isi memakai brand ke beranda, tanpa quick-stats, dan app.js v91", () => {
   for (const page of pages) {
     const html = read(page);
-    assert.ok(html.includes("assets/js/app.js?v=90"), `${page} belum v90`);
+    assert.ok(html.includes("assets/js/app.js?v=91"), `${page} belum v91`);
     if (page === "index.html") continue;
     assert.ok(html.includes('class="brand" href="index.html"'), `${page} logo belum ke beranda`);
     assert.ok(!html.includes('class="quick-stats"'), `${page} masih punya quick-stats`);
