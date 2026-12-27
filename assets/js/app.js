@@ -1411,3 +1411,106 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
   initInstallUI();
   init();
 })();
+
+/* Kembang api Tahun Baru: aktif 24 Des - 3 Jan, atau paksa dengan ?kembangapi=1 */
+(() => {
+  const params = new URLSearchParams(location.search);
+  const paksa = params.get("kembangapi");
+  if (paksa === "0" || paksa === "mati" || paksa === "false") return;
+  const sekarang = new Date();
+  const musimTahunBaru = (sekarang.getMonth() === 11 && sekarang.getDate() >= 24) || (sekarang.getMonth() === 0 && sekarang.getDate() <= 3);
+  if (!musimTahunBaru && paksa !== "1" && paksa !== "nyala") return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const WARNA = ["#FFC61A", "#F26B1D", "#0F4DB5", "#FFF6E3", "#5EC8E6", "#FF7BAC"];
+  const kanvas = document.createElement("canvas");
+  kanvas.id = "kembangApiCanvas";
+  kanvas.setAttribute("aria-hidden", "true");
+  kanvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9998;";
+  document.body.appendChild(kanvas);
+  const ctx = kanvas.getContext("2d");
+
+  const tombol = document.createElement("button");
+  tombol.type = "button";
+  tombol.id = "kembangApiToggle";
+  tombol.textContent = "Kembang api: Nyala";
+  tombol.setAttribute("aria-pressed", "true");
+  tombol.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:9999;padding:10px 14px;border-radius:999px;border:2px solid #FFC61A;background:#0A2A66;color:#FFF6E3;font:600 13px system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35);";
+  document.body.appendChild(tombol);
+
+  let lebar = 0, tinggi = 0, aktif = true;
+  const roket = [], partikel = [];
+  function ukuran() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    lebar = window.innerWidth; tinggi = window.innerHeight;
+    kanvas.width = lebar * dpr; kanvas.height = tinggi * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  ukuran();
+  window.addEventListener("resize", ukuran);
+
+  function ledak(x, y, warna) {
+    const n = 55 + Math.floor(Math.random() * 35);
+    for (let i = 0; i < n; i++) {
+      const sudut = Math.random() * Math.PI * 2;
+      const laju = (Math.random() * 0.75 + 0.25) * (3.6 + Math.random() * 4.2);
+      partikel.push({ x, y, vx: Math.cos(sudut) * laju, vy: Math.sin(sudut) * laju, sisa: 1, lama: 65 + Math.random() * 50, warna: warna || WARNA[Math.floor(Math.random() * WARNA.length)], ukuran: 2.2 + Math.random() * 2.4, fase: Math.random() * 6.28 });
+    }
+  }
+  function luncur(tx, ty) {
+    if (partikel.length > 700) return;
+    const x = tx != null ? tx : lebar * (0.12 + Math.random() * 0.76);
+    const y = ty != null ? ty : tinggi * (0.14 + Math.random() * 0.32);
+    roket.push({ x, y: tinggi + 8, tx: x, ty: y, warna: WARNA[Math.floor(Math.random() * WARNA.length)] });
+  }
+
+  let terakhir = 0, jadwalBerikutnya = 0;
+  function gambar(waktu) {
+    requestAnimationFrame(gambar);
+    const dt = Math.min((waktu - terakhir) / 16.7 || 1, 3);
+    terakhir = waktu;
+    ctx.clearRect(0, 0, lebar, tinggi);
+    if (!aktif || document.hidden) return;
+    if (waktu > jadwalBerikutnya) {
+      luncur();
+      jadwalBerikutnya = waktu + 1100 + Math.random() * 1600;
+    }
+    for (let i = roket.length - 1; i >= 0; i--) {
+      const r = roket[i];
+      const dx = r.tx - r.x, dy = r.ty - r.y, jarak = Math.hypot(dx, dy) || 1;
+      const langkah = 9 * dt;
+      r.x += (dx / jarak) * langkah; r.y += (dy / jarak) * langkah;
+      ctx.beginPath(); ctx.arc(r.x, r.y, 2.6, 0, 6.29); ctx.fillStyle = r.warna; ctx.fill();
+      ctx.beginPath(); ctx.arc(r.x, r.y + 7, 1.5, 0, 6.29); ctx.fillStyle = "rgba(255,198,26,.75)"; ctx.fill();
+      if (jarak <= langkah + 2) { roket.splice(i, 1); ledak(r.x, r.y, r.warna); }
+    }
+    for (let i = partikel.length - 1; i >= 0; i--) {
+      const p = partikel[i];
+      p.sisa -= dt / p.lama;
+      if (p.sisa <= 0) { partikel.splice(i, 1); continue; }
+      p.vy += 0.045 * dt; p.vx *= 0.985; p.vy *= 0.985;
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      const berkelip = 0.75 + 0.25 * Math.sin(waktu / 90 + p.fase);
+      ctx.globalAlpha = Math.max(p.sisa, 0) * berkelip;
+      ctx.shadowBlur = 7; ctx.shadowColor = p.warna;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.ukuran, 0, 6.29); ctx.fillStyle = p.warna; ctx.fill();
+      ctx.shadowBlur = 0;
+    }
+    ctx.globalAlpha = 1;
+  }
+  requestAnimationFrame(gambar);
+  luncur(); setTimeout(() => luncur(), 450); setTimeout(() => luncur(), 950);
+
+  window.addEventListener("pointerdown", (e) => {
+    if (!aktif || e.target === tombol) return;
+    ledak(e.clientX, e.clientY);
+  }, { passive: true });
+
+  tombol.addEventListener("click", () => {
+    aktif = !aktif;
+    tombol.textContent = aktif ? "Kembang api: Nyala" : "Kembang api: Mati";
+    tombol.setAttribute("aria-pressed", String(aktif));
+    if (!aktif) { roket.length = 0; partikel.length = 0; ctx.clearRect(0, 0, lebar, tinggi); }
+    else { jadwalBerikutnya = 0; }
+  });
+})();
