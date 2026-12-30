@@ -10,7 +10,7 @@ const read = (path) => readFileSync(join(root, path), "utf8");
 const pages = [
   "index.html", "cerita-utama.html", "change-log.html", "daftar-barang.html",
   "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
-  "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
+  "daftar-npc-pelanggan.html", "daftar-upgrade.html",
   "kalender.html", "karakter-kasbon.html", "leaderboard.html",
   "lemari-baju.html", "fitur-1-4.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
   "tips-trik.html"
@@ -89,7 +89,7 @@ test("seluruh halaman HTML memakai versi dan query aset terbaru", () => {
       "Guide v2.0",
       "VERSION 2.0",
       "Update v2.0",
-      "assets/js/app.js?v=91",
+      "assets/js/app.js?v=92",
       "assets/css/style.css?v=67",
       "favicon.png?v=42",
       "warung-life-logo.png?v=42",
@@ -111,8 +111,8 @@ test("app.js memetakan judul soft navigation ke v2.0", () => {
 });
 
 test("cache PWA dan README memakai versi v2.0", () => {
-  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261227b"'], "sw.js");
-  includesAll(read("README.md"), ["warung-wiki-v2.0-20261227b"], "README.md");
+  includesAll(read("sw.js"), ['const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261230a"'], "sw.js");
+  includesAll(read("README.md"), ["warung-wiki-v2.0-20261230a"], "README.md");
 });
 
 test("tabel perbandingan harga Online, Pasar, dan Toserba konsisten dengan 8.11", () => {

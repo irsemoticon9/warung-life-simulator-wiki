@@ -21,7 +21,6 @@ test("judul, label breadcrumb, dan h1 halaman isi memakai nama halaman", () => {
   const app = read("assets/js/app.js");
   assert.ok(app.includes('"papan-peringkat": "Warung Life Simulator Wiki: Papan Peringkat v2.0"'));
   assert.ok(app.includes('"fitur-1-4": "Warung Life Simulator Wiki: Fitur Baru v2.0"'));
-  assert.ok(app.includes('"epilog": "Epilog: Tiga Tahun Kemudian"'));
   assert.ok(app.includes('"karakter-kasbon": "Karakter Kasbon (Hutang)"'));
   assert.ok(app.includes("guideH1.textContent = PAGE_LABELS[cur]"));
   assert.ok(app.includes("crumb.textContent = PAGE_LABELS[cur] || cur"));
@@ -37,18 +36,18 @@ test("beranda menyembunyikan artikel kosong dan rail daftar isi", () => {
   assert.ok(app.includes('guideLead.style.display = "none"'));
 });
 
-test("beranda menautkan 16 kartu termasuk empat halaman yang dulu hilang", () => {
+test("beranda menautkan 15 kartu termasuk tiga halaman yang dulu hilang", () => {
   const home = read("index.html");
-  assert.equal((home.match(/class="nav-card"/g) || []).length, 16);
-  for (const href of ["epilog.html", "karakter-kasbon.html", "fitur-1-4.html", "lemari-baju.html"]) {
+  assert.equal((home.match(/class="nav-card"/g) || []).length, 15);
+  for (const href of ["karakter-kasbon.html", "fitur-1-4.html", "lemari-baju.html"]) {
     assert.ok(home.includes(`class="nav-card" href="${href}"`), `kartu ${href} hilang`);
   }
 });
 
-test("halaman isi memakai brand ke beranda, tanpa quick-stats, dan app.js v91", () => {
+test("halaman isi memakai brand ke beranda, tanpa quick-stats, dan app.js v92", () => {
   for (const page of pages) {
     const html = read(page);
-    assert.ok(html.includes("assets/js/app.js?v=91"), `${page} belum v91`);
+    assert.ok(html.includes("assets/js/app.js?v=92"), `${page} belum v92`);
     if (page === "index.html") continue;
     assert.ok(html.includes('class="brand" href="index.html"'), `${page} logo belum ke beranda`);
     assert.ok(!html.includes('class="quick-stats"'), `${page} masih punya quick-stats`);

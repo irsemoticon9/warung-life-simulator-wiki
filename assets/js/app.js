@@ -74,7 +74,6 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "daftar-npc-pelanggan": "daftar-npc-pelanggan.html",
     "quest-level": "quest-level.html",
     "cerita-utama": "cerita-utama.html",
-    "epilog": "epilog.html",
     "quest-warga": "quest-warga.html",
     "daftar-kejadian-acak": "daftar-kejadian-acak.html",
     "karakter-kasbon": "karakter-kasbon.html",
@@ -93,7 +92,6 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "daftar-npc-pelanggan": "Warung Life Simulator Wiki: Daftar NPC & Pelanggan v2.0",
     "quest-level": "Warung Life Simulator Wiki: Quest Level v2.0",
     "cerita-utama": "Warung Life Simulator Wiki: Cerita Utama v2.0",
-    "epilog": "Warung Life Simulator Wiki: Epilog v2.0",
     "quest-warga": "Warung Life Simulator Wiki: Quest Warga v2.0",
     "daftar-kejadian-acak": "Warung Life Simulator Wiki: Daftar Kejadian Acak v2.0",
     "karakter-kasbon": "Warung Life Simulator Wiki: Karakter Kasbon (Hutang) v2.0",
@@ -112,7 +110,6 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "daftar-npc-pelanggan": "Daftar NPC & Pelanggan",
     "quest-level": "Quest Level",
     "cerita-utama": "Cerita Utama",
-    "epilog": "Epilog: Tiga Tahun Kemudian",
     "quest-warga": "Quest Warga",
     "daftar-kejadian-acak": "Daftar Kejadian Acak",
     "karakter-kasbon": "Karakter Kasbon (Hutang)",
@@ -131,7 +128,6 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "daftar-npc-pelanggan": (h) => /^1\.\s*Daftar NPC/i.test(plain(h)),
     "quest-level": (h) => /^2\.\s*Quest Level/i.test(plain(h)),
     "cerita-utama": (h) => /^3\.\s*Cerita Utama/i.test(plain(h)),
-    "epilog": (h) => /^4\.\s*Epilog/i.test(plain(h)),
     "quest-warga": (h) => /^5\.\s*Quest Warga/i.test(plain(h)),
     "daftar-kejadian-acak": (h) => /^6\.\s*Daftar Kejadian/i.test(plain(h)),
     "karakter-kasbon": (h) => /^7\.\s*Karakter Kasbon/i.test(plain(h)),
@@ -150,7 +146,6 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     "1-daftar-npc-pelanggan": "daftar-npc-pelanggan.html",
     "2-quest-level": "quest-level.html",
     "3-cerita-utama": "cerita-utama.html",
-    "4-epilog": "epilog.html",
     "4-quest-warga": "quest-warga.html",
     "5-quest-warga": "quest-warga.html",
     "5-daftar-kejadian-acak": "daftar-kejadian-acak.html",
@@ -298,6 +293,7 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
       const raw = marked.parse(markdown);
       const doc = new DOMParser().parseFromString(raw, "text/html");
       content.innerHTML = doc.body.innerHTML;
+      wrapGuideTables();
       formatOutcomeColumns();
       formatDialogues();
       formatPlaceholders();
@@ -319,6 +315,18 @@ if (sidebarEl && themeBtn && !document.querySelector(".header-actions")) {
     } catch (e) {
       console.error(e); content.innerHTML = `<p>Panduan gagal dimuat. Periksa koneksi internet, lalu muat ulang halaman.</p>`;
     }
+  }
+
+  function wrapGuideTables() {
+    content.querySelectorAll("table").forEach((table) => {
+      const wrapper = document.createElement("div");
+      wrapper.className = "guide-table-scroll";
+      wrapper.tabIndex = 0;
+      wrapper.setAttribute("role", "region");
+      wrapper.setAttribute("aria-label", "Tabel panduan, geser mendatar untuk melihat kolom lainnya");
+      table.parentNode.insertBefore(wrapper, table);
+      wrapper.appendChild(table);
+    });
   }
 
   function formatOutcomeColumns() {

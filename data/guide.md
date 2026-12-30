@@ -34,8 +34,6 @@ Warga desa yang bisa kamu temui saat jalan-jalan di kampung. Tekan tombol Ngobro
 | pak_galeh | <img class="ikon" src="assets/img/game/warga/pak-galeh.webp" alt=""> Pak Galeh | Warga desa (v2.0) |
 | tukang_parkir | <img class="ikon" src="assets/img/game/warga/tukang-parkir.webp" alt=""> Mang Jaja | Warga desa (v2.0) |
 
-Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama dengan ibu rumah tangga, anak, dan kantoran, tetapi **bukan NPC jalan-jalan** di v2.0. Mereka hanya muncul di adegan pamit; mode pengganti penjaga juga masih nonaktif (`PILIH_PENJAGA_AKTIF = false`).
-
 **Warga lain yang muncul di jalan:**
 
 <div class="galeri">
@@ -49,7 +47,7 @@ Tokoh epilog **Bu Eni**, **Raka**, dan **Kang Dedi** memakai model yang sama den
 
 **Agus ikut jaga warung (v1.4.2):** Sesudah pulang kampung, Agus ikut melayani pembeli otomatis tiap hari pukul **09.00-13.00**, juga saat Pak Misran jalan-jalan keluar warung. Di warung ada papan kecil berisi hitung mundur jam jaganya, misalnya "Agus melayani pembeli sampai pukul 13.00 · sisa 1:25". Kalau jam jaganya selesai selagi Pak Misran masih di warung, muncul pesan pergantian jaga.
 
-Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya di popup tertulis **4 hari** setelah cerita Agus pulang kampung, atau **2 hari** tiap Lebaran berikutnya, masing-masing **+2 hari** kalau diberi THR. Di lapangan hitungannya **inklusif**: dari hari Agus mulai jaga sampai hari terakhir, jadi **5 hari** (atau **7 hari** dengan THR) setelah pulang kampung, dan **3 hari** (atau **5 hari** dengan THR) tiap Lebaran berikutnya. Angka 4/2 itu dari teks popup di game. Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
+Agus melayani **sebagian pesanan** kalau stok tidak cukup untuk semuanya: barang yang masih ada saja yang dijual. Ia juga bisa menjual barang layanan (top-up DANA, paket data, token listrik) selama saldo layanan cukup. Dalam sehari Agus melayani paling banyak **70 pembeli**. Bantuannya tercatat **4 hari** setelah cerita Agus pulang kampung. Pada Lebaran berikutnya, durasinya **2 hari**, masing-masing bertambah **2 hari** kalau diberi THR. Hitungan hari aktifnya inklusif karena Agus mulai membantu pada hari yang sama: **5 hari** setelah cerita pulang kampung dan **3 hari** pada Lebaran berikutnya (masing-masing **+2 hari** dengan THR). Kalau Pak Misran sedang keluar, laporan penjualan Agus muncul saat kembali ke warung: jumlah pembeli yang dilayani, uang yang masuk, dan barang yang habis.
 
 **Peta desa** (warung, sawah, masjid, pasar, sekolah):
 
@@ -852,77 +850,6 @@ Mulai v1.0, sesudah kios dibeli dari Pak Haji Rasyid, aturan jam berubah total:
 - Janji ketemu warga tetap muncul di hari Jumat (maksimal 3), walau warung sedang buka; tinggal temui mereka di tempat dan jam yang disebut.
 - Mulai v1.2, sesudah kios dibeli, **ojek bisa narik lagi pukul 17.00-23.30**, dan khusus **hari Jumat** bisa narik dari pagi sampai malam.
 
-## 4. Epilog, Tiga Tahun Kemudian
-
-Fitur v0.40: scene sinematik yang direncanakan setelah tamat (semua level selesai). Di v1.4.2 naskahnya masih ada di data, tetapi belum ada jalur yang memicunya otomatis (lihat [Naskah Lengkap Epilog](#naskah-lengkap-epilog)). Di v2.0, file musik pamitnya sudah dihapus dari game dan script adegan pamitnya diganti kerangka sinema yang baru (`sinema_dasar` + `sinema_agus`); isi naskah di bawah adalah versi v1.4.2.
-
-### Cerita
-Pak Misran menutup warung dan menyerahkannya ke Bu Eni. Agus (anak Pak Misran) jadi guru TIK SD kampung. Neo (kucing) sudah tua. Kang Dedi istirahat di rumah. Raka jadi kasir baru.
-
-### Karakter Baru
-- **Bu Eni**: pengganti Pak Misran di warung
-- **Raka**: kasir baru di warung
-- **Kang Dedi**: istirahat di rumah (tidak bisa bekerja)
-
-### Adegan
-- Pak Misran menutup pintu rumah, menitipkan ke Agus
-- Pak Misran berhenti di depan warung, memandangi rak-rak yang sudah kosong
-- Bu Eni: "Insya Allah saya jaga baik-baik, Pak."
-- Raka: "Pak Misran, nanti Raka yang jaga kasir!"
-- Neo sudah tua, hanya menoleh pelan
-- Agus memeluk bapaknya erat-erat
-- Angkot membawa Pak Misran ke terminal, lalu ke kota
-- Neo masih menoleh ke arah jalan, seolah menunggu angkot itu kembali
-
-### Musik & Animasi
-- Musik: musik_pamit.mp3 (v1.4.2; sejak v2.0 file ini sudah tidak ada di game)
-- Animasi: lengan_peluk (peluk), lengan_salim (salim)
-
-### Naskah Lengkap Epilog
-
-- **Syarat muncul:** hingga v2.0 epilog **belum bisa terpicu otomatis**: adegan ini dipanggil lewat `sinematik: "pamit_misran"`, tapi tidak ada jalur di game yang mengatur tujuan itu. Jadi naskah di bawah adalah isi adegan yang tersedia di data, bukan sesuatu yang dijamin tampil setelah tamat.
-- **Tipe:** Cinema (sinematik), tidak ada pilihan jawaban, hanya menonton
-
-#### Tahap 1 - Rumah lalu warung · Pak Misran (tidak diikat jam)
-
-  *Adegan dibuka dengan judul "Tiga tahun kemudian...", lalu Pak Misran menutup pintu rumahnya untuk terakhir kalinya.*
-  **Pak Misran:** Rumah ini Bapak titip ya, Gus. Jendelanya dibuka tiap pagi, biar tidak lembap.
-  **Agus:** Iya, Pak. Aku rawat baik-baik. Kan aku yang tinggal di sini sekarang.
-  **Pak Misran:** Guru TIK SD kampung... Bapak masih tidak percaya, Gus.
-  **Agus:** Ayo, Pak. Bu Eni sudah menunggu di warung.
-
-  *Pak Misran berhenti di depan warung. Lama ia memandangi rak-rak yang sudah kosong, yang ia jaga bertahun-tahun.*
-  **Pak Misran:** Dulu Bapak mulai dari satu rak mi instan... sekarang giliran Bu Eni yang mengisi lagi.
-  **Bu Eni:** Insya Allah saya jaga baik-baik, Pak. Kang Dedi titip salam, masih istirahat di rumah.
-  **Pak Misran:** Bilang sama Dedi, cepat sehat. Nanti kita ngopi lagi di bangku itu.
-
-  **Raka:** Pak Misran, nanti Raka yang jaga kasir!
-  **Pak Misran:** Wah, kasir baru. Kembaliannya jangan salah, ya.
-
-  *Neo sudah tua. Ia tidak lagi berlari menyambut, hanya menoleh pelan.*
-  **Pak Misran:** Neo... Bapak pergi dulu, ya. Jaga warung sama Bu Eni.
-
-  **Agus:** Pak... jangan lupa kontrol ke dokter. Nanti aku telepon tiap malam.
-  **Pak Misran:** Kamu juga, Gus. Ngajar yang sabar. Anak-anak kampung ini butuh guru kayak kamu.
-
-  *Agus memeluk bapaknya erat-erat. Tidak ada yang bicara untuk beberapa saat.*
-  *Agus mencium tangan bapaknya lama sekali, seperti waktu kecil dulu setiap berangkat sekolah.*
-  **Pak Misran:** Sudah, sudah... nanti Bapak ikut nangis.
-
-  **Pak Misran:** Angkotnya sudah datang. Assalamualaikum, semuanya.
-  **Bu Eni:** Waalaikumsalam, Pak. Hati-hati di jalan.
-
-  *Angkot itu membawa Pak Misran ke terminal, lalu ke kota.*
-  *Di depan warung, Neo masih menoleh ke arah jalan, seolah menunggu angkot itu kembali.*
-
-  *Layar judul: "Warung Bu Eni" · "Level 11". Kalimat "Neo sudah tua" di atas adalah narasi di dalam adegan, bukan pop-up.*
-
-**HASIL:**
-- Tidak ada reward (epilog naratif)
-- Musik: musik_pamit.mp3
-- Animasi: lengan_peluk (peluk), lengan_salim (salim)
-
-
 ## 5. Quest Warga
 
 Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjalan-jalan. Pemain mendekat lalu menekan "Sapa" untuk memulai cerita. Setiap cerita punya beberapa tahap yang bisa pindah area atau tokoh. Setiap pilihan berujung pada satu dari lima hasil: membantu, menolak, lanjut ke tahap berikut, mengulang karena jawaban salah, atau menunda sampai nanti. Hasil cerita bisa menambah reputasi, membuka barang baru, atau mengubah frekuensi pelanggan datang. Reputasi adalah skor warung yang menambah keramaian pelanggan; nilainya tidak menentukan level berikutnya.
@@ -943,15 +870,15 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 
 | Cerita | Syarat muncul | Lokasi dan jam |
 |---|---|---|
-| **Parkir Gratis** | Level ? 3, hari ? 3 | Mang Jaja di Toserba, 08.00-18.00 |
-| **Matahari dan Bulan** | Level ? 9, hari ? 4 | Suster Wati di Puskesmas dalam, 08.00-20.00 |
-| **Selisih Lima Puluh Ribu** | Level ? 8, hari ? 8, setelah cerita Istri Kang Dadan Melahirkan selesai | Teh Aat di Toserba dalam, 08.00-20.00 |
-| **Sambal Ibu** | Level ? 10, hari ? 6 | Cak Slamet di Angkringan, 16.00-22.00 |
-| **Puisi Pak Galeh** | Level ? 3, hari ? 5, bukan hari Minggu | Pak Galeh di SD Negeri Sukamaju, 08.00-16.00 |
-| **Surat untuk Bumi** | Level ? 3, hari ? 5, bukan hari Minggu, setelah Puisi Pak Galeh selesai dengan hasil tolong, mulai besoknya, sekali saja | Pak Galeh di SD Negeri Sukamaju, 08.00-16.00 |
-| **Bravy Minta Maaf** | Level ? 6, sudah menang 3 kali melawan preman, minimal 2 hari setelah kemenangan terakhir; diundang Pak RT lewat pesan | Bravy di depan warung, 18.00-22.00 |
+| **Parkir Gratis** | Level ≥ 3, hari ≥ 3 | Mang Jaja di Toserba, 08.00-18.00 |
+| **Matahari dan Bulan** | Level ≥ 9, hari ≥ 4 | Suster Wati di Puskesmas dalam, 08.00-20.00 |
+| **Selisih Lima Puluh Ribu** | Level ≥ 8, hari ≥ 8, setelah cerita Istri Kang Dadan Melahirkan selesai | Teh Aat di Toserba dalam, 08.00-20.00 |
+| **Sambal Ibu** | Level ≥ 10, hari ≥ 6 | Cak Slamet di Angkringan, 16.00-22.00 |
+| **Puisi Pak Galeh** | Level ≥ 3, hari ≥ 5, bukan hari Minggu | Pak Galeh di SD Negeri Sukamaju, 08.00-16.00 |
+| **Surat untuk Bumi** | Level ≥ 3, hari ≥ 5, bukan hari Minggu, setelah Puisi Pak Galeh selesai dengan hasil tolong, mulai besoknya, sekali saja | Pak Galeh di SD Negeri Sukamaju, 08.00-16.00 |
+| **Bravy Minta Maaf** | Level ≥ 6, sudah menang 3 kali melawan preman, paling cepat 2 hari setelah kemenangan terakhir; diundang Pak RT lewat pesan | Bravy di depan warung, 18.00-22.00 |
 | **Bravy Datang Lagi** | 14 hari setelah Bravy Minta Maaf ditolak; diundang Pak RT lewat pesan | Bravy di depan warung, 18.00-22.00 |
-| **Dokter Push Rank** | Level ? 4, hari ? 7; tiga tahap, tiap tahap hanya hari Minggu dengan jeda 1 hari | dr. Ferry di warung, 09.00-16.00 |
+| **Dokter Push Rank** | Level ≥ 4, hari ≥ 7; tiga tahap, tiap tahap hanya hari Minggu dengan jeda 1 hari | dr. Ferry di warung, 09.00-16.00 |
 
 ### 4.1 Ucup Ingin Sekolah
 
@@ -2369,7 +2296,7 @@ Cerita warga muncul di tempat dan jam tertentu, bukan kejadian acak saat berjala
 > 4. Sebagai gantinya muncul cerita "Ucup Juara Kelas" (Ucup di SD, jam 08-13), dan cerita itu yang membuka susu kotak.
 > 5. Cerita "Hadiah Lomba HUT Sekolah" (Neng Shinta) sudah selesai.
 > 6. Bukan hari Minggu dan bukan bulan Ramadan (hari 55-84).
-> 7. Di hari libur (Senin/Jumat), Neng Shinta hanya datang kalau memang ada janji untuk hari itu.
+> 7. **Kutipan aturan lama:** di hari libur (Senin/Jumat), Neng Shinta hanya datang kalau memang ada janji untuk hari itu. Untuk aturan game saat ini, hari libur warung hanya Jumat.
 >
 > Tempatnya di SD, jam 13.00-17.00. Misi yang tidak tercentang di daftar HP itu konsekuensi dari pilihan yang diambil, bukan bug yang perlu dikejar. Untuk sementara biarkan tidak tercentang; developer akan memperbaiki agar hilang dari list.
 >
@@ -4154,7 +4081,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 | Kejadian | Mulai Hari | Bobot Undian | Dampak | Cara Mengatasi |
 |---|---|---|---|---|
 | Listrik padam | Hari 2 | 2 | Minuman tidak laris | Beli genset |
-| Rombongan datang | Hari 2 | 2.5 | Lebih ramai, air mineral/teh/ciki laris | - |
+| Rombongan datang | Hari 2 | 2.5 | Lebih ramai, air mineral/kopi sachet/teh/minuman energi/ciki laris | - |
 | Palak preman | Hari 2 | 1.5 → **2.6** (v1.4) | Setoran Rp10.000-20.000, sekarang bisa dilawan duel 3 ronde | Beli CCTV atau lawan preman |
 | Borongan | Hari 2 | 2.5 | Pesanan 2-3 jenis, 3-8 unit, reputasi +2 | - |
 | Gajian (tanggal muda) | Hari 2 | 4 | Pelanggan datang lebih sering, belanja lebih banyak | - |
@@ -4164,12 +4091,12 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 | Uang palsu | 8 | - | Ketahuan saat tutup, hanya uang tunai | Beli QRIS |
 | Tikus | 6 | - | Makan barang (beras, gula, rengginang, biskuit, roti) | Neo minimal Tetangga akrab |
 
-**Catatan undian:** Gajian paling sering muncul (bobot 4). Sejak v1.4 bobot palak preman **naik dari 1.5 ke 2.6**, kira-kira **10% per hari buka biasa** (dulu 6,4%), **7,5%** di tanggal muda, **12%** di awal game sebelum arisan, dan **3,5%** kalau punya CCTV. Kejadian bertanda "-" (preman nongkrong, pencurian, uang palsu, tikus) tidak ikut undian bobot; mereka dicek terpisah tiap hari dengan peluang sendiri: pencurian 8%, tikus 7%, uang palsu 5%.
+**Catatan undian:** Gajian paling sering muncul (bobot 4). Sejak v1.4 bobot palak preman **naik dari 1.5 ke 2.6**. Bobot bukan peluang langsung: peluang palak terpilih bergantung pada total bobot kejadian yang memenuhi syarat hari itu. CCTV mengalikan bobot palak dengan 0,3, tetapi bila palak terpilih ada peluang 1/3 preman tetap nekat datang. Angka peluang tetap seperti 10%, 7,5%, 12%, atau 3,5% tidak berlaku universal. Kejadian bertanda "-" (preman nongkrong, pencurian, uang palsu, tikus) tidak ikut undian bobot; pencurian, tikus, dan uang palsu dicek terpisah tiap hari dengan peluang dasar masing-masing 8%, 7%, dan 5% sebelum faktor situasional.
 
 **Angka pelengkap:**
 
-- Palak preman: bobot turun jadi 0,78 kalau punya CCTV (2,6 × 0,3). Selama preman kapok 14 hari sesudah kalah duel, bobot palak jadi **0**, preman sama sekali tidak datang memalak. Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
-- Pencurian: dengan CCTV turun dari 8% jadi 2% per hari (×0,25). Paling banyak 2 jenis, 3 unit, nilai maksimal Rp40.000.
+- Palak preman: bobot undian dasar **2,6**, menjadi **0,78** kalau punya CCTV (2,6 × 0,3). Bobot bukan peluang langsung; peluang terpilih bergantung pada total bobot kejadian yang memenuhi syarat hari itu. Karena itu persentase tetap seperti 3,5% tidak berlaku universal. Selama preman kapok 14 hari sesudah kalah duel, bobot palak jadi **0**, preman sama sekali tidak datang memalak. Setoran Rp10.000 mulai hari 1, Rp15.000 mulai hari 4, Rp20.000 mulai hari 6.
+- Pencurian: peluang dasar **8% per hari**; dengan CCTV faktor pengali 0,25 menghasilkan **2% sebelum faktor situasional**. Peluang akhirnya juga dipengaruhi penjagaan Bravy dan faktor sial. Paling banyak 2 jenis, 3 unit, nilai maksimal Rp40.000.
 - Uang palsu: hanya dicek kalau uang tunai hari itu minimal Rp50.000. Dengan QRIS turun dari 5% jadi 3,5% (×0,7). Yang hilang Rp20.000, atau Rp50.000 kalau uang tunai hari itu Rp150.000 ke atas (peluang 50%). Peluangnya juga bisa mengecil kalau kamu baru saja berinfak atau memilih doa supaya dijauhkan dari musibah.
 - Tikus: kalau Neo sudah akrab minimal Tetangga, turun dari 7% jadi 1,4% per hari (×0,2). Paling banyak 2 jenis, 2 unit.
 - Jam mulai kejadian siang: listrik padam 09.00-15.00, rombongan 09.00-12.00, palak 10.00-16.00, borongan 09.00-15.00, gajian 09.00-09.30, arisan 16.00-17.00. Kalau jatuh Jumat jam 11.00-13.00, digeser 2 jam.
@@ -4196,7 +4123,7 @@ Kejadian-kejadian yang bisa terjadi secara acak di warung. Mulai hari ke-2, tiap
 
 **Tikus:** Mulai hari 6. Malam hari, ketahuan saat buka. Jarang kalau Neo minimal Tetangga akrab. Makan beras, gula, rengginang, biskuit, roti. *(v1.4: "kerupuk" dihapus dari daftar.)*
 
-**Preman bisa dilawan (v1.4):** saat preman minta uang keamanan, pilih lawan lewat **duel 3 ronde** (mini-game ketuk). Menang = tidak bayar dan reputasi aman; kalah = tetap setor. CCTV tetap menurunkan peluang preman datang.
+**Preman bisa dilawan:** saat preman minta uang keamanan, pilih lawan lewat **duel 3 ronde**. Di v1.4 duelnya mini-game ketuk; di v2.0 diganti duel tinju (lihat 17.6). Menang = tidak bayar dan reputasi aman; kalah = tetap setor. CCTV tetap menurunkan peluang preman datang.
 
 ## 7. Karakter Kasbon (Hutang)
 
@@ -4750,7 +4677,7 @@ Joran dan umpan dibeli di Toserba, lihat [17.3 Belanja di Toserba](#173-belanja-
 - **Bidik Jauh untuk hasil terbesar.** Tahan sampai meter tenaga tinggi supaya kail jatuh di jarak 0,75-0,97, lalu arahkan ke gelembung ikan di zona Jauh. Peluang terbesar di Jauh: nila 34,8%, lele 33,0%, gabus 15,7%.
 - **Cari ikan tertentu sesuai tabel.** Gurame hanya 2,6% dan baung 3,5% di Jauh; gabus paling sering di Jauh (15,7%); wader paling gampang di Dekat (62,1%). Lempar ke dekat ikan yang gerakannya kamu incar.
 - **Kejar legendaris dengan memancing ulang.** Legendaris tidak pernah ada di 3 ikan awal sesi. Lempar sekali dulu, lalu tangkap atau biarkan ikan kabur supaya kolam isi ulang saat ikan tersisa kurang dari 3; tiap spawn di zona Jauh dapat undian 0,6% dewa dan 0,3% Mustika. Untuk Mustika, main pukul 18.00-20.00.
-- **Ketuk tepat saat ikan menyambar.** Jendela ketuk dewa cuma 0,3 detik dan Mustika 0,2 detik; wader paling longgar 0,95 detik. Jangan ketuk riak kecil saat ikan mengintip, karena ikan kabur dan hilang.
+- **Ketuk tepat saat ikan menyambar.** Jendela ketuk dewa cuma 0,3 detik dan Mustika 0,2 detik; wader paling longgar 0,95 detik. Jangan ketuk riak kecil saat ikan mengintip, karena ikan kabur dan hilang. Saat ikan tersisa kurang dari 3, kolam diisi ulang di sesi yang sama; tombol **Selesai** menutup sesi, dan sesi baru memulai kolam baru.
 - **Jaga senar di tengah saat menggulung.** Tahan untuk menarik, lepas sebentar saat ikan berontak lalu tahan lagi. Senar di atas 84% selama 0,8 detik putus; di bawah 12% selama 1,5 detik ikan lepas. Ikan dewa dan Mustika paling kuat dan makin dekat makin sulit.
 - **Jangan lempar sembarangan.** Tiap lempar tetap memakai 5% energi dan 3 menit walau kail tidak dapat ikan; energi penuh cukup untuk 20 lemparan. Berhenti otomatis pukul 22.00, dan mancing tidak bisa dimulai saat hujan.
 - **Manfaatkan layar hasil.** Iklan x2 menggandakan semua ikan biasa (dewa dan Mustika tidak ikut). Menangkap 10 ikan dalam satu sesi memberi bonus Rp3.000 sekali sehari. Jual hasilnya ke Bu Ida di Pasar; tidak ada plafon penjualan harian.
@@ -4760,9 +4687,9 @@ Joran dan umpan dibeli di Toserba, lihat [17.3 Belanja di Toserba](#173-belanja-
 Lokasi: area sawah. Memetik buah tidak memakai energi. Rata-rata sekali petik menghasilkan sekitar Rp9.000.
 
 Cara main:
-1. Pilih pohon buah
-2. Ketuk buah yang matang
-3. Buah yang didapat masuk ke Tas
+1. Pilih pohon buah.
+2. Sentuh dan seret buah yang matang ke keranjang di bawah layar.
+3. Buah yang berhasil dipanen masuk ke Tas.
 
 Buah yang bisa didapat: jambu air, mangga, alpukat, kelapa. (Sawo tidak bisa dipetik lagi sejak v1.4, pohonnya diganti kelapa; sawo hanya tersisa dari Tas versi lama.)
 Kelapa tidak muncul acak; didapat dari pohon kelapa yang tumbuh di area sawah.
@@ -4833,7 +4760,7 @@ Empat kerjaan lain (antar pesanan, packing, sembako, nasi kotak) memakai mini-ga
 <figure><img src="assets/img/game/kerja/sembako.webp" alt="Bagi sembako" loading="lazy" width="640" height="360"><figcaption>Bagi sembako</figcaption></figure>
 </div>
 
-Kalau bermain sebagai Bu Eni setelah epilog, tiga kerjaan memakai versi lain: angkut jadi "masak sarapan tukang", antar jadi "siapkan pesanan", dan bersih masjid pakai sajadah saf perempuan.
+Kalau bermain sebagai Bu Eni, tiga kerjaan memakai versi lain: angkut jadi "masak sarapan tukang", antar jadi "siapkan pesanan", dan bersih masjid pakai sajadah saf perempuan.
 
 ---
 
@@ -5321,7 +5248,7 @@ Catatan upgrade: diskon 10% per iklan bertumpuk sampai batas 6 iklan. Diskon nai
 - Sejak v1.4 preman bisa **dilawan** saat minta uang keamanan: duel **3 ronde** ketuk.
 - Butuh energi minimal **40**. Menang = tidak bayar, reputasi aman, preman **kapok 14 hari**, tapi energi terkuras **separuh**.
 - Kalah = tetap setor **Rp50.000** (atau seluruh uang kalau kurang) dan preman **nongkrong 120 menit**.
-- Peluang preman datang naik di v1.4 (bobot 1,5 → 2,6): kira-kira **10%** per hari buka biasa, **7,5%** tanggal muda, **12%** sebelum arisan, **3,5%** kalau punya CCTV.
+- Bobot undian palak naik di v1.4 dari **1,5 ke 2,6**. Bobot tidak sama dengan peluang; peluang bergantung pada kejadian lain yang memenuhi syarat hari itu. CCTV mengalikan bobot palak dengan 0,3, lalu jika palak terpilih masih ada peluang 1/3 preman nekat.
 - CCTV tetap cara termurah menekan frekuensi; duel hanya untuk yang siap kehilangan energi.
 
 ### Tips Kerja Brand (v1.4)
@@ -5425,7 +5352,7 @@ Sejak v0.40 simpanan warung bisa disimpan di cloud (akun Google) dan dipulihkan 
 
 ### Penjaga Ibu (Season 2)
 
-Season 2 memakai penjaga **Bu Eni** sebagai pengganti tokoh utama (label Season 1 = Pak Misran Level 1-10, Season 2 = Bu Eni Level 11-20, tampil di akhir epilog).
+Season 2 memakai penjaga **Bu Eni** sebagai pengganti tokoh utama (label Season 1 = Pak Misran Level 1-10, Season 2 = Bu Eni Level 11-20).
 
 - **Latar ceritanya berbeda**: suami Bu Eni sudah meninggal dunia; Bu Eni membesarkan Agus, anak satu-satunya, seorang diri, dan semua biaya sekolah/kuliah Agus ia tanggung sendiri. Agus tinggal di kos di kota.
 - Karena itu dialog versi Ibu diganti di banyak tempat (ada 31 bagian dialog yang khusus diganti untuk versi Ibu): misalnya tidak ada lagi latar "bercerai" atau ibu Agus ikut turun dari kendaraan, yang ada oleh-oleh dari kota untuk Agus.
@@ -5656,7 +5583,7 @@ Sebagian balasan punya efek langsung ke warung hari itu (sisanya hanya menambah 
 <figure><img src="assets/img/game/preman-duel/preman-kena.webp" alt="Preman kena pukul" loading="lazy" width="191" height="360"><figcaption>Preman kena pukul</figcaption></figure>
 </div>
 
-- Peluang preman datang **naik**: bobot undian 1,5 → **2,6** (kira-kira 10% per hari buka biasa, 7,5% tanggal muda, 12% sebelum arisan, 3,5% kalau punya CCTV).
+- Bobot undian palak **naik** dari 1,5 menjadi **2,6**; ini bobot relatif, bukan persentase peluang tetap. CCTV mengalikan bobot itu dengan 0,3, lalu bila palak terpilih preman masih dapat nekat dengan peluang 1/3.
 - CCTV tidak sepenuhnya menahan palak: bobot undiannya dipotong ×0,3, tapi kalau palak terpilih saat kamu punya CCTV, ada peluang 1/3 (`PREMAN_NEKAT_CCTV`) preman tetap nekat datang. Preman nongkrong adalah kejadian terpisah yang juga bisa terjadi sesudah kalah duel (nongkrong 120 menit).
 
 ### 14.8 Harga, Ikan & Keseimbangan
@@ -5928,7 +5855,7 @@ Diverifikasi dari APK resmi `com.neopawstudio.warunglife` versionName **2.0**, v
 - **Iseng kampung**: bedug, kentongan, petik mangga, saung, dan NPC belanja ke Toserba.
 - **Pengingat HP**: notifikasi saat warung lama tidak dibuka (hari ke-7, 14, 21, 30, 45 jam 19.30); bisa dimatikan di Pengaturan.
 - **Jajan angkringan**: es teh Rp5.000, es jeruk Rp7.000, pecel lele Rp18.000, pecel ayam Rp22.000.
-- **Foto profil**: 9 tokoh baru, termasuk dr. Ferry, Bravy, Suster Wati, Pak Galeh, Mang Jaja, dan Neo si kucing.
+- **Foto profil**: 10 tokoh baru, termasuk dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo si kucing.
 
 **Perubahan**
 - **Cerita tamat ditulis ulang**: Agus pulang sendiri naik mobil, tidak lagi ikut ibu membawa rantang; "Gaji Pertama Agus" menjadi "Hasil Kerja Agus".
@@ -6184,7 +6111,6 @@ Rilis publik pertama, game keluar dari masa uji coba. Progres pemain lama **tida
 - **OjekKampung**: mini-game mengantar penumpang/barang naik motor setelah warung tutup. Ambil order di aplikasi OjekKampung, antar ke tujuan (Sawah Abah Karta, Terminal, Puskesmas, Toko Haji Maman, Rumah Bu Ida, dll.). Ongkos Rp5.000-35.000 per antaran + tip. Butuh motor sendiri (beli di Wishlist, bisa dicicil). Hujan: ongkos +25%, tapi jalan licin.
 - **Save & Akun**: tautkan akun Google, simpanan aman di cloud, cadangan otomatis, pulihkan simpanan lama dari HP. Bonus Rp100.000 sekali per akun.
 - **Pembayaran Google Play**: pembayaran dilacak (belum lunas, lunas, dibatalkan), reminder pembayaran yang belum lunas, metode: pulsa, e-wallet, kartu, QRIS, minimarket.
-- **Epilog "Tiga tahun kemudian..."**: Pak Misran menyerahkan warung ke Bu Eni, Agus jadi guru TIK SD, Neo sudah tua. Scene sinematik dengan musik pamit.
 - **Supporter Badge**: Lencana ★ Pendukung Awal (nama emas di papan peringkat), Gelar ★ Warga Baik Hati (pembeli Tanpa Iklan), Gelar ★ Warga Peduli (platinum untuk dukungan Rp100.000).
 - **Inventory 10 per kotak**: Tas kini muat 10 barang sejenis per kotak (ikan, buah, barang grosir). *(v1.4.1: 15 per kotak.)*
 - **Bungkus Rapi**: barang bisa diseret lagi (bug fix). Misi yang ditunda selalu muncul sesuai daftar.
@@ -6268,7 +6194,7 @@ Layar **Yang Baru** di game menulis 8 hal untuk 2.0:
 <figure><img src="assets/img/game/peta/toserba.webp" alt="Toserba Cianjur" width="760" height="365" loading="lazy"><figcaption>Toserba Cianjur</figcaption></figure>
 </div>
 
-Warga/tokoh baru yang ditemui di jalan: **dr. Ferry**, **Suster Wati** (perawat puskesmas), **Teh Aat** (kasir Toserba), **Cak Slamet** (penjaga angkringan), **Pak Galeh** (guru SD di **SD Negeri Sukamaju**, area sekolah di peta jalan-jalan), dan **Mang Jaja** (tukang parkir Toserba). Ada juga penagih **matel** yang berkaitan dengan cicilan motor. Foto kesembilan tokoh ini juga baru bisa dipilih sebagai foto profil (lihat 17.9).
+Warga/tokoh baru yang ditemui di jalan: **dr. Ferry**, **Suster Wati** (perawat puskesmas), **Teh Aat** (kasir Toserba), **Cak Slamet** (penjaga angkringan), **Pak Galeh** (guru SD di **SD Negeri Sukamaju**, area sekolah di peta jalan-jalan), dan **Mang Jaja** (tukang parkir Toserba). Ada juga penagih **matel** yang berkaitan dengan cicilan motor. Foto profil baru build 68 berjumlah 10 tokoh (lihat 17.9).
 
 ### 17.3 Belanja di Toserba (dus, tas, joran, umpan, akuarium)
 
@@ -6345,7 +6271,7 @@ Sesudah tiga kali menang melawan preman (dan mencapai Level 6), cerita **Bravy M
 
 Hadiah Harian kini punya **kalender kedua 30 hari** di samping kalender pertama. Isinya bergantian: uang Rp25.000-Rp50.000, umpan (cacing/pelet/udang ×5), barang (sachet/mi rebus/teh botol/mi_goreng ×10), vitamin di hari ke-6/13/20/27, bebas iklan di hari ke-14/28, hadiah besar di hari ke-7 (Rp150.000), 21 (Rp300.000), dan 28. Hari ke-30: **bingkai Warung Rajin** untuk foto profil.
 
-Kostum baru **Kemeja pantai** ada di lemari (lihat Bab 15). Sejak build 68 kartunya berlabel **"Top 100.000 di 2026"**; kalau diketuk muncul info: kemeja ini hadiah untuk 100.000 warung teratas sepanjang 2026 dan mulai dikirim ke Kotak Pesan 1 Januari 2027 sesudah peringkatnya dicek. Foto profil juga bertambah 9 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin. Pemain yang belum pernah memilih foto mendapat bonus **Rp100.000** lewat panel "BONUS GRATIS!" dan tombol "Pakai & ambil bonus".
+Kostum baru **Kemeja pantai** ada di lemari (lihat Bab 15). Sejak build 68 kartunya berlabel **"Top 100.000 di 2026"**; kalau diketuk muncul info: kemeja ini hadiah untuk 100.000 warung teratas sepanjang 2026 dan mulai dikirim ke Kotak Pesan 1 Januari 2027 sesudah peringkatnya dicek. Foto profil juga bertambah 10 tokoh (dr. Ferry, Bravy, Teh Aat, Cak Slamet, Suster Wati, Pak Galeh, Mang Jaja, Haji Doni, Mas Fariz, dan Neo). Bingkai yang bisa dipilih: Polos, Discord, dan Rajin. Pemain yang belum pernah memilih foto mendapat bonus **Rp100.000** lewat panel "BONUS GRATIS!" dan tombol "Pakai & ambil bonus".
 
 ### 17.10 Kejadian dan permintaan baru
 

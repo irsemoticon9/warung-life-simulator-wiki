@@ -23,9 +23,9 @@ test("gambar non-ikon di guide punya width dan height", () => {
   assert.deepEqual(missing, [], "gambar non-ikon tanpa dimensi");
 });
 
-test("19 halaman punya deskripsi unik dan script GUIDE_PAGE tunggal", () => {
+test("18 halaman punya deskripsi unik dan script GUIDE_PAGE tunggal", () => {
   const pages = readdirSync(root).filter((f) => f.endsWith(".html")).sort();
-  assert.equal(pages.length, 19);
+  assert.equal(pages.length, 18);
   const descs = new Set();
   for (const page of pages) {
     const html = read(page);

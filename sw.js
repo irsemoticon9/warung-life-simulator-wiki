@@ -1,6 +1,6 @@
 // Warung Life Wiki service worker.
 // Naikkan WIKI_CACHE_VERSION setiap kali HTML, CSS, JS, gambar, font, atau data/guide.md berubah.
-const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261227b";
+const WIKI_CACHE_VERSION = "warung-wiki-v2.0-20261230a";
 
 const PRECACHE = [
   "./",
@@ -13,7 +13,6 @@ const PRECACHE = [
   "./daftar-kejadian-acak.html",
   "./daftar-npc-pelanggan.html",
   "./daftar-upgrade.html",
-  "./epilog.html",
   "./fitur-1-4.html",
   "./kalender.html",
   "./karakter-kasbon.html",

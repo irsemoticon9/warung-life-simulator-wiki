@@ -7,3 +7,5 @@ img_list.txt
 out.txt
 testout.txt
 _list_img.py
+.vercel
+.env*

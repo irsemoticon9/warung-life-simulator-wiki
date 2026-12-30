@@ -8,7 +8,7 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const pages = [
   "index.html", "cerita-utama.html", "change-log.html", "daftar-barang.html",
   "daftar-harga-ikan.html", "daftar-harga.html", "daftar-kejadian-acak.html",
-  "daftar-npc-pelanggan.html", "daftar-upgrade.html", "epilog.html",
+  "daftar-npc-pelanggan.html", "daftar-upgrade.html",
   "kalender.html", "karakter-kasbon.html", "leaderboard.html",
   "lemari-baju.html", "lemari-baju.html", "panduan-mini-game.html", "quest-level.html", "quest-warga.html",
   "tips-trik.html"
